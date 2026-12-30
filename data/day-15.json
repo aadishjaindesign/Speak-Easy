@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x15-1",
+  "words": [
+   {
+    "w": "handshake",
+    "m": "holding hands as a greeting",
+    "e": "He greeted me with a firm handshake."
+   },
+   {
+    "w": "smile",
+    "m": "to make a happy face",
+    "e": "Look at people and smile when you meet them."
+   },
+   {
+    "w": "neat",
+    "m": "clean and tidy",
+    "e": "Wear a neat shirt to the interview."
+   },
+   {
+    "w": "greeting",
+    "m": "words you say when you meet",
+    "e": "Namaste is a common Indian greeting."
+   },
+   {
+    "w": "nod",
+    "m": "to move your head to show yes",
+    "e": "They nod when they agree with you."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "It is a pleasure to meet you.",
+    "bad": [
+     "It is a pleasure to meeting you.",
+     "It is pleasure for meet you."
+    ],
+    "why": "Say 'a pleasure to' + verb."
+   },
+   {
+    "ok": "She dresses neatly.",
+    "bad": [
+     "She dresses neat.",
+     "She dress neatly."
+    ],
+    "why": "To describe how someone does something, use -ly."
+   },
+   {
+    "ok": "Let me introduce my colleague.",
+    "bad": [
+     "Let me to introduce my colleague.",
+     "Let me introducing my colleague."
+    ],
+    "why": "After 'let me', use the plain verb."
+   }
+  ],
+  "builds": [
+   "Please stand straight when you speak",
+   "I arrived ten minutes before the meeting"
+  ],
+  "talk": {
+   "role": "Mr. Arora, your new office neighbour",
+   "scene": "It is your first morning in a new office. He sits at the next desk.",
+   "lines": [
+    "Good morning! Are you the new team member?",
+    "Welcome! Which department are you joining?",
+    "Where did you work or study before this?",
+    "How did you come to the office today?",
+    "Would you like to join us for lunch?"
+   ]
+  },
+  "speak": "Imagine you are welcoming a guest to your institute. Greet them, introduce yourself, and tell them about the place.",
+  "v": 2
+ },
+ {
+  "id": "x15-2",
+  "words": [
+   {
+    "w": "charming",
+    "m": "very pleasant and easy to like",
+    "e": "The host was charming and everyone liked her."
+   },
+   {
+    "w": "appearance",
+    "m": "the way someone looks",
+    "e": "Clean clothes improve your appearance."
+   },
+   {
+    "w": "nervous",
+    "m": "worried and a little afraid",
+    "e": "My hands shake when I am nervous."
+   },
+   {
+    "w": "tone",
+    "m": "the way your voice sounds",
+    "e": "Speak in a friendly tone, not an angry one."
+   },
+   {
+    "w": "handle",
+    "m": "to take care of a situation",
+    "e": "She knows how to handle new people."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have heard a lot about you.",
+    "bad": [
+     "I have hear a lot about you.",
+     "I am heard a lot about you."
+    ],
+    "why": "Use have + third form: heard."
+   },
+   {
+    "ok": "Please have a seat.",
+    "bad": [
+     "Please have seat down.",
+     "Please take a sit."
+    ],
+    "why": "'Have a seat' is the polite way to ask someone to sit."
+   },
+   {
+    "ok": "He looks smart in that suit.",
+    "bad": [
+     "He looks smartly in that suit.",
+     "He look smart in that suit."
+    ],
+    "why": "After 'looks', use an adjective like 'smart'."
+   }
+  ],
+  "builds": [
+   "Look at the person while you talk",
+   "My uncle always wears polished shoes"
+  ],
+  "talk": {
+   "role": "Mrs. Banerjee, the mother of your close friend",
+   "scene": "You are visiting your friend's home for the first time.",
+   "lines": [
+    "Come in, come in! You must be my son's friend?",
+    "Please sit. How do you two know each other?",
+    "What are you studying these days?",
+    "Will you have tea or cold water?",
+    "What does your family do?"
+   ]
+  },
+  "speak": "Talk about a person who made a great first impression on you. What did they do, say and wear?",
+  "v": 2
+ },
+ {
+  "id": "x6-15-1",
+  "words": [
+   {
+    "w": "polished",
+    "m": "shiny and clean",
+    "e": "His shoes were polished and his shirt was ironed."
+   },
+   {
+    "w": "introduce",
+    "m": "to tell people someone's name",
+    "e": "Let me introduce my friend Salim to you."
+   },
+   {
+    "w": "slowly",
+    "m": "not fast",
+    "e": "Speak slowly so that everyone can follow you."
+   },
+   {
+    "w": "cheerful",
+    "m": "happy and full of energy",
+    "e": "Her cheerful voice makes every caller feel welcome."
+   },
+   {
+    "w": "perfume",
+    "m": "a liquid with a nice smell",
+    "e": "Do not wear strong perfume to an interview."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am happy to be here today.",
+    "bad": [
+     "I am happy to being here today.",
+     "I happy to be here today."
+    ],
+    "why": "Use 'am' before 'happy', and the plain verb after 'to'."
+   },
+   {
+    "ok": "Please have a seat, madam.",
+    "bad": [
+     "Please have seat, madam.",
+     "Please having a seat, madam."
+    ],
+    "why": "Use 'a' before 'seat'."
+   },
+   {
+    "ok": "You should arrive ten minutes early.",
+    "bad": [
+     "You should arriving ten minutes early.",
+     "You should to arrive ten minutes early."
+    ],
+    "why": "After 'should', use the plain verb."
+   }
+  ],
+  "builds": [
+   "Stand straight and look at the person",
+   "I was a little shy at first"
+  ],
+  "talk": {
+   "role": "Mr. Chopra, a guest speaker at your institute",
+   "scene": "You must welcome Mr. Chopra at the gate. Make a good first impression.",
+   "lines": [
+    "Hello, is this the right place for the seminar?",
+    "Thank you. And what is your name?",
+    "What do you study here?",
+    "How many students will come today?",
+    "Could you show me the hall?"
+   ]
+  },
+  "speak": "You meet your new boss for the first time. Say exactly what you will say and do in the first minute.",
+  "v": 2
+ },
+ {
+  "id": "x6-15-2",
+  "words": [
+   {
+    "w": "formal",
+    "m": "right for serious occasions",
+    "e": "Wear a formal shirt and trousers to the office."
+   },
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "A polite person says please and thank you."
+   },
+   {
+    "w": "relaxed",
+    "m": "calm and not worried",
+    "e": "Take a deep breath so that you look relaxed."
+   },
+   {
+    "w": "remember",
+    "m": "to keep in your mind",
+    "e": "I always remember people who use my name."
+   },
+   {
+    "w": "early",
+    "m": "before the fixed time",
+    "e": "The bus came five minutes early and I missed it."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "You look very smart in that shirt.",
+    "bad": [
+     "You looks very smart in that shirt.",
+     "You are look very smart in that shirt."
+    ],
+    "why": "Use 'look' with 'you'."
+   },
+   {
+    "ok": "I have heard good things about your company.",
+    "bad": [
+     "I have hear good things about your company.",
+     "I am heard good things about your company."
+    ],
+    "why": "After 'have', use the third form 'heard'."
+   },
+   {
+    "ok": "Do not look at your phone while talking.",
+    "bad": [
+     "Do not looking at your phone while talking.",
+     "Not look at your phone while talking."
+    ],
+    "why": "Use 'do not' and the plain verb."
+   }
+  ],
+  "builds": [
+   "Please call me by my first name",
+   "She always greets people with a smile"
+  ],
+  "talk": {
+   "role": "Ms. D'Costa, a gym manager",
+   "scene": "It is your first day as a trainer at the gym. Greet your manager.",
+   "lines": [
+    "Good morning! You must be the new trainer. What is your name?",
+    "How did you come here today?",
+    "Have you worked in a gym before?",
+    "What do you like about this job?",
+    "Are you ready to meet the team?"
+   ]
+  },
+  "speak": "Describe a person who made a great first impression on you. What did they say, wear and do?",
+  "v": 2
+ },
+ {
+  "id": "x6-15-3",
+  "words": [
+   {
+    "w": "clothes",
+    "m": "things that you wear",
+    "e": "Choose clean clothes for your first day."
+   },
+   {
+    "w": "listen",
+    "m": "to pay attention to sounds",
+    "e": "Good speakers also listen when others talk."
+   },
+   {
+    "w": "honest",
+    "m": "telling the truth",
+    "e": "Be honest if you do not know the answer."
+   },
+   {
+    "w": "stranger",
+    "m": "a person you do not know",
+    "e": "A stranger smiled at me on the train."
+   },
+   {
+    "w": "loud",
+    "m": "making a lot of sound",
+    "e": "His voice was so loud that the baby woke up."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "He was looking at the floor.",
+    "bad": [
+     "He was look at the floor.",
+     "He looking at the floor."
+    ],
+    "why": "Use 'was' with the 'ing' form."
+   },
+   {
+    "ok": "How do you spell your name?",
+    "bad": [
+     "How you spell your name?",
+     "How do you spelling your name?"
+    ],
+    "why": "Ask with 'do you' and the plain verb."
+   },
+   {
+    "ok": "Thank you for giving me your time.",
+    "bad": [
+     "Thank you for give me your time.",
+     "Thank you for to give me your time."
+    ],
+    "why": "After 'for', use the 'ing' form."
+   }
+  ],
+  "builds": [
+   "Your eyes also speak to people",
+   "I will introduce you to my team"
+  ],
+  "talk": {
+   "role": "Yusuf, a hostel roommate you just met",
+   "scene": "You reach your new hostel room and meet Yusuf.",
+   "lines": [
+    "Hi! Are you my new roommate?",
+    "Which city are you from?",
+    "What are you going to study?",
+    "Do you wake up early or late?",
+    "Shall we go and see the dining hall?"
+   ]
+  },
+  "speak": "Explain three mistakes people make when they meet someone new, and how to avoid them.",
+  "v": 2
+ },
+ {
+  "id": "x8-15-1",
+  "words": [
+   {
+    "w": "shake",
+    "m": "to move a hand up and down in greeting",
+    "e": "They always shake hands before a meeting."
+   },
+   {
+    "w": "mirror",
+    "m": "glass in which you see yourself",
+    "e": "Check your hair in the mirror before you go in."
+   },
+   {
+    "w": "respectful",
+    "m": "showing that you honour someone",
+    "e": "Be respectful to the peon as well as the boss."
+   },
+   {
+    "w": "ironed",
+    "m": "made smooth with heat",
+    "e": "He wore a neatly ironed white shirt."
+   },
+   {
+    "w": "whisper",
+    "m": "to speak in a very low voice",
+    "e": "Do not whisper to your friend while the boss talks."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am glad that you could come.",
+    "bad": [
+     "I am glad that you could came.",
+     "I glad that you could come."
+    ],
+    "why": "After 'could', use the plain verb."
+   },
+   {
+    "ok": "He forgot to say hello to her.",
+    "bad": [
+     "He forgot say hello to her.",
+     "He forgetted to say hello to her."
+    ],
+    "why": "The past is 'forgot', and it takes 'to'."
+   },
+   {
+    "ok": "She was wearing a clean blue suit.",
+    "bad": [
+     "She was wear a clean blue suit.",
+     "She wearing a clean blue suit."
+    ],
+    "why": "Use 'was' with the 'ing' form."
+   }
+  ],
+  "builds": [
+   "I tried to remember everyone's name",
+   "A warm hello costs you nothing"
+  ],
+  "talk": {
+   "role": "Mr. Hashmi, a security guard at an office gate",
+   "scene": "You arrive for your first day at work. Speak well to Mr. Hashmi.",
+   "lines": [
+    "Good morning! Who do you want to meet?",
+    "Is it your first day here?",
+    "Which department are you joining?",
+    "Can you write your name in this book?",
+    "Do you know the way to the second floor?"
+   ]
+  },
+  "speak": "You join a new class one week late. Say how you will introduce yourself to the teacher and students.",
+  "v": 2
+ },
+ {
+  "id": "x8-15-2",
+  "words": [
+   {
+    "w": "tie",
+    "m": "a long cloth worn around the neck",
+    "e": "He wore a red tie with his white shirt."
+   },
+   {
+    "w": "breath",
+    "m": "air that you take in",
+    "e": "Mint keeps your breath fresh."
+   },
+   {
+    "w": "punctuality",
+    "m": "the habit of being on time",
+    "e": "People notice your punctuality before your clothes."
+   },
+   {
+    "w": "sit",
+    "m": "to rest on a chair",
+    "e": "Do not sit until they ask you to."
+   },
+   {
+    "w": "wave",
+    "m": "to move your hand to say hello or goodbye",
+    "e": "The children wave at every passing train."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "May I know your name, please?",
+    "bad": [
+     "May I knowing your name, please?",
+     "May I to know your name, please?"
+    ],
+    "why": "After 'may I', use the plain verb."
+   },
+   {
+    "ok": "She looked at me and smiled.",
+    "bad": [
+     "She looked me and smiled.",
+     "She look at me and smiled."
+    ],
+    "why": "Say 'look at' a person."
+   },
+   {
+    "ok": "We met at a friend's wedding.",
+    "bad": [
+     "We meeted at a friend's wedding.",
+     "We were met at a friend's wedding by."
+    ],
+    "why": "The past of 'meet' is 'met'."
+   }
+  ],
+  "builds": [
+   "Let me carry that bag for you",
+   "My hands were cold and wet"
+  ],
+  "talk": {
+   "role": "Mrs. Dalal, a landlady showing you a room",
+   "scene": "You want to rent a room. Make a good impression on Mrs. Dalal.",
+   "lines": [
+    "Hello, please come in. Did you find the house easily?",
+    "What do you do?",
+    "Do you smoke or play loud music?",
+    "Who will come to visit you?",
+    "Why should I give the room to you?"
+   ]
+  },
+  "speak": "A guest from another city visits your office. Welcome them, offer water and start a short chat.",
+  "v": 2
+ },
+ {
+  "id": "x8-15-3",
+  "words": [
+   {
+    "w": "politely",
+    "m": "in a well-mannered way",
+    "e": "She politely asked me to wait outside."
+   },
+   {
+    "w": "slouch",
+    "m": "to sit or stand with bent shoulders",
+    "e": "Do not slouch in the chair, it looks lazy."
+   },
+   {
+    "w": "combed",
+    "m": "made tidy, used for hair",
+    "e": "His hair was combed and his beard was trimmed."
+   },
+   {
+    "w": "compliment",
+    "m": "nice words about someone",
+    "e": "He gave me a compliment on my English."
+   },
+   {
+    "w": "opening",
+    "m": "the beginning of a talk",
+    "e": "A good opening line makes people listen."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "How was your journey to our city?",
+    "bad": [
+     "How your journey was to our city?",
+     "How were your journey to our city?"
+    ],
+    "why": "In a question, 'was' comes before 'your journey'."
+   },
+   {
+    "ok": "I do not like to be late.",
+    "bad": [
+     "I not like to be late.",
+     "I do not like to being late."
+    ],
+    "why": "Use 'do not like to' and the plain verb."
+   },
+   {
+    "ok": "Everyone was listening to her with interest.",
+    "bad": [
+     "Everyone were listening to her with interest.",
+     "Everyone was listen to her with interest."
+    ],
+    "why": "Use 'was' with 'everyone' and the 'ing' form."
+   }
+  ],
+  "builds": [
+   "He shook my hand and sat down",
+   "Turn off your phone before the meeting"
+  ],
+  "talk": {
+   "role": "Mr. Tobias, a foreign trainer at your institute",
+   "scene": "Mr. Tobias arrives at your class. Welcome him well.",
+   "lines": [
+    "Hello! Is this the English class?",
+    "Nice to meet you. How do I say your name correctly?",
+    "How many of you speak English every day?",
+    "What should I know about this class?",
+    "Can you help me with the projector?"
+   ]
+  },
+  "speak": "Describe how a person's clothes, voice and face can change what you think of them.",
+  "v": 2
+ },
+ {
+  "id": "x8-15-4",
+  "words": [
+   {
+    "w": "nails",
+    "m": "the hard ends of your fingers",
+    "e": "Keep your nails short and clean."
+   },
+   {
+    "w": "attention",
+    "m": "when you watch or listen with care",
+    "e": "Her clear voice caught everyone's attention."
+   },
+   {
+    "w": "gently",
+    "m": "softly, without force",
+    "e": "He knocked gently and opened the door."
+   },
+   {
+    "w": "thank",
+    "m": "to say you are grateful",
+    "e": "Always thank the person for their time."
+   },
+   {
+    "w": "serious",
+    "m": "not joking or smiling",
+    "e": "He looked serious, but he was very kind."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I hope we will meet again soon.",
+    "bad": [
+     "I hope we will meeting again soon.",
+     "I am hope we will meet again soon."
+    ],
+    "why": "After 'will', use the plain verb."
+   },
+   {
+    "ok": "Who is the person in the red saree?",
+    "bad": [
+     "Who the person in the red saree is?",
+     "Who are the person in the red saree?"
+    ],
+    "why": "In a question, 'is' comes after 'who'."
+   },
+   {
+    "ok": "My first day at work went well.",
+    "bad": [
+     "My first day at work goed well.",
+     "My first day at work was went well."
+    ],
+    "why": "The past of 'go' is 'went'."
+   }
+  ],
+  "builds": [
+   "He spoke slowly so everyone could understand",
+   "I stood up when she came in"
+  ],
+  "talk": {
+   "role": "Ms. Gloria, a cabin crew trainer",
+   "scene": "Ms. Gloria watches how you greet, stand and speak.",
+   "lines": [
+    "Good afternoon. Please stand here. How are you today?",
+    "Can you greet me as if I am a guest?",
+    "Why is a smile important in this job?",
+    "What do you do when you feel tired but must smile?",
+    "How would your friends describe you?"
+   ]
+  },
+  "speak": "Practise meeting three people: a child, a boss and an old person. How will you greet each one?",
+  "v": 2
+ }
+]

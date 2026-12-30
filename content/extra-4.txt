@@ -1,0 +1,115 @@
+@26
+instruction|words that tell you what to do|Give the AI one clear instruction at a time.
+robot|a machine that can do human work|A robot cleans the floor in that hotel.
+translate|to change into another language|This app can translate Hindi into English.
+privacy|keeping your information to yourself|For your privacy, never type your bank details.
+replace|to take the place of|Machines may replace some workers in factories.
+Ask the AI to give examples.|Ask to the AI for give examples.|Ask the AI giving examples.|Say 'ask someone to' + verb.
+AI can make mistakes.|AI can makes mistakes.|AI can to make mistakes.|After 'can', use the plain verb.
+Do not trust every answer.|Do not trust every answers.|Not trust every answer.|After 'every', use a singular noun.
+Tell the tool who will read it|I use AI to practise my English
+Priyanka, a college lecturer|She worries that students copy everything from AI. Share your view.|My students use AI for homework. Is that right?|How do you use it yourself?|How can I know if they really learned?|What should a student never do with AI?|Should schools teach AI? Why?
+Describe how you would ask an AI tool to help you prepare for an interview. Say the exact instructions you would give.
+tool|something that helps you do a job|A calculator is a useful tool for shopkeepers.
+fake|not real|That video of the actor was fake.
+improve|to make better|Ask AI to improve your email, then read it again.
+data|facts and numbers|The company studies data from one lakh customers.
+creative|full of new ideas|Machines copy, but people are creative.
+It depends on your question.|It depend on your question.|It is depends of your question.|Say 'it depends on'.
+AI is changing many jobs.|AI is change many jobs.|AI are changing many jobs.|Use is + -ing for a change happening now.
+I asked it to write a letter.|I asked it write to a letter.|I asked to it for writing a letter.|Say 'asked it to' + verb.
+Read the answer before you use it|My phone understands my voice now
+Vivek, a shop owner who has never used AI|He has heard about AI and wants to know if it can help his shop.|Everyone talks about AI. What is it in simple words?|Can it help a small shop like mine?|Do I need to know good English for it?|Can it give wrong answers?|What should I try first?
+'AI will take away more jobs than it creates.' Do you agree? Give two reasons and one example.
+@27
+stress|worry from too much work|Yoga helps me when I feel stress.
+criticism|words about what is wrong|I listen to criticism and try to do better.
+mistake|something done wrong|I told my boss about my mistake at once.
+rude|having bad manners|The customer was rude, but I stayed polite.
+solve|to find an answer|We must solve this before the client calls.
+I had never faced that before.|I had never face that before.|I have never faced that before was.|Use had + third form: faced.
+I would ask my senior for help.|I would asked my senior for help.|I would ask to my senior for help.|After 'would', use the plain verb.
+I learned to stay calm.|I learned to staying calm.|I learn stay to calm.|Say 'learned to' + plain verb.
+I took a short break and started again|My manager was happy with my honesty
+Colonel Singh, a tough security company interviewer|He asks hard questions to test you. Stay calm.|You look nervous. Are you?|Why did you leave your last job or course?|What if your team does not listen to you?|Tell me about a time you failed. What happened?|Why should I believe you?
+A customer shouts at you for something you did not do. Explain step by step what you will say and do.
+conflict|a serious disagreement|There was a conflict between two workers about holidays.
+failure|not getting success|I learned more from failure than from winning.
+blame|to say someone did wrong|I do not blame others for my errors.
+deadline|the last date to finish something|We worked on Sunday because the deadline was Monday.
+decision|a choice you make|It was a hard decision, but it was right.
+I made a mistake and fixed it.|I did a mistake and fix it.|I maked a mistake and fixed it.|We say 'make a mistake'; the past is 'made'.
+It depends on the situation.|It is depend on the situation.|It depends of the situation.|Say 'depends on'.
+I would rather tell the truth.|I would rather to tell the truth.|I would rather telling the truth.|After 'would rather', use the plain verb.
+I finish the most important work first|He asked me to explain the delay
+Ms. Ahuja, an airline interviewer|You want a job at the airport. She gives you difficult situations.|A flight is cancelled and people are angry. What do you do?|One passenger is crying. What will you say?|Your shift is over but the line is long. Will you go home?|What makes you angry at work?|How do you relax after a bad day?
+Answer this question: 'What is the biggest mistake you ever made?' Say what happened, what you did next, and what changed.
+@28
+bonus|extra money for good work|Everyone got a Diwali bonus from the company.
+notice|telling early that you will leave a job|I must give one month's notice at my present job.
+contract|a written work agreement|Read the contract before you sign it.
+shift|a fixed period of work|My shift is from two to ten at night.
+raise|an increase in pay|After one year, she asked for a raise.
+What is the salary for this post?|What salary is for this post is?|What the salary is for this post?|In questions, 'is' comes before the subject.
+Is there a training period?|There is a training period is?|Is there training a period?|Start a yes/no question with 'Is there'.
+I need two weeks to join.|I need two weeks for join.|I needs two weeks to join.|Say 'need time to' + verb.
+Could you tell me about the leaves|I am happy with this offer
+Mrs. Reddy, a school office head|She wants to offer you a job, but the pay is less than you hoped.|We liked you. Are you ready to join us?|We can pay twelve thousand. Is that fine?|What amount were you thinking of?|We can review it after six months. Would that work?|Which date can you begin?
+You have two job offers: one pays more, one teaches more. Say which you will choose and why.
+increase|to become more|My pay will increase after the training.
+allowance|extra money for travel or food|The company gives a travel allowance of one thousand rupees.
+weekly|once every seven days|We get a weekly holiday on Sunday.
+accept|to say yes to an offer|I am happy to accept the job.
+overtime|extra hours of work|He did overtime until nine and got more money.
+I expect around fifteen thousand.|I am expect around fifteen thousand.|I expects around fifteen thousand.|With I, use the plain verb 'expect'.
+Can I think about it for a day?|Can I thinking about it for a day?|Can I to think about it for a day?|After 'can I', use the plain verb.
+Thank you for the offer.|Thank you to the offer.|Thanks you for the offer.|Say 'thank you for'.
+Please send me the offer by email|My present job ends on Friday
+Mr. Kohli, a call centre manager|He is ready to hire you and is explaining the job.|Good news, we want you! How do you feel?|The job has night shifts. Is that a problem?|What salary do you have in mind?|That is above our budget. Can we meet in the middle?|Do you have any questions before you decide?
+Your friend wants to ask the boss for more money. Tell your friend what to say, what not to say, and the best time to ask.
+@29
+interviewer|the person who asks the questions|The interviewer smiled and offered me a chair.
+impress|to make someone admire you|He wore a new suit to impress them.
+prepare|to get ready|I will prepare my answers tonight.
+company|a business|This company makes shoes and bags.
+hire|to give someone a job|They will hire only two people today.
+I have read about your company.|I have reading about your company.|I has read about your company.|Use have + third form: read.
+I enjoy meeting new people.|I enjoy to meet new people.|I am enjoy meeting new people.|After 'enjoy', use the -ing form.
+When will I hear from you?|When I will hear from you?|When will I heard from you?|In questions, 'will' comes before the subject.
+I would be happy to join you|I am ready to answer your questions
+Ms. Kapadia, head of a design company|This is a full interview for a junior designer job.|Good morning. How would you describe yourself?|Which work are you most proud of?|How do you deal with changes at the last minute?|Where do you want to be in three years?|What would you like to ask me?
+Give complete answers to these two questions in one go: 'Why this company?' and 'Why now?'
+punctuality|always being on time|Punctuality matters here, the gate closes at nine.
+vacancy|a job that is open|There is one vacancy for a driver.
+document|an official paper|Which document proves your age?
+selected|chosen|Only three people were selected from fifty.
+promotion|a move to a higher job|After two years, she got a promotion to team leader.
+I have applied for two jobs.|I have apply for two jobs.|I has applied for two job.|Use have + third form: applied.
+I left because the office was far.|I left because of the office was far.|I leaved because the office was far.|'Because' is followed by a subject and verb.
+I am free to join from Monday.|I am free for join from Monday.|I free to join from Monday.|Say 'free to' + verb.
+I always reach the office early|My last job taught me patience
+Mr. Bhatia, a supermarket manager|This is the full interview for a cashier job.|Hello, please sit. What have you done till now?|Are you good with numbers, and how do you know that?|What will you do if the cash is short at night?|How will you treat a slow, old customer?|Do you have any question about the work?
+Record your best interview answer: greet the panel, introduce yourself, give one strong example, and thank them.
+@30
+improvement|a change that makes something better|My teacher sees a big improvement in my speaking.
+thankful|feeling glad for help|We are thankful for your support this month.
+habit|something you do often|Speaking daily is now my habit.
+fluent|able to speak a language easily|She is fluent in three languages.
+celebrate|to enjoy a special day|Let us celebrate the last day with cake.
+I used to feel shy.|I use to felt shy.|I was used to feel shy.|Use 'used to' + plain verb for the past.
+I speak better than before.|I speak more better than before.|I speak good than before.|'Better' already means 'more good'.
+I will never stop learning.|I will never stop to learning.|I will never stopping learn.|Say 'stop' + -ing.
+My voice is louder and clearer now|I can talk to strangers without fear
+Karishma, a student who starts the course tomorrow|She is nervous about starting. Tell her about your 30 days.|Hi! You finished the course. Was it hard?|What did you do every day?|Which day do you remember the most?|I make many mistakes. Will people laugh at me?|What is your best advice for me?
+Give a thank-you speech. Name the people who helped you, say what you learned, and share your next goal.
+progress|moving towards being better|Look at your report to see your progress.
+fear|the feeling of being afraid|I have lost my fear of the microphone.
+farewell|a goodbye party or speech|We gave our seniors a farewell last evening.
+memory|something you remember|The first class is my favourite memory.
+certificate|a paper that shows you passed|Each student will get a certificate with their name.
+These thirty days went fast.|This thirty days went fast.|These thirty days goes fast.|Use 'these' with a plural noun.
+I have made new friends.|I have make new friends.|I has made new friends.|Use have + third form: made.
+I feel ready for an interview.|I am feel ready for an interview.|I feels ready for an interview.|'Feel' does not need 'am'.
+I want to help other students now|Every small step made me stronger
+Mr. Jain, the head of your institute|He is giving certificates today and wants to hear from you.|Congratulations! How are you feeling today?|What could you not do thirty days ago?|What helped you the most?|How will you keep your English alive?|Would you like to say a few words to the class?
+Record a message for yourself, to hear one year from now. Say who you are today, what you can do, and what you hope for.

@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x14-1",
+  "words": [
+   {
+    "w": "bargain",
+    "m": "a good thing at a low price",
+    "e": "This jacket for three hundred rupees is a real bargain."
+   },
+   {
+    "w": "quality",
+    "m": "how good something is",
+    "e": "The cloth is cheap, but the quality is poor."
+   },
+   {
+    "w": "model",
+    "m": "one type of a product",
+    "e": "This phone is an older model from last year."
+   },
+   {
+    "w": "offer",
+    "m": "a special lower price for some days",
+    "e": "The buy-one-get-one offer ends tonight."
+   },
+   {
+    "w": "packet",
+    "m": "a small bag or box of something",
+    "e": "Give me one packet of biscuits, please."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Would you like to try it?",
+    "bad": [
+     "Would you like try it?",
+     "Do you would like to try it?"
+    ],
+    "why": "Say 'Would you like to' + verb."
+   },
+   {
+    "ok": "This one is cheaper than that one.",
+    "bad": [
+     "This one is more cheaper than that one.",
+     "This one is cheap than that one."
+    ],
+    "why": "'Cheaper' already means 'more cheap'."
+   },
+   {
+    "ok": "How may I help you?",
+    "bad": [
+     "How I may help you?",
+     "How may I helps you?"
+    ],
+    "why": "In questions, 'may' comes before the subject."
+   }
+  ],
+  "builds": [
+   "This printer comes with a free cable",
+   "Please pay at the front counter"
+  ],
+  "talk": {
+   "role": "Ms. Kaur, a customer buying a gift",
+   "scene": "You work in a gift shop. She wants a gift for her mother but has a small budget.",
+   "lines": [
+    "Hello, can you suggest a gift for my mother?",
+    "She likes useful things. What do you have?",
+    "That is nice, but is there something cheaper?",
+    "Can you pack it as a gift?",
+    "What if she does not like it?"
+   ]
+  },
+  "speak": "You are selling a second-hand bike. Describe it honestly, give its price, and answer one question a buyer may ask.",
+  "v": 2
+ },
+ {
+  "id": "x14-2",
+  "words": [
+   {
+    "w": "stock",
+    "m": "things kept in a shop to sell",
+    "e": "The blue shirts are finished, but new stock comes on Monday."
+   },
+   {
+    "w": "deliver",
+    "m": "to bring something to a home",
+    "e": "We can deliver the fridge to your house tomorrow."
+   },
+   {
+    "w": "size",
+    "m": "how big or small something is",
+    "e": "These shoes are tight, I need a bigger size."
+   },
+   {
+    "w": "brand",
+    "m": "the name of the company that makes it",
+    "e": "Which brand of toothpaste do you use?"
+   },
+   {
+    "w": "refuse",
+    "m": "to say no",
+    "e": "We never refuse to change a broken item."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "We have many colours.",
+    "bad": [
+     "We has many colours.",
+     "We are having many colour."
+    ],
+    "why": "With 'we', use 'have'."
+   },
+   {
+    "ok": "I am sorry to keep you waiting.",
+    "bad": [
+     "I am sorry to keep you wait.",
+     "I am sorry for keep you waiting."
+    ],
+    "why": "Say 'keep you waiting'."
+   },
+   {
+    "ok": "It costs five hundred rupees.",
+    "bad": [
+     "It cost of five hundred rupees.",
+     "It is costs five hundred rupees."
+    ],
+    "why": "With 'it', add s: 'costs'."
+   }
+  ],
+  "builds": [
+   "You can pay with your phone",
+   "I will show you another colour"
+  ],
+  "talk": {
+   "role": "Mr. Bedi, an angry customer",
+   "scene": "You work in a mobile shop. The phone he bought yesterday does not start.",
+   "lines": [
+    "Listen, this phone is dead! What did you sell me?",
+    "I charged it all night. What will you do now?",
+    "How long will the repair take?",
+    "Can you give me another phone until then?",
+    "Will I have to pay anything?"
+   ]
+  },
+  "speak": "You work in a shop and a customer says, 'It is too costly.' Explain politely why the price is fair and offer one other choice.",
+  "v": 2
+ },
+ {
+  "id": "x5-14-1",
+  "words": [
+   {
+    "w": "exchange",
+    "m": "to give one thing for another",
+    "e": "You can exchange the shirt within seven days."
+   },
+   {
+    "w": "available",
+    "m": "ready to buy or use",
+    "e": "This shoe is not available in size eight."
+   },
+   {
+    "w": "delivery",
+    "m": "bringing things to a home",
+    "e": "We offer free delivery on orders above five hundred rupees."
+   },
+   {
+    "w": "cheaper",
+    "m": "costing less",
+    "e": "The blue bag is cheaper than the red one."
+   },
+   {
+    "w": "recommend",
+    "m": "to say that something is good",
+    "e": "I recommend this phone because its battery lasts two days."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "How may I help you today?",
+    "bad": [
+     "How I may help you today?",
+     "How may I helping you today?"
+    ],
+    "why": "In a question, 'may' comes before 'I'."
+   },
+   {
+    "ok": "This one costs less than that one.",
+    "bad": [
+     "This one cost less than that one.",
+     "This one is costs less than that one."
+    ],
+    "why": "'This one' is one thing, so use 'costs'."
+   },
+   {
+    "ok": "Thank you for waiting so long.",
+    "bad": [
+     "Thank you for wait so long.",
+     "Thank you for to wait so long."
+    ],
+    "why": "After 'for', use the 'ing' form."
+   }
+  ],
+  "builds": [
+   "We have the same shirt in blue",
+   "Please give me two minutes to check"
+  ],
+  "talk": {
+   "role": "Mrs. Dutta, a customer who cannot decide",
+   "scene": "Mrs. Dutta wants a new fan. Help her to choose.",
+   "lines": [
+    "Hello, I need a fan, but there are so many. Can you help me?",
+    "What is the difference between these two?",
+    "Which one uses less electricity?",
+    "Can you give me a better price?",
+    "How long is the guarantee?"
+   ]
+  },
+  "speak": "Sell your own pen to a customer. Say three good points, tell the price and answer one doubt.",
+  "v": 2
+ },
+ {
+  "id": "x5-14-2",
+  "words": [
+   {
+    "w": "receipt",
+    "m": "a paper that shows you paid",
+    "e": "Keep the receipt safe if you want to return it."
+   },
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "Stay polite even when a buyer shouts."
+   },
+   {
+    "w": "quantity",
+    "m": "how much or how many",
+    "e": "The price goes down when you buy a large quantity."
+   },
+   {
+    "w": "wrap",
+    "m": "to cover with paper",
+    "e": "Shall I wrap this toy as a birthday gift?"
+   },
+   {
+    "w": "damaged",
+    "m": "broken or spoiled",
+    "e": "The box was open and the cup inside was damaged."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Would you like to try it on?",
+    "bad": [
+     "Would you like try it on?",
+     "Do you like to trying it on?"
+    ],
+    "why": "After 'would you like', use 'to' and the plain verb."
+   },
+   {
+    "ok": "We do not sell mobile covers here.",
+    "bad": [
+     "We not sell mobile covers here.",
+     "We does not sell mobile covers here."
+    ],
+    "why": "Use 'do not' with 'we'."
+   },
+   {
+    "ok": "Your order will be ready by five.",
+    "bad": [
+     "Your order will ready by five.",
+     "Your order will be readying by five."
+    ],
+    "why": "Say 'will be' before 'ready'."
+   }
+  ],
+  "builds": [
+   "The sale ends on Sunday evening",
+   "You can pay by card or cash"
+  ],
+  "talk": {
+   "role": "Mr. Sinha, a customer who wants to return a kettle",
+   "scene": "Mr. Sinha bought a kettle yesterday and it does not work. Handle it calmly.",
+   "lines": [
+    "This kettle is useless! Why did you sell me a bad one?",
+    "I used it only once. What will you do now?",
+    "How long will the repair take?",
+    "I need it today. Can you give me a new one?",
+    "Fine. Do I need to show you the bill?"
+   ]
+  },
+  "speak": "You work at a sweet shop and a customer says the sweets are old. Say how you will handle it from start to finish.",
+  "v": 2
+ },
+ {
+  "id": "x5-14-3",
+  "words": [
+   {
+    "w": "trolley",
+    "m": "a small cart for shopping",
+    "e": "Put the heavy bags in the trolley."
+   },
+   {
+    "w": "total",
+    "m": "the full amount",
+    "e": "The total comes to nine hundred rupees."
+   },
+   {
+    "w": "popular",
+    "m": "liked by many people",
+    "e": "This is our most popular flavour, and it sells out daily."
+   },
+   {
+    "w": "fresh",
+    "m": "just made or picked",
+    "e": "These vegetables are fresh from the farm."
+   },
+   {
+    "w": "free",
+    "m": "without any cost",
+    "e": "You get a free comb with this bottle of hair oil."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Do you have this in black?",
+    "bad": [
+     "Are you have this in black?",
+     "Do you has this in black?"
+    ],
+    "why": "Ask with 'do you have'."
+   },
+   {
+    "ok": "Nothing is free except the carry bag.",
+    "bad": [
+     "Nothing are free except the carry bag.",
+     "Nothing is free expect the carry bag."
+    ],
+    "why": "Use 'is' with 'nothing'; 'except' means 'but not'."
+   },
+   {
+    "ok": "She asked me to show another colour.",
+    "bad": [
+     "She asked me show another colour.",
+     "She asked me to showing another colour."
+    ],
+    "why": "After 'asked me', use 'to' and the plain verb."
+   }
+  ],
+  "builds": [
+   "The changing room is on your right",
+   "Let me show you something better"
+  ],
+  "talk": {
+   "role": "Ms. Wangmo, a customer at a computer institute",
+   "scene": "Ms. Wangmo wants to join a course. Answer all her questions.",
+   "lines": [
+    "Hello, I want to learn computers. Which course is good for me?",
+    "How long is the course?",
+    "What will I be able to do after it?",
+    "How much is the fee, and can I pay in parts?",
+    "When can I start?"
+   ]
+  },
+  "speak": "Welcome a customer to a clothes shop. Ask what they need, show two choices and close the sale.",
+  "v": 2
+ },
+ {
+  "id": "x7-14-1",
+  "words": [
+   {
+    "w": "bill",
+    "m": "a paper that shows what to pay",
+    "e": "Here is your bill, sir, it is six hundred rupees."
+   },
+   {
+    "w": "counter",
+    "m": "the table where you pay",
+    "e": "Please pay at the counter near the door."
+   },
+   {
+    "w": "quickly",
+    "m": "in a short time",
+    "e": "I will pack your things quickly."
+   },
+   {
+    "w": "choose",
+    "m": "to pick one",
+    "e": "Take your time and choose the one you like."
+   },
+   {
+    "w": "warm",
+    "m": "a little hot",
+    "e": "This jacket is warm enough for Shimla."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "What colour are you looking for?",
+    "bad": [
+     "What colour you are looking for?",
+     "What colour are you look for?"
+    ],
+    "why": "In a question, 'are' comes before 'you'."
+   },
+   {
+    "ok": "These shoes are made of leather.",
+    "bad": [
+     "These shoes are make of leather.",
+     "This shoes are made of leather."
+    ],
+    "why": "Say 'made of', and 'these' for more than one."
+   },
+   {
+    "ok": "I can give you ten percent off.",
+    "bad": [
+     "I can giving you ten percent off.",
+     "I can to give you ten percent off."
+    ],
+    "why": "After 'can', use the plain verb."
+   }
+  ],
+  "builds": [
+   "We will send it to your home",
+   "The last piece was sold this morning"
+  ],
+  "talk": {
+   "role": "Ms. Preeti, a customer with a crying child",
+   "scene": "Ms. Preeti is in a toy shop and is tired. Help her kindly.",
+   "lines": [
+    "My son has been crying for an hour! What can you show him?",
+    "Is it safe for a small child?",
+    "Does it need batteries?",
+    "It is costly. Do you have something cheaper?",
+    "Can you pack it fast?"
+   ]
+  },
+  "speak": "Sell a computer course to a parent. Say what the child will learn, the time and the fee.",
+  "v": 2
+ },
+ {
+  "id": "x7-14-2",
+  "words": [
+   {
+    "w": "cash",
+    "m": "notes and coins",
+    "e": "Do you want to pay by card or cash?"
+   },
+   {
+    "w": "soft",
+    "m": "not hard",
+    "e": "Feel this towel, it is very soft."
+   },
+   {
+    "w": "expensive",
+    "m": "costing a lot",
+    "e": "It is expensive because it is pure silk."
+   },
+   {
+    "w": "regret",
+    "m": "to feel sorry about a choice",
+    "e": "Buy this one and you will not regret it."
+   },
+   {
+    "w": "corner",
+    "m": "the place where two walls meet",
+    "e": "The rice bags are in the corner of the shop."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Thank you for shopping with us today.",
+    "bad": [
+     "Thank you for shop with us today.",
+     "Thank you to shopping with us today."
+    ],
+    "why": "After 'for', use the 'ing' form."
+   },
+   {
+    "ok": "Is there anything else you need?",
+    "bad": [
+     "Is there anything else do you need?",
+     "Are there anything else you need?"
+    ],
+    "why": "After 'anything else', say 'you need'."
+   },
+   {
+    "ok": "This phone was launched last month.",
+    "bad": [
+     "This phone was launch last month.",
+     "This phone is launched last month."
+    ],
+    "why": "Use 'was' and the third form."
+   }
+  ],
+  "builds": [
+   "Both colours are in the same price",
+   "A new stock will arrive on Friday"
+  ],
+  "talk": {
+   "role": "Mr. Edwin, a customer who thinks your price is high",
+   "scene": "Mr. Edwin saw the same bag for less in another shop.",
+   "lines": [
+    "Eight hundred for this bag? Why so much?",
+    "The next shop sells it for six hundred. What do you say?",
+    "How is yours better?",
+    "What if it breaks in a month?",
+    "What is your last price?"
+   ]
+  },
+  "speak": "A customer comes one minute before closing time. Say what you will do and tell them.",
+  "v": 2
+ },
+ {
+  "id": "x7-14-3",
+  "words": [
+   {
+    "w": "umbrella",
+    "m": "a thing that keeps you dry",
+    "e": "It is raining, would you like to see an umbrella?"
+   },
+   {
+    "w": "pair",
+    "m": "two things used together",
+    "e": "I need a pair of black socks."
+   },
+   {
+    "w": "heavy",
+    "m": "having a lot of weight",
+    "e": "The rice bag is heavy, so my boy will carry it."
+   },
+   {
+    "w": "change",
+    "m": "money given back",
+    "e": "Here is your change, thirty rupees."
+   },
+   {
+    "w": "complain",
+    "m": "to say that you are not happy",
+    "e": "If you want to complain, please speak to the manager."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "You may sit here while I check.",
+    "bad": [
+     "You may sitting here while I check.",
+     "You may to sit here while I check."
+    ],
+    "why": "After 'may', use the plain verb."
+   },
+   {
+    "ok": "Our shop is open on all days.",
+    "bad": [
+     "Our shop is opens on all days.",
+     "Our shop open on all days."
+    ],
+    "why": "Use 'is open'."
+   },
+   {
+    "ok": "I will find out and tell you.",
+    "bad": [
+     "I will find out and telling you.",
+     "I will found out and tell you."
+    ],
+    "why": "After 'will', use the plain verb for both actions."
+   }
+  ],
+  "builds": [
+   "This cloth does not lose its colour",
+   "You can return it if it breaks"
+  ],
+  "talk": {
+   "role": "Ms. Hema, a customer ordering a birthday cake",
+   "scene": "Take the full cake order from Ms. Hema.",
+   "lines": [
+    "Hello, I need a cake for tomorrow. Can you make it?",
+    "Which flavours do you have?",
+    "Can you write a name on it?",
+    "How much will a one kilo cake cost?",
+    "At what time can I collect it?"
+   ]
+  },
+  "speak": "A customer left a wallet in your shop. Tell the story of what you did from start to finish.",
+  "v": 2
+ },
+ {
+  "id": "x7-14-4",
+  "words": [
+   {
+    "w": "sample",
+    "m": "a small piece to try",
+    "e": "Please taste this free sample of our sweets."
+   },
+   {
+    "w": "weight",
+    "m": "how heavy something is",
+    "e": "The weight of this packet is two kilos."
+   },
+   {
+    "w": "trust",
+    "m": "to believe someone is honest",
+    "e": "My customers trust me because I never lie."
+   },
+   {
+    "w": "festival",
+    "m": "a day of celebration",
+    "e": "We keep the shop open late in the festival week."
+   },
+   {
+    "w": "repair",
+    "m": "to make something work again",
+    "e": "We sell watches and also repair old ones."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "How many pieces do you want, madam?",
+    "bad": [
+     "How much pieces do you want, madam?",
+     "How many piece do you want, madam?"
+    ],
+    "why": "Use 'how many' and a plural word for things you count."
+   },
+   {
+    "ok": "I am afraid we are closed now.",
+    "bad": [
+     "I am afraid we closing now are.",
+     "I afraid we are closed now."
+    ],
+    "why": "Use 'I am afraid' to say no politely."
+   },
+   {
+    "ok": "He has been our customer for years.",
+    "bad": [
+     "He is our customer since years.",
+     "He has our customer for years."
+    ],
+    "why": "Say 'has been' with 'for years'."
+   }
+  ],
+  "builds": [
+   "Please keep the bill with you",
+   "Our tailor can make it shorter"
+  ],
+  "talk": {
+   "role": "Mr. Norbu, a customer whose order has not come",
+   "scene": "Mr. Norbu paid five days ago but got nothing. Calm him.",
+   "lines": [
+    "I paid for a chair five days ago. Where is it?",
+    "Why did nobody call me?",
+    "Which day will it come now?",
+    "How can I trust you again?",
+    "Will you give me something for this delay?"
+   ]
+  },
+  "speak": "You work at a mobile shop. Handle a customer who wants to buy a phone but has a small budget.",
+  "v": 2
+ }
+]

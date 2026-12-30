@@ -1,0 +1,496 @@
+@3
+joint|shared by many family members|We live in a joint family of twelve people.
+traffic|cars and buses on the road|There is heavy traffic on this road at six.
+elder|older than another person|My elder brother has two children.
+temple|a place where Hindus pray|The old temple is on top of the hill.
+population|the number of people in a place|The population of Mumbai is very large.
+My grandmother tells very good stories.|My grandmother tell very good stories.|My grandmother is tells very good stories.|Use 'tells' with one person.
+This is the oldest fort in the state.|This is the older fort in the state.|This is the most oldest fort in the state.|Use 'the oldest' to compare one thing with all others.
+Our street has a lot of trees.|Our street have a lot of trees.|Our street has a lot of tree.|Use 'has' with one street, and 'trees' for many.
+My uncle has a small farm|The lake is near the old palace
+Olga, a student from Russia|Olga is new in India and wants to know about your family.|Hello! How many people live in your house?|Who is the oldest person in your family?|What does your father do?|Who cooks the food at home?|What do you all do together on Sundays?
+Describe your street from morning to night. What do you see and hear?
+twins|two children born together|The twins look the same, but one is taller.
+palace|the big house of a king|The king lived in a palace with a hundred rooms.
+helpful|ready to do things for others|Our neighbours are helpful when we are ill.
+river|a long line of moving water|People take boats across the river.
+modern|new and not old in style|The new airport looks very modern.
+My sister and I share a room.|My sister and I shares a room.|My sister and me shares a room.|Two people take the plain verb 'share'.
+Summers are very hot in our city.|Summers is very hot in our city.|Summers are very hotter in our city.|Use 'are' with 'summers'.
+There is a big market near my school.|There a big market near my school.|There are a big market near my school.|Use 'there is' with one thing.
+My cousin studies in a big college|People here speak three different languages
+Mr. Bora, a bus passenger from Assam|Mr. Bora is visiting your city for the first time.|Excuse me, are you from this city?|What is this city famous for?|Which food should I try here?|How are the people here?|Is it safe to walk at night?
+Compare two people in your family. How are they the same and how are they different?
+museum|a place that shows old things|We saw old swords and coins in the museum.
+funny|making people laugh|My uncle is so funny that we laugh all day.
+nephew|the son of your brother or sister|My sister's son, my nephew, is three years old.
+bazaar|a street with many small shops|You can buy cheap bangles in this bazaar.
+greenery|many plants and trees|I like the hills because of the greenery.
+Nobody in my family eats meat.|Nobody in my family eat meat.|Nobody in my family are eating meat.|Use 'eats' with 'nobody'.
+My city is not as big as Delhi.|My city is not as bigger as Delhi.|My city is not so big than Delhi.|Say 'as big as' to compare.
+We have lived here since 2010.|We are living here since 2010.|We live here since 2010.|With 'since', say 'have lived'.
+My grandfather planted these mango trees|The shops open late on Sundays
+Fiona, a video call friend from Ireland|Fiona has never seen India. Tell her about your home and city.|Hi! What can you see from your window?|What kind of house do you live in?|How is your city different from a village?|Which festival is the biggest in your family?|If I visit you, what will we do first?
+Talk about the best place in your city for a family picnic. Say how to get there and what to carry.
+stadium|a big place for sports|Fifty thousand people watched the match in the stadium.
+parents|your mother and father|My parents got married thirty years ago.
+hospital|a place for sick people|The nearest hospital has only two doctors.
+generous|happy to give to others|My aunt is generous and gives food to the poor.
+cheap|costing little money|Food is cheap here; you can eat for fifty rupees.
+My brother does not live with us.|My brother do not live with us.|My brother not live with us.|Use 'does not' with one person.
+The roads are wider than before.|The roads are more wider than before.|The roads is wider than before.|Use 'wider than', without 'more'.
+Everybody knows my father in this area.|Everybody know my father in this area.|Everybody are knowing my father in this area.|Use 'knows' with 'everybody'.
+The bus stand is always full|My mother runs a small shop
+Mr. Alam, a house owner|You want to rent Mr. Alam's flat. He asks about your family.|Good evening. How many people will live in the flat?|What do the members of your family do?|Where do you live now?|Why do you want to move to this area?|Do you have any pets or a vehicle?
+What is one thing you want to change in your city? Say why and how it can happen.
+@4
+invite|to ask someone to come|Whom will you invite to your wedding?
+explain|to make something clear|Can you explain this rule in easy words?
+often|many times|How often do you clean your room?
+allowed|permitted to do something|Are dogs allowed inside this park?
+weigh|to have a certain heaviness|How much does this bag weigh?
+Who told you about this place?|Who did told you about this place?|Who tell you about this place yesterday?|When 'who' does the action, do not use 'did'.
+Is the library open on Sundays?|Does the library open is on Sundays?|Is the library opens on Sundays?|Use 'is' before the subject with 'open'.
+How old is your younger brother?|How old your younger brother is?|What old is your younger brother?|In a question, 'is' comes before the person.
+Which train goes to Udaipur at night|Can I pay the fee next week
+Ms. Paul, a dance teacher|You want to join a dance class. This time, YOU ask the questions.|Welcome to my studio! What do you want to know?|The class is one hour. Do you want to ask about the days?|We meet three days a week. What else would you like to know?|Yes, beginners are welcome. Any question about the fee?|The first class is free. Is there anything else?
+You will meet your new teacher tomorrow. Say five questions you will ask and why.
+difference|the way two things are not the same|What is the difference between these two plans?
+spell|to say the letters of a word|How do you spell your last name?
+borrow|to take and give back later|May I borrow your pen for a minute?
+mean|to have a certain idea|What does this red sign mean?
+cancel|to stop something that was planned|Can I cancel my ticket and get my money back?
+Have you finished your homework yet?|Have you finish your homework yet?|Did you finished your homework yet?|After 'have you', use the third form.
+How did you learn to cook?|How you learned to cook?|How did you learned to cook?|After 'did', use the first form.
+What will happen if I am late?|What will happens if I am late?|What will happen if I will be late?|Use the plain verb after 'will', and 'am' after 'if'.
+Who is the owner of this shop|Where should I keep my wet umbrella
+Mr. Kabra, a job office worker|You want to know about jobs. Ask Mr. Kabra good questions.|Good morning. What kind of job are you looking for?|There are two jobs in shops. What do you want to know about them?|The first one is near the station. Any question about the timing?|The pay is ten thousand. Do you want to ask about holidays?|You can apply today. What else should I tell you?
+Your friend bought a new scooter. Ask five questions about it and guess the answers.
+@5
+sour|having a taste like lemon|I do not like curd when it is too sour.
+exciting|making you feel happy and full of energy|The last over of the match was very exciting.
+sweets|food with a lot of sugar|I avoid sweets because they are bad for my teeth.
+crowd|many people in one place|I stay at home on Diwali because I hate the crowd.
+comfortable|giving a nice, relaxed feeling|I wear cotton because it is comfortable in summer.
+I like tea more than coffee.|I like tea more then coffee.|I am like tea more than coffee.|Use 'than' to compare two things.
+She does not like getting up early.|She do not like getting up early.|She does not likes getting up early.|After 'does not', use the plain verb.
+What kind of music do you like?|What kind of music you like?|What kind of music are you like?|Ask with 'do you' and the plain verb.
+I hate long queues at the bank|My sister loves old black and white films
+Tashi, a friend choosing food for a party|Tashi wants to know what you like to eat. Give reasons.|I am ordering food for the party. What do you like?|Why do you like it?|Is there anything you do not eat?|Do you want ice cream or gulab jamun?|What should we drink?
+Do you like travelling by bus or by train? Give three reasons for your choice.
+hate|to dislike very much|I hate loud horns because they hurt my ears.
+season|one part of the year, such as winter|Winter is my best season because I love warm soup.
+healthy|good for your body|I eat fruit because it is healthy.
+cartoon|a film with drawn pictures|My little brother watches a cartoon after school.
+peaceful|calm, with no noise|I like the garden because it is so peaceful.
+I like him because he is honest.|I like him because of he is honest.|I like him because he honest.|After 'because', use a full sentence with a verb.
+He is not interested in politics.|He is not interested for politics.|He is not interesting in politics.|Say 'interested in'.
+We enjoyed the trip very much.|We enjoyed very much the trip it.|We enjoy the trip very much last week.|Say what you enjoyed first, and then 'very much'.
+I prefer walking because it is free|Nobody likes standing in the hot sun
+Mr. Nath, a travel agent planning your holiday|Mr. Nath wants to know what you like, to plan a good trip.|Do you like mountains or the sea?|Why is that your choice?|Do you enjoy long journeys?|What do you not like in a hotel?|What do you want to do on the last day?
+Talk about a job you would love to do and a job you would never do. Give reasons.
+@6
+bought|got something by paying|I bought a new pen for five rupees.
+caught|got hold of something that was moving|He caught the ball with one hand.
+hurried|moved very fast|We hurried to the station because we were late.
+knocked|hit a door to call someone|Somebody knocked on our door at night.
+dropped|let something fall|She dropped the plate and it broke.
+It was raining when we left home.|It was rain when we left home.|It is raining when we left home.|Use 'was raining' for a past action that was going on.
+My father drove us to the airport.|My father drived us to the airport.|My father was drove us to the airport.|The past of 'drive' is 'drove'.
+I had no money in my pocket.|I have no money in my pocket yesterday.|I had not money in my pocket.|The past of 'have' is 'had'.
+The dog ate my lunch yesterday|We took a photo with the singer
+Nurse Mary, a nurse at a hospital|You fell from your bicycle. Tell Nurse Mary what happened.|Oh, your knee is bleeding! What happened?|Where did you fall?|Was anyone with you?|What did you do after you fell?|Did you hurt any other part?
+Tell a story about the first time you travelled alone. How did you feel?
+opened|moved a door so that it was not shut|I opened the window because it was hot.
+found|discovered something that was lost|She found her ring under the bed.
+helped|made work easier for someone|A stranger helped me to push the car.
+stopped|did not move any more|The rain stopped after one hour.
+cried|had tears in the eyes|The baby cried until his mother came.
+We were happy to see him again.|We was happy to see him again.|We were happy to saw him again.|Use 'were' with 'we', and the plain verb after 'to'.
+He put the keys on the table.|He putted the keys on the table.|He was put the keys on the table.|The past of 'put' is also 'put'.
+They left before the film ended.|They leaved before the film ended.|They did left before the film ended.|The past of 'leave' is 'left'.
+My friend waited outside for me|We heard a strange sound last night
+Rinku, a friend who missed class|Rinku was ill yesterday. Tell Rinku everything about the class.|I was ill yesterday. What did you do in class?|What did the teacher say about the test?|Did anyone ask about me?|What was the most interesting part?|Did the teacher give any homework?
+Tell a story about a gift you received. Who gave it, when, and why was it special?
+painted|put colour on something|We painted our house blue last summer.
+invited|asked someone to come|They invited two hundred people to the party.
+travelled|went from one place to another|My uncle travelled to Nepal by bus.
+burnt|damaged by fire or heat|The roti was burnt, but I ate it.
+won|came first in a game|Our school won the match by two goals.
+Where were you at nine last night?|Where was you at nine last night?|Where you were at nine last night?|Use 'were' before 'you' in a past question.
+She made tea for all of us.|She maked tea for all of us.|She did made tea for all of us.|The past of 'make' is 'made'.
+I was not at home on Monday.|I were not at home on Monday.|I did not at home on Monday.|Use 'was not' with 'I'.
+Our team lost the final match|The children slept in the car
+Mr. Bakshi, a train ticket checker|You lost your ticket on the train. Explain what happened.|Ticket, please. You cannot find it? What happened?|When did you last see it?|Where did you buy it?|Did anyone sit next to you?|Do you have a message on your phone about the ticket?
+Tell the story of a day when you helped someone. What did you do and what happened after that?
+chased|ran after someone|Two dogs chased the cat up a tree.
+fainted|fell down and did not know anything|The boy fainted because of the strong sun.
+wrote|put words on paper|I wrote a letter to my grandmother.
+shared|gave a part to others|We shared one pizza between four people.
+escaped|got away from danger|The parrot escaped from its cage.
+The police came after one hour.|The police comed after one hour.|The police was came after one hour.|The past of 'come' is 'came'.
+I thought the shop was closed.|I thinked the shop was closed.|I thought the shop is close yesterday.|The past of 'think' is 'thought'.
+Nobody told me about the change.|Nobody telled me about the change.|Nobody did told me about the change.|The past of 'tell' is 'told'.
+The lights went out during dinner|My sister cut her long hair yesterday
+Sweety, a cousin who loves mystery stories|A strange thing happened at your home last night. Tell Sweety.|You sound excited! What happened last night?|What time was it?|Who else was awake?|What did you do then?|So what was it in the end?
+Describe your last school day. What did you do, say and feel?
+@7
+patience|staying calm while you wait|It takes patience to teach a small child.
+result|what you get after work|The result of the exam came on Friday.
+discover|to find something new|I began to discover new things about myself.
+choice|the act of picking one thing|Joining this class was the best choice I made.
+strong|having a lot of power|Hard times made my mother strong.
+I was afraid to speak in class.|I was afraid to speaking in class.|I were afraid to speak in class.|After 'afraid to', use the plain verb.
+I like to read before I sleep.|I like read before I sleep.|I am like to read before I sleep.|After 'like', use 'to' and the plain verb.
+My teacher asked me why I was late.|My teacher asked me why was I late.|My teacher ask me why I was late yesterday.|Inside a sentence, say 'why I was', not 'why was I'.
+My story starts in a small village|I made two new friends this week
+Mr. Salman, a radio host|Mr. Salman wants to hear your story on the radio.|Welcome to the show! Where does your story begin?|What did you want to become as a child?|Who changed your life?|What do you do in a normal day now?|Where will we see you after five years?
+Describe your family, your city and your day in one short story.
+grandparents|the parents of your mother or father|I lived with my grandparents until I was ten.
+practise|to do again and again to get better|I practise ten new sentences every night.
+healthy|not sick|My grandfather walks daily and stays healthy.
+respect|a good feeling for someone you admire|I have great respect for my first teacher.
+simple|easy, not difficult|My father lives a simple life with few things.
+I have two sisters and one brother.|I have two sister and one brother.|I has two sisters and one brother.|Use 'sisters' for more than one.
+Last year I worked in a factory.|Last year I work in a factory.|Last year I was work in a factory.|Use the past form with 'last year'.
+What makes you happy in life?|What make you happy in life?|What does makes you happy in life?|Use 'makes' when 'what' does the action.
+I ask questions without fear now|My mother is my best teacher
+Ms. Bose, a book writer|Ms. Bose writes about the lives of young people. Tell her yours.|I write real stories. Can you tell me who you are?|What is your happiest memory?|What was the hardest day of your life?|What do you like about yourself?|What title should I give to your story?
+Tell the story of one person in your family. Use the past and the present.
+progress|getting better step by step|My teacher is happy with my progress in one week.
+regular|happening at the same time each day|I keep a regular time for my English practice.
+shy|not comfortable with new people|I was so shy that I hid behind my mother.
+hope|to want something to happen|I hope to get a good job this year.
+remember|to keep in your mind|I still remember my first day at school.
+I got up early and went for a walk.|I got up early and go for a walk.|I get up early and went for a walk yesterday.|Keep both verbs in the past.
+Do you want to hear my story?|Are you want to hear my story?|Do you want hear my story?|Ask with 'do you', and use 'to' after 'want'.
+I like cooking because it relaxes me.|I like cooking because it relax me.|I like cooking because of it relaxes me.|Use 'relaxes' with 'it'.
+We live near a very old fort|I will not stop after this week
+Sunny, a friend you meet after ten years|Sunny was your school friend. Tell Sunny about your life.|Wow, is it really you? How have you been?|What did you do after school?|How is your family?|What are you learning these days?|Do you remember any funny day from our school?
+Say what you learned this week in English. Give one example from each day you remember.
+advice|words that help you decide|My uncle gave me good advice about money.
+village|a small place outside a city|My village has one school and no hospital.
+begin|to start|My days begin with a glass of warm water.
+famous|known by many people|One day I want to be a famous singer.
+difficult|not easy|The first month in the hostel was difficult.
+My life has changed a lot.|My life have changed a lot.|My life has change a lot.|Use 'has' with 'my life' and then the third form.
+I do not want to give up.|I not want to give up.|I do not want give up.|Use 'do not want to' and the plain verb.
+I am happier than I was before.|I am more happier than I was before.|I am happy than I was before.|Use 'happier than', without 'more'.
+Nobody believed that I could do it|I still have the first book I read
+Mrs. Lepcha, a guest at your institute|Mrs. Lepcha gives a prize for the best life story. Tell yours.|Please tell me, where were you born?|What problem did you face in your life?|How did you solve it?|Who are you thankful to?|If you win the prize, what will you do?
+Tell a story called 'The day I felt proud'. Give it a beginning, a middle and an end.
+@8
+clinic|a small place where a doctor works|I rang the clinic to ask for a doctor.
+appointment|a fixed time to meet someone|My appointment with the doctor is at five.
+mobile|a phone that you carry|I left my mobile in the taxi.
+noise|loud and unpleasant sound|There is a lot of noise here, so please speak up.
+details|small pieces of information|Send me the bank details by SMS.
+Is Mr. Khan there, please?|Is there Mr. Khan is, please?|Does Mr. Khan there, please?|Use 'is' to ask if a person is there.
+I think you have the wrong number.|I think you have wrong the number.|I am think you have the wrong number.|Say 'the wrong number'.
+Could you tell him to call me?|Could you tell him call me?|Could you telling him to call me?|After 'tell him', use 'to' and the plain verb.
+My battery is about to die|Let me write down your number
+Kavya, a hotel booking agent|Book a hotel room on the phone. Be clear and polite.|Hotel Blue Star, good evening. How can I help you?|For which dates do you need the room?|How many guests will stay?|Do you want a room with AC?|May I have your name and phone number?
+You are late for a meeting. Practise the phone call: say sorry, give the reason and the new time.
+answer|to pick up a call|I rang him twice, but he did not answer.
+minute|sixty seconds|Can you hold the line for a minute?
+polite|having good manners|She stayed polite, although the man shouted on the phone.
+number|a group of digits to call|You have the wrong number, there is no Raju here.
+booking|keeping a seat or room for later|I called the hotel to cancel my booking.
+She has just gone out for lunch.|She has just go out for lunch.|She is just gone out to for lunch.|After 'has just', use the third form 'gone'.
+Shall I ask her to call you?|Shall I asking her to call you?|Shall I to ask her to call you?|After 'shall I', use the plain verb.
+I am sorry, I did not hear that.|I am sorry, I did not heard that.|I am sorry, I not hear that.|After 'did not', use the first form.
+The call dropped in the middle|He never picks up my calls
+Mr. Gomes, a car repair shop owner|Your scooter is at the repair shop. Call and ask about it.|Hello, City Garage. Who is this?|Which scooter is yours?|The brake was also bad. Shall I change it?|It will cost five hundred more. Is that okay?|When will you come to pick it up?
+Leave a voice message for your friend about a change of plan. Say what, when and where.
+order|to ask for something you will buy|I want to order two pizzas for home.
+emergency|a sudden and dangerous situation|Call this number only in an emergency.
+charge|power inside a phone|My phone has only two percent charge left.
+echo|a sound that comes back again|I hear my own voice again; there is an echo.
+video|moving pictures|Let us do a video call so I can see the baby.
+How long will the delivery take?|How long the delivery will take?|How long will the delivery takes?|In a question, 'will' comes before the subject.
+Can you hear me clearly now?|Can you hears me clearly now?|Are you can hear me clearly now?|After 'can you', use the plain verb.
+I have been trying to reach you.|I have been try to reach you.|I am been trying to reach you.|After 'have been', use the 'ing' form.
+Do not call after ten at night|My mother wants to talk to you
+Ali, a pizza shop worker|Order food on the phone. Answer all of Ali's questions.|Hello, Pizza Corner! What would you like to order?|Which size do you want?|Would you like a cold drink with it?|What is your address?|Is there a landmark near your house?
+Practise a call to the police or an ambulance. Say who you are, where you are and what happened.
+interview|a meeting to get a job|They called me for an interview on Monday.
+address|where a person lives|Please message me your address so I can find it.
+instead|in place of another thing|I cannot talk now, so please text me instead.
+whom|which person|To whom am I speaking?
+connection|the link between two phones|The connection is weak in the hills.
+What time should I call you?|What time I should call you?|What time should I calling you?|In a question, 'should' comes before 'I'.
+There was no answer from the office.|There was no any answer from the office.|There were no answer from the office.|Say 'no answer', without 'any'.
+I got your number from Sameer.|I get your number from Sameer yesterday.|I was got your number from Sameer.|The past of 'get' is 'got'.
+Please ask her to wait outside|The manager is on another call
+Ms. Naomi, an HR assistant calling about a job|Ms. Naomi calls you about a job you applied for.|Hello, am I speaking to the person who applied for the office job?|Is this a good time to talk?|Are you still looking for a job?|Can you come for an interview on Friday?|Do you know how to reach our office?
+Your internet is not working. Practise the call to the company from hello to goodbye.
+@9
+locker|a small safe box in a bank|She keeps her gold in a bank locker.
+slip|a small piece of paper|Fill this pink slip to put money in your account.
+nominee|a person who gets the money if you die|I wrote my wife's name as the nominee.
+window|the place where the clerk sits|Stamps are sold at window number two.
+renew|to make valid for more time|I have to renew my licence before March.
+Which counter should I go to?|Which counter I should go to?|Which counter should I going to?|In a question, 'should' comes before 'I'.
+My card is not working in the machine.|My card not working in the machine.|My card is not work in the machine.|Use 'is not' with the 'ing' form.
+I was standing here before you.|I was stand here before you.|I were standing here before you.|Use 'was' with 'I' and the 'ing' form.
+The clerk asked for my father's name|I put the money in my account
+Mr. Kurian, a gas company office worker|You want a new gas connection. Answer Mr. Kurian.|Good morning. Is this for a new connection?|How many people are there in your family?|Do you live in your own house or a rented one?|Did you bring your address proof?|When can our man visit your home?
+Explain to your grandmother how to take money out of an ATM. Give simple steps.
+password|a secret word for your account|Never tell your bank password to a caller.
+rupees|the money of India|The form costs twenty rupees.
+urgent|needing action at once|It is urgent; the last date is today.
+correct|to make right|Please correct the spelling of my name.
+minimum|the smallest amount allowed|You must keep a minimum of one thousand in the account.
+Can I get a receipt for this?|Can I getting a receipt for this?|Can I to get a receipt for this?|After 'can I', use the plain verb.
+You have not signed the last page.|You have not sign the last page.|You has not signed the last page.|After 'have not', use the third form.
+The office opens at ten o'clock.|The office open at ten o'clock.|The office is opens at ten o'clock.|Use 'opens' with one office.
+Someone took money from my account|I need change for five hundred rupees
+Ms. Jacob, a hospital counter clerk|You bring your mother to the hospital. Give the details.|Hello. Who is the patient?|How old is she?|What problem does she have?|Has she come here before?|Which doctor do you want to see?
+A clerk is busy on the phone while you wait. Say how you will ask for help politely.
+savings|money that you keep for later|He put his savings in the post office.
+ticket|a paper that lets you travel|I bought a ticket to Kota for ninety rupees.
+submit|to give a form to an office|You must submit this form before the third of June.
+fine|money you pay for breaking a rule|I paid a fine because my bill was late.
+translate|to change into another language|Can you translate this Hindi letter for the officer?
+How much is the fee for this?|How much the fee is for this?|How much are the fee for this?|In a question, 'is' comes before 'the fee'.
+I came here two days ago.|I come here two days ago.|I have came here two days ago.|With 'ago', use the simple past.
+Do these papers need a stamp?|Does these papers need a stamp?|Do these papers needs a stamp?|Use 'do' with more than one paper.
+Write the date in this small box|The line is moving very slowly today
+Mr. Hussain, a cinema ticket seller|You want tickets for a film with your family.|Next, please. Which film do you want to watch?|Which show, six or nine o'clock?|How many tickets do you need?|Do you want seats in front or at the back?|How will you pay?
+You need a copy of your birth certificate. Explain this at the office and answer possible questions.
+clerk|a person who works in an office|The clerk told me to come after lunch.
+account|a place in the bank for your money|My salary goes into my bank account.
+original|the first and real one, not a copy|Show the original certificate, not a photocopy.
+lunch|the meal in the middle of the day|The staff eat lunch from one to two.
+owner|the person who has something|The owner of the house must sign here.
+Is there any charge for this service?|Is there have any charge for this service?|Are there any charge for this service?|Use 'is there' with one charge.
+I would like to change my address.|I would like to changing my address.|I would like change my address.|After 'would like', use 'to' and the plain verb.
+Nobody told me about this rule.|Nobody telled me about this rule.|Nobody tell me about this rule yesterday.|The past of 'tell' is 'told'.
+I have to pay the water bill|Your photo must be in colour
+Ms. Rozario, an airport counter worker|You are flying for the first time. Answer at the counter.|Good morning. Where are you flying today?|May I see your ticket and identity card?|How many bags do you have?|Would you like a window seat?|Is there anything sharp in your bag?
+Your money did not come out of the ATM, but your account shows less. Explain it at the bank.
+@10
+narrow|not wide|The street is so narrow that no car can enter.
+stairs|steps that go up or down|Climb the stairs to reach the first floor.
+second|coming after the first|Take the second left, not the first.
+past|further than a place|Go past the school and you will see a well.
+arrow|a sign that shows which way|Follow the red arrow painted on the wall.
+Is this the right way to the zoo?|Is this right the way to the zoo?|Is this the right way for go to the zoo?|Say 'the right way to' a place.
+Turn right when you see the temple.|Turn right when you will see the temple.|Turning right when you see the temple.|After 'when', use the simple present.
+The bus goes from this side.|The bus go from this side.|The bus is goes from this side.|Use 'goes' with one bus.
+Keep walking until you reach the river|The post office is above the bakery
+Marta, a hotel guest from Spain|Marta wants to go out from the hotel. Tell her the way.|Good morning! How do I get to the old market?|Can I walk or should I take an auto?|What will I see on the way?|How will I know that I have reached?|What is the last time to come back?
+Explain how to go from your home to the nearest hospital, in the shortest way.
+gate|a big door in a wall or fence|Wait for me outside the main gate.
+station|the place where trains stop|The train will reach the station at noon.
+circle|a round place where roads meet|Drive around the circle and take the third road.
+between|in the middle of two things|The shop is between the bank and the school.
+floor|one level of a building|My office is on the top floor.
+Which bus should I take from here?|Which bus I should take from here?|Which bus should I taking from here?|In a question, 'should' comes before 'I'.
+My house is far from the station.|My house is far to the station.|My house far from the station.|Say 'far from' a place.
+Get off the bus at the third stop.|Get off from the bus in the third stop.|Getting off the bus at the third stop.|Say 'get off the bus', and 'at' a stop.
+You will pass two small bridges|The road on the right is closed
+Bharat, a truck driver from another state|Bharat has a big truck and does not know your town.|Brother, which road goes to the vegetable market?|Can a big truck go on that road?|Where should I turn?|Is there a place to park?|Where can I get food at this hour?
+Describe the inside of your institute. Say where the office, labs and washrooms are.
+outside|not in a building|The auto stand is just outside the hospital.
+wall|a side of a room or garden|There is a big painting on the wall.
+petrol|what most cars run on|We stopped to put petrol in the car.
+square|an open place in a town|People meet in the town square every evening.
+building|a thing with walls and a roof|It is the tallest building on this street.
+There are shops on both sides.|There is shops on both sides.|There are shops on both side.|Use 'there are' and 'sides' for more than one.
+You can see it from far away.|You can seeing it from far away.|You can to see it from far away.|After 'can', use the plain verb.
+How far do I have to walk?|How far I have to walk?|How far do I has to walk?|Use 'do' before 'I' in a question.
+Our shop faces the city park|Walk along the wall of the fort
+Mrs. Sen, an old lady at a crossing|Mrs. Sen cannot see well. Help her to find the clinic.|Child, can you help me? Where is Dr. Roy's clinic?|Is it on this side of the road?|How many steps are there?|What is next to the clinic?|Can you walk with me?
+A lost child knows only the name of a park near home. Say how you will help the child reach home.
+paper|a thin thing that you write on|I drew the way to my house on a piece of paper.
+bank|a place that keeps money|Turn left after the bank with the blue board.
+metro|a fast city train|Take the metro to avoid the traffic.
+wrong|not correct|We took the wrong road and got lost.
+visitor|a person who comes to see a place|Every visitor must write a name at the gate.
+We are almost there, just two minutes more.|We almost there, just two minutes more.|We are almost there, just two minute more.|Use 'are' with 'we', and 'minutes' for two.
+Do not cross when the light is red.|Do not crossing when the light is red.|No cross when the light is red.|Use 'do not' and the plain verb.
+I will wait for you near the gate.|I will wait you near the gate.|I will waiting for you near the gate.|Say 'wait for' a person.
+The parking is under the building|Show this address to the auto driver
+Nikita, a friend on her way to your party|Nikita is driving and calls you for directions.|Hi, I just crossed the river. Now where do I go?|I see two roads. Which one is it?|There is a school here. Did I go too far?|What is near your house?|Will you come down and meet me?
+You are a tour guide. Tell a group how to walk around the old city in one hour.
+@11
+stain|a dirty mark|There is a tea stain on my new shirt.
+crack|a thin broken line|The phone screen has a crack in one corner.
+cancel|to stop an order or plan|Please cancel my order because it is too late.
+charged|asked someone to pay|You charged me twice for one coffee.
+rude|not polite|The guard was rude and pushed the old man.
+The lift has stopped working again.|The lift has stop working again.|The lift have stopped working again.|After 'has', use the third form 'stopped'.
+I asked for tea, not for coffee.|I ask for tea, not for coffee before.|I was asked for tea, not coffee, from him.|Use the past form 'asked' for a finished action.
+When will my phone be ready?|When my phone will be ready?|When will my phone ready?|In a question, 'will' comes before the subject, with 'be'.
+The soup has a hair in it|You promised to call me back yesterday
+Ms. Zaidi, a bus company officer|Your bus left early and you missed it. Complain politely.|Hello, how may I help you?|What time did the bus leave?|What time was written on your ticket?|How did you travel after that?|Do you want your money back or a new ticket?
+Your new mobile phone gets very hot. Explain the problem at the shop and ask for a clear answer.
+noisy|making too much sound|The room next to mine is noisy after midnight.
+smell|what your nose notices|There is a bad smell coming from the kitchen.
+empty|with nothing inside|I opened the packet and it was empty.
+polite|having good manners|Being polite helps more than shouting.
+wait|to stay until something happens|I cannot wait any longer, I have a train.
+This is not the size I asked for.|This is not the size I ask for it.|This not the size I asked for.|Use 'is not', and do not add 'it' at the end.
+Your men did not finish the work.|Your men did not finished the work.|Your men not finish the work.|After 'did not', use the first form.
+Can you give me a new one instead?|Can you giving me a new one instead?|Can you gave me a new one instead?|After 'can you', use the plain verb.
+The water in the shower is cold|I am not happy with this haircut
+Mr. Wilson, a school bus manager|The school bus is late every day. Talk about your younger brother's problem.|Good morning. Is there a problem with the bus?|How late does it come?|Since when has this been happening?|Did you talk to the driver?|What would you like us to do?
+The street light near your home has been off for a month. Complain to the city office.
+heavy|having a lot of weight|The bag broke because it was too heavy.
+spoiled|gone bad and not safe to eat|The milk is spoiled; it smells terrible.
+number|digits used to find something|My complaint number is four five two.
+unfair|not right or equal|It is unfair to charge me for your mistake.
+promise|words that say you will do it|You made a promise to send a man today.
+I have already paid for this.|I have already pay for this.|I am already paid for this.|After 'have already', use the third form 'paid'.
+The washing machine makes a strange sound.|The washing machine make a strange sound.|The washing machine is makes a strange sound.|Use 'makes' with one machine.
+I do not want to argue with you.|I not want to argue with you.|I do not want argue with you.|Use 'do not want to' and the plain verb.
+Nobody came to repair our water tap|The colour is not like the photo
+Ms. Pavithra, a phone company worker|Your balance was cut without any reason. Explain and ask for help.|Welcome to City Mobile. What is your problem today?|How much money was cut?|Did you start any new service?|When did you see it first?|I will return the money in two days. Is that fine?
+A tailor made your dress too tight. Tell the tailor politely what to change and by when.
+insect|a very small animal with six legs|I found an insect in my salad.
+electrician|a person who repairs lights and wires|The electrician came, but the fan still does not work.
+calm|not angry|I stayed calm and told him the problem again.
+different|not the same|The bag you sent is different from the picture.
+repair|to make something work again|How much will it cost to repair this cooler?
+How many times must I call you?|How many times I must call you?|How many time must I call you?|In a question, 'must' comes before 'I'; use 'times'.
+It worked for only three days.|It work for only three days.|It was work for only three days.|Use the past form 'worked'.
+I would be happy with an exchange.|I would happy with an exchange.|I would being happy with an exchange.|Use 'be' after 'would'.
+The driver took a much longer road|Please write my complaint in your register
+Mr. Rana, a gas agency manager|Your gas cylinder is leaking. Speak clearly and quickly.|Hello, what is the problem?|Is the smell strong?|Did you close the cylinder and open the windows?|Who is at home now?|What is your exact address?
+You booked a window seat but got a middle one. Explain it to the staff without getting angry.
+@12
+sunny|bright because of the sun|What a sunny day after so much rain!
+family|parents, children and relatives|My family is coming to see me tomorrow.
+cricket|a game with a bat and ball|Do you watch cricket or football?
+delicious|tasting very good|This biryani is delicious; who cooked it?
+relative|a person in your family|He is a relative of the bride, her uncle I think.
+Are you enjoying the party so far?|Do you enjoying the party so far?|Are you enjoy the party so far?|Use 'are you' with the 'ing' form.
+I have not seen you for a long time.|I have not see you for a long time.|I did not seen you for a long time.|After 'have not', use the third form 'seen'.
+Where did you buy this lovely scarf?|Where you bought this lovely scarf?|Where did you bought this lovely scarf?|After 'did', use the first form.
+The food smells really good today|I also come here every Sunday
+Mr. Roy, a man waiting at the barber shop|Both of you are waiting for a haircut. Start a light chat.|Long line today, isn't it?|Do you always come to this barber?|Do you live around here?|What do you do?|Did you watch the match last night?
+You sit next to a new student in class. Show how you will start talking and keep the chat going.
+winter|the cold season|I love winter because I can drink hot soup.
+children|young boys and girls|How old are your children now?
+restaurant|a place where you buy and eat meals|There is a new restaurant near the lake.
+dance|to move your body to music|Everyone got up to dance at the wedding.
+agree|to think the same|It is too hot, don't you agree?
+You must be tired after the journey.|You must tired after the journey.|You must being tired after the journey.|Use 'must be' before 'tired'.
+My son is the same age as yours.|My son is same the age as yours.|My son is the same age than yours.|Say 'the same age as'.
+Have a nice day and take care.|Having a nice day and take care.|Have nice a day and take care.|Say 'have a nice day'.
+Your daughter dances very well|I hope the rain stops soon
+Mrs. Pillay, a patient in the waiting room|You and Mrs. Pillay wait for the same doctor.|Is the doctor always this late?|Have you been waiting long?|Did you come from far?|Is it only a check-up for you?|What do you do to pass the time?
+Say how you will talk to your friend's parents when you visit their home for the first time.
+coffee|a hot brown drink|Would you like some coffee with milk?
+summer|the hottest season|Where do you go in the summer holidays?
+photo|a picture from a camera|Can you take a photo of us, please?
+school|a place where children learn|We went to the same school as children!
+interesting|making you want to know more|Your job sounds interesting; tell me about it.
+Which part of the city are you from?|Which part of the city you are from?|Which part of the city are you come from?|In a question, 'are' comes before 'you'.
+I started learning English last month.|I start learning English last month.|I have started learning English last month.|With 'last month', use the simple past.
+That sounds like a lot of fun.|That sound like a lot of fun.|That is sounds like a lot of fun.|Use 'sounds' with 'that'.
+We have a common friend in Delhi|Is this seat free or taken
+Coach Anthony, a sports teacher at the park|You see Coach Anthony with a football team.|Hello! Do you like football?|Did you play any game in school?|Do you come to this park often?|How do you keep yourself fit?|Would you like to join us on Saturday?
+Talk about a person you met by chance and what you talked about.
+shopping|buying things from shops|I did my Diwali shopping in one day.
+village|a small place outside a city|I grew up in a village with only forty houses.
+dress|clothes, often worn by women|What a beautiful dress; is it new?
+sleepy|wanting to sleep|I feel sleepy after a big lunch.
+together|with each other|Let us have tea together some day.
+Did you have any trouble finding the place?|Did you had any trouble finding the place?|Do you had any trouble finding the place?|After 'did', use the first form 'have'.
+My brother works in the same office.|My brother work in the same office.|My brother is work in the same office.|Use 'works' with one person.
+I must go now, my bus is here.|I must to go now, my bus is here.|I must going now, my bus is here.|After 'must', use the plain verb.
+It was nice to see everyone again|The music here is a little loud
+Chef Marco, a cook at a wedding party|You liked the food and meet Chef Marco. Start a chat.|Hello! Did you enjoy the food?|Which dish did you like most?|Can you cook too?|What do you eat at home on Sundays?|Whose side are you from, the bride or the groom?
+Name five safe topics for a chat with a stranger and two topics to avoid. Explain why.
+@13
+message|words sent to someone|I sent him a message, but he has not read it.
+scan|to make a digital copy of paper|Put the paper on the glass and scan it.
+page|one side of a paper or a screen on a website|Go to the last page of the document.
+signal|the power a phone gets from a tower|Your phone has no signal inside this room.
+upgrade|to change to a newer, better one|It is time to upgrade this ten year old computer.
+Hold this key for five seconds.|Hold this key since five seconds.|Holding this key for five seconds.|Use 'for' with a length of time.
+The computer has become very slow.|The computer has became very slow.|The computer have become very slow.|After 'has', use 'become', not 'became'.
+How do I make the letters bigger?|How I make the letters bigger?|How do I making the letters bigger?|Ask with 'do I' and the plain verb.
+Never click on a link from strangers|Your photos are safe in this folder
+Raju kaka, a tea seller who wants online payment|Raju kaka wants to take money by phone. Teach him.|Beta, customers ask for online payment. What do I need?|Do I need a bank account for it?|What is this square picture with black dots?|How will I know that the money has come?|What should I never tell anyone?
+Explain how to search for something on Google, so that a seven year old child can do it.
+window|one box with a program on the screen|Close this window by clicking the cross at the top.
+internet|what joins computers of the world|Without the internet, this video will not play.
+login|to enter a system with your name|You need a name and a password to login.
+plug|to connect to electricity|First plug the charger into the wall.
+document|a file with writing|Save your document before you shut the computer.
+This button turns the sound off.|This button turn the sound off.|This button is turns the sound off.|Use 'turns' with one button.
+You do not have to pay for it.|You not have to pay for it.|You do not have pay for it.|Say 'do not have to' and the plain verb.
+Wait until the light becomes green.|Wait until the light will become green.|Waiting until the light becomes green.|After 'until', use the simple present.
+Move the mouse to the left corner|The file will open in a new window
+Mrs. Barua, a doctor who writes on paper|Mrs. Barua wants to keep patient names on a computer.|I have five hundred patients. Can a computer keep all the names?|How do I find one name quickly?|What if the computer breaks?|Can someone steal the names?|How long will it take me to learn?
+Explain what a computer virus is and three ways to keep a computer safe.
+recording|saved sound or video|Listen to the recording of your own voice.
+contact|a saved name and number|Save my number as a new contact.
+memory|space to keep things in a phone|The phone memory is full of old videos.
+cable|a thick wire|Join the printer and the computer with this cable.
+restart|to switch off and on again|If the phone hangs, restart it.
+I will show you how it works.|I will show you how does it work.|I will showing you how it works.|Inside a sentence, say 'how it works'.
+Click here to see your marks.|Click here for see your marks.|Clicking here to see your marks.|Use 'to' and the plain verb for a purpose.
+Has the video finished loading yet?|Has the video finish loading yet?|Is the video finished to loading yet?|After 'has', use the third form 'finished'.
+The camera is behind the phone|You can listen to songs without internet
+Mr. Fakir, a driver learning to use maps|Mr. Fakir wants to use a map app in his taxi.|My phone has a map. How do I open it?|Where do I write the place name?|What does the blue line mean?|It is talking to me! Can I change the language?|Will it work in a village without internet?
+Explain the difference between copy and cut to a new computer student.
+printer|a machine that puts words on paper|The printer has no paper in it.
+type|to write with a keyboard|I can type forty words in a minute.
+online|using the internet|I paid the fee online from my home.
+icon|a small picture on a screen|Tap the green icon to make a call.
+space|room to put or keep something|Delete old films to make space on your phone.
+It is easier than it looks.|It is more easier than it looks.|It is easy than it looks.|Use 'easier than', without 'more'.
+Someone has changed my password.|Someone have changed my password.|Someone has change my password.|Use 'has' with 'someone' and then the third form.
+Let the phone charge for an hour.|Let the phone to charge for an hour.|Let the phone charging for an hour.|After 'let', use the plain verb.
+Choose the language that you know best|This program counts the money for you
+Sister Agnes, a hostel head|Sister Agnes wants to take a video class. Help her to start.|I have to teach on video tomorrow! What do I need?|Where should I keep the camera?|How do the students join?|They cannot hear me. What should I check?|How do I show them my book?
+Explain how to make a strong password and why people should not use their birthday.
+@14
+bill|a paper that shows what to pay|Here is your bill, sir, it is six hundred rupees.
+counter|the table where you pay|Please pay at the counter near the door.
+quickly|in a short time|I will pack your things quickly.
+choose|to pick one|Take your time and choose the one you like.
+warm|a little hot|This jacket is warm enough for Shimla.
+What colour are you looking for?|What colour you are looking for?|What colour are you look for?|In a question, 'are' comes before 'you'.
+These shoes are made of leather.|These shoes are make of leather.|This shoes are made of leather.|Say 'made of', and 'these' for more than one.
+I can give you ten percent off.|I can giving you ten percent off.|I can to give you ten percent off.|After 'can', use the plain verb.
+We will send it to your home|The last piece was sold this morning
+Ms. Preeti, a customer with a crying child|Ms. Preeti is in a toy shop and is tired. Help her kindly.|My son has been crying for an hour! What can you show him?|Is it safe for a small child?|Does it need batteries?|It is costly. Do you have something cheaper?|Can you pack it fast?
+Sell a computer course to a parent. Say what the child will learn, the time and the fee.
+cash|notes and coins|Do you want to pay by card or cash?
+soft|not hard|Feel this towel, it is very soft.
+expensive|costing a lot|It is expensive because it is pure silk.
+regret|to feel sorry about a choice|Buy this one and you will not regret it.
+corner|the place where two walls meet|The rice bags are in the corner of the shop.
+Thank you for shopping with us today.|Thank you for shop with us today.|Thank you to shopping with us today.|After 'for', use the 'ing' form.
+Is there anything else you need?|Is there anything else do you need?|Are there anything else you need?|After 'anything else', say 'you need'.
+This phone was launched last month.|This phone was launch last month.|This phone is launched last month.|Use 'was' and the third form.
+Both colours are in the same price|A new stock will arrive on Friday
+Mr. Edwin, a customer who thinks your price is high|Mr. Edwin saw the same bag for less in another shop.|Eight hundred for this bag? Why so much?|The next shop sells it for six hundred. What do you say?|How is yours better?|What if it breaks in a month?|What is your last price?
+A customer comes one minute before closing time. Say what you will do and tell them.
+umbrella|a thing that keeps you dry|It is raining, would you like to see an umbrella?
+pair|two things used together|I need a pair of black socks.
+heavy|having a lot of weight|The rice bag is heavy, so my boy will carry it.
+change|money given back|Here is your change, thirty rupees.
+complain|to say that you are not happy|If you want to complain, please speak to the manager.
+You may sit here while I check.|You may sitting here while I check.|You may to sit here while I check.|After 'may', use the plain verb.
+Our shop is open on all days.|Our shop is opens on all days.|Our shop open on all days.|Use 'is open'.
+I will find out and tell you.|I will find out and telling you.|I will found out and tell you.|After 'will', use the plain verb for both actions.
+This cloth does not lose its colour|You can return it if it breaks
+Ms. Hema, a customer ordering a birthday cake|Take the full cake order from Ms. Hema.|Hello, I need a cake for tomorrow. Can you make it?|Which flavours do you have?|Can you write a name on it?|How much will a one kilo cake cost?|At what time can I collect it?
+A customer left a wallet in your shop. Tell the story of what you did from start to finish.
+sample|a small piece to try|Please taste this free sample of our sweets.
+weight|how heavy something is|The weight of this packet is two kilos.
+trust|to believe someone is honest|My customers trust me because I never lie.
+festival|a day of celebration|We keep the shop open late in the festival week.
+repair|to make something work again|We sell watches and also repair old ones.
+How many pieces do you want, madam?|How much pieces do you want, madam?|How many piece do you want, madam?|Use 'how many' and a plural word for things you count.
+I am afraid we are closed now.|I am afraid we closing now are.|I afraid we are closed now.|Use 'I am afraid' to say no politely.
+He has been our customer for years.|He is our customer since years.|He has our customer for years.|Say 'has been' with 'for years'.
+Please keep the bill with you|Our tailor can make it shorter
+Mr. Norbu, a customer whose order has not come|Mr. Norbu paid five days ago but got nothing. Calm him.|I paid for a chair five days ago. Where is it?|Why did nobody call me?|Which day will it come now?|How can I trust you again?|Will you give me something for this delay?
+You work at a mobile shop. Handle a customer who wants to buy a phone but has a small budget.

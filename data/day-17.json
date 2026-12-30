@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x17-1",
+  "words": [
+   {
+    "w": "debate",
+    "m": "a talk between two sides",
+    "e": "The two teams had a debate about homework."
+   },
+   {
+    "w": "opposite",
+    "m": "completely different",
+    "e": "My brother likes noise, but I am the opposite."
+   },
+   {
+    "w": "convince",
+    "m": "to make someone believe you",
+    "e": "Give me facts if you want to convince me."
+   },
+   {
+    "w": "partly",
+    "m": "not completely",
+    "e": "I partly agree, but I have one doubt."
+   },
+   {
+    "w": "calmly",
+    "m": "without anger",
+    "e": "Say it calmly, do not shout."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I don't think that is true.",
+    "bad": [
+     "I am not think that is true.",
+     "I doesn't think that is true."
+    ],
+    "why": "With I, use 'don't think'."
+   },
+   {
+    "ok": "You may be right.",
+    "bad": [
+     "You may right.",
+     "You may are right."
+    ],
+    "why": "After 'may', use 'be'."
+   },
+   {
+    "ok": "I have a different idea.",
+    "bad": [
+     "I am having different idea.",
+     "I has a different idea."
+    ],
+    "why": "Use 'have' for ideas, not 'am having'."
+   }
+  ],
+  "builds": [
+   "There is another way to see this",
+   "We can agree on one small thing"
+  ],
+  "talk": {
+   "role": "Pooja, a roommate who wants to change the rules",
+   "scene": "Pooja says nobody should cook in the room. You do not agree. Be polite.",
+   "lines": [
+    "I think we should stop cooking here. What do you say?",
+    "The smell gives me a headache. Do you understand?",
+    "Outside food is easy. Why do you want to cook?",
+    "What if we cook only on Sundays?",
+    "So what rule should we write down?"
+   ]
+  },
+  "speak": "'Homework should be stopped in schools.' Say if you agree or not. Give two reasons and respect the other side.",
+  "v": 2
+ },
+ {
+  "id": "x17-2",
+  "words": [
+   {
+    "w": "argue",
+    "m": "to speak angrily because you disagree",
+    "e": "My neighbours argue about parking every night."
+   },
+   {
+    "w": "solve",
+    "m": "to find an answer to a problem",
+    "e": "We can solve this problem together."
+   },
+   {
+    "w": "fair",
+    "m": "treating everyone equally",
+    "e": "It is not fair if only one person cleans."
+   },
+   {
+    "w": "doubt",
+    "m": "a feeling of not being sure",
+    "e": "I have a doubt about the last answer."
+   },
+   {
+    "w": "accept",
+    "m": "to say yes to something",
+    "e": "He did not accept my idea at first."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "That is a good point.",
+    "bad": [
+     "That is good a point.",
+     "That are a good point."
+    ],
+    "why": "'A' comes before the adjective: 'a good point'."
+   },
+   {
+    "ok": "I agree up to a point.",
+    "bad": [
+     "I am agree up to a point.",
+     "I agree upto the point of."
+    ],
+    "why": "'Agree' is a verb, so do not add 'am'."
+   },
+   {
+    "ok": "Let us talk about it tomorrow.",
+    "bad": [
+     "Let us to talk about it tomorrow.",
+     "Let us talking about it tomorrow."
+    ],
+    "why": "After 'let us', use the plain verb."
+   }
+  ],
+  "builds": [
+   "I understand why you feel that way",
+   "Your plan is good but too expensive"
+  ],
+  "talk": {
+   "role": "Mr. Chauhan, your uncle",
+   "scene": "He says you should take a government job, but you want to work in a private company.",
+   "lines": [
+    "So, when will you apply for a government job?",
+    "A private job is not safe. Don't you worry about that?",
+    "What will you do if the company closes?",
+    "Who told you to think like this?",
+    "Will you at least try one exam for me?"
+   ]
+  },
+  "speak": "'People should not use phones during meals.' Give your opinion, one reason, and one point from the other side.",
+  "v": 2
+ },
+ {
+  "id": "x6-17-1",
+  "words": [
+   {
+    "w": "opinion",
+    "m": "what a person thinks",
+    "e": "In my opinion, the exam was too long."
+   },
+   {
+    "w": "reason",
+    "m": "why something is true",
+    "e": "Give one good reason for your answer."
+   },
+   {
+    "w": "angry",
+    "m": "feeling mad at someone",
+    "e": "He got angry and left the meeting."
+   },
+   {
+    "w": "support",
+    "m": "to help an idea or person",
+    "e": "I support your plan because it saves money."
+   },
+   {
+    "w": "different",
+    "m": "not the same",
+    "e": "My idea is a little different from yours."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am not sure that is true.",
+    "bad": [
+     "I not sure that is true.",
+     "I am not sure that are true."
+    ],
+    "why": "Use the verb 'am' before 'not sure'."
+   },
+   {
+    "ok": "Both of us want the same thing.",
+    "bad": [
+     "Both of us wants the same thing.",
+     "Both of us wanting the same thing."
+    ],
+    "why": "'Both of us' takes the plain verb 'want'."
+   },
+   {
+    "ok": "Could we look at it another way?",
+    "bad": [
+     "Could we looking at it another way?",
+     "Could we to look at it another way?"
+    ],
+    "why": "After 'could we', use the plain verb."
+   }
+  ],
+  "builds": [
+   "Let us listen to her idea first",
+   "I think there is a better way"
+  ],
+  "talk": {
+   "role": "Jatin, a friend who never studies",
+   "scene": "Jatin says marks are not important. Disagree in a friendly way.",
+   "lines": [
+    "Why should I study? Marks mean nothing, right?",
+    "My uncle left school and he is rich. What do you say now?",
+    "So you think everyone needs a degree?",
+    "What if a person has skills but no marks?",
+    "Fine. Then how many hours should I study?"
+   ]
+  },
+  "speak": "'Children should not have a mobile phone.' Do you agree? Give two reasons and one point from the other side.",
+  "v": 2
+ },
+ {
+  "id": "x6-17-2",
+  "words": [
+   {
+    "w": "choice",
+    "m": "the act of picking one thing",
+    "e": "Buying a cheap phone was a bad choice."
+   },
+   {
+    "w": "suggest",
+    "m": "to give an idea",
+    "e": "May I suggest a cheaper place for the party?"
+   },
+   {
+    "w": "wrong",
+    "m": "not correct",
+    "e": "I was wrong about him, and I said sorry."
+   },
+   {
+    "w": "useful",
+    "m": "helpful for doing something",
+    "e": "Your advice was useful, but I need more time."
+   },
+   {
+    "w": "middle",
+    "m": "the centre between two sides",
+    "e": "We both changed a little and met in the middle."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I agree with you on this point.",
+    "bad": [
+     "I am agree with you on this point.",
+     "I agree you on this point."
+    ],
+    "why": "'Agree' is a verb, so do not use 'am' before it."
+   },
+   {
+    "ok": "That is a good point, but it costs more.",
+    "bad": [
+     "That is good point, but it costs more.",
+     "That is a good point, but it cost more."
+    ],
+    "why": "Use 'a' before 'good point'."
+   },
+   {
+    "ok": "You may be right about the price.",
+    "bad": [
+     "You may right about the price.",
+     "You may being right about the price."
+    ],
+    "why": "Use 'be' after 'may'."
+   }
+  ],
+  "builds": [
+   "Please do not take this personally",
+   "My plan needs less time and money"
+  ],
+  "talk": {
+   "role": "Mrs. Nambiar, your building committee head",
+   "scene": "Mrs. Nambiar wants to stop children from playing downstairs. Disagree politely.",
+   "lines": [
+    "The children make too much noise. Should we stop their games?",
+    "Then how will old people rest in the afternoon?",
+    "What about the broken windows?",
+    "Do you have a better idea?",
+    "Will you speak to the parents about it?"
+   ]
+  },
+  "speak": "'Exams are the best way to test students.' Give your opinion politely, with two reasons.",
+  "v": 2
+ },
+ {
+  "id": "x6-17-3",
+  "words": [
+   {
+    "w": "idea",
+    "m": "a thought or plan",
+    "e": "Your idea is good, but can we make it simpler?"
+   },
+   {
+    "w": "always",
+    "m": "every time",
+    "e": "He always says no before he hears the full plan."
+   },
+   {
+    "w": "change",
+    "m": "to make different",
+    "e": "Nothing you say will change my mind about smoking."
+   },
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "You can say no and still be polite."
+   },
+   {
+    "w": "example",
+    "m": "one thing that shows what you mean",
+    "e": "Can you give me an example to prove your point?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I do not think this will work.",
+    "bad": [
+     "I not think this will work.",
+     "I do not thinking this will work."
+    ],
+    "why": "Use 'do not' and the plain verb."
+   },
+   {
+    "ok": "Why do you feel that way?",
+    "bad": [
+     "Why you feel that way?",
+     "Why do you feeling that way?"
+    ],
+    "why": "Ask with 'do you' and the plain verb."
+   },
+   {
+    "ok": "She did not like my suggestion.",
+    "bad": [
+     "She did not liked my suggestion.",
+     "She not like my suggestion."
+    ],
+    "why": "After 'did not', use the first form."
+   }
+  ],
+  "builds": [
+   "We can talk about it again tomorrow",
+   "There are two sides to every story"
+  ],
+  "talk": {
+   "role": "Rohit, a cousin who wants to buy a costly bike",
+   "scene": "Rohit wants to take a loan for a bike. You think it is a bad idea.",
+   "lines": [
+    "Look at this bike! Is it not beautiful?",
+    "I will take a loan. What is the problem with that?",
+    "All my friends have one. Why should I wait?",
+    "Do you think I cannot pay the money back?",
+    "Okay, what should I do instead?"
+   ]
+  },
+  "speak": "'City life is better than village life.' Say if you agree or not, and stay respectful.",
+  "v": 2
+ },
+ {
+  "id": "x8-17-1",
+  "words": [
+   {
+    "w": "fact",
+    "m": "something that is true",
+    "e": "That is your feeling, but it is not a fact."
+   },
+   {
+    "w": "stubborn",
+    "m": "not ready to change your mind",
+    "e": "My uncle is stubborn and never listens."
+   },
+   {
+    "w": "shout",
+    "m": "to speak very loudly",
+    "e": "If you shout, nobody will listen to you."
+   },
+   {
+    "w": "share",
+    "m": "to have the same idea",
+    "e": "I share your worry, but not your answer."
+   },
+   {
+    "w": "friend",
+    "m": "a person you like",
+    "e": "A true friend can tell you when you are wrong."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I do not agree with that idea.",
+    "bad": [
+     "I am not agree with that idea.",
+     "I do not agree that idea."
+    ],
+    "why": "'Agree' is a verb, so say 'do not agree with'."
+   },
+   {
+    "ok": "Your plan is good but very costly.",
+    "bad": [
+     "Your plan good but very costly.",
+     "Your plan are good but very costly."
+    ],
+    "why": "Use 'is' with one plan."
+   },
+   {
+    "ok": "Have you thought about the cost?",
+    "bad": [
+     "Have you think about the cost?",
+     "Did you thought about the cost?"
+    ],
+    "why": "After 'have you', use the third form."
+   }
+  ],
+  "builds": [
+   "We want the same result in the end",
+   "I need more time to think about it"
+  ],
+  "talk": {
+   "role": "Sahil, a classmate who copies homework",
+   "scene": "Sahil says copying is fine. Disagree without a fight.",
+   "lines": [
+    "Everyone copies homework. What is wrong with it?",
+    "The teacher never checks. So who cares?",
+    "I have no time in the evening. What else can I do?",
+    "Will you still give me your notebook?",
+    "Can you teach me this chapter then?"
+   ]
+  },
+  "speak": "'Cricket gets too much attention in India.' Do you agree? Give reasons and respect other games.",
+  "v": 2
+ },
+ {
+  "id": "x8-17-2",
+  "words": [
+   {
+    "w": "sure",
+    "m": "having no doubt",
+    "e": "Are you sure that this is the best way?"
+   },
+   {
+    "w": "clear",
+    "m": "easy to understand",
+    "e": "Your point is clear, but I think differently."
+   },
+   {
+    "w": "risk",
+    "m": "a chance of something bad",
+    "e": "There is a big risk in this plan."
+   },
+   {
+    "w": "topic",
+    "m": "the thing you talk about",
+    "e": "Let us change the topic before we fight."
+   },
+   {
+    "w": "patient",
+    "m": "able to wait calmly",
+    "e": "Be patient and let her finish first."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Maybe we should ask a third person.",
+    "bad": [
+     "Maybe we should asking a third person.",
+     "Maybe we should to ask a third person."
+    ],
+    "why": "After 'should', use the plain verb."
+   },
+   {
+    "ok": "I used to think the same way.",
+    "bad": [
+     "I use to think the same way before.",
+     "I used to thinking the same way."
+    ],
+    "why": "After 'used to', use the plain verb."
+   },
+   {
+    "ok": "That is not what I meant.",
+    "bad": [
+     "That is not what I mean it.",
+     "That not what I meant."
+    ],
+    "why": "Use 'is not', and do not add 'it'."
+   }
+  ],
+  "builds": [
+   "I like your idea except one part",
+   "Nobody is right all the time"
+  ],
+  "talk": {
+   "role": "Mrs. Mistry, your boss who wants work on Sunday",
+   "scene": "Mrs. Mistry asks the team to work every Sunday. Disagree politely.",
+   "lines": [
+    "We have too much work. Can you all come on Sundays?",
+    "But the client is waiting. What should I tell him?",
+    "Do you have another plan?",
+    "Who will stay late on weekdays then?",
+    "Can you promise that the work will be done?"
+   ]
+  },
+  "speak": "'Students should wear a uniform in college.' Give your view and say one good thing about the other view.",
+  "v": 2
+ },
+ {
+  "id": "x8-17-3",
+  "words": [
+   {
+    "w": "fight",
+    "m": "to argue or hit each other",
+    "e": "We talk about money, but we never fight."
+   },
+   {
+    "w": "prefer",
+    "m": "to like one thing more",
+    "e": "I prefer the first design, if you do not mind."
+   },
+   {
+    "w": "listen",
+    "m": "to pay attention to a voice",
+    "e": "First listen to the full plan, then say no."
+   },
+   {
+    "w": "mistake",
+    "m": "something wrong that you do",
+    "e": "I think it is a mistake to sell the house now."
+   },
+   {
+    "w": "rule",
+    "m": "what you must or must not do",
+    "e": "This rule is not right for new students."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "You have your view and I have mine.",
+    "bad": [
+     "You have your view and I have my.",
+     "You has your view and I have mine."
+    ],
+    "why": "Say 'mine' when no word follows it."
+   },
+   {
+    "ok": "What if we try it for a week?",
+    "bad": [
+     "What if we trying it for a week?",
+     "What if we will try it for a week?"
+    ],
+    "why": "After 'what if we', use the plain verb."
+   },
+   {
+    "ok": "Neither of us wants to lose money.",
+    "bad": [
+     "Neither of us want to losing money.",
+     "Neither of us wanting to lose money."
+    ],
+    "why": "After 'want to', use the plain verb 'lose'."
+   }
+  ],
+  "builds": [
+   "Your way takes longer than mine",
+   "I respect your choice as your friend"
+  ],
+  "talk": {
+   "role": "Varun, a brother who wants to leave college",
+   "scene": "Varun wants to leave college and make videos. Give your view.",
+   "lines": [
+    "I will leave college next month. Are you not happy for me?",
+    "I already have two thousand followers. Is that not enough?",
+    "Do you think it is a waste of time?",
+    "Can I do both together?",
+    "How will I tell our father?"
+   ]
+  },
+  "speak": "'Money makes people happy.' Do you agree or not? Give an example from real life.",
+  "v": 2
+ },
+ {
+  "id": "x8-17-4",
+  "words": [
+   {
+    "w": "expensive",
+    "m": "costing a lot",
+    "e": "The hotel is nice, but it is too expensive for us."
+   },
+   {
+    "w": "health",
+    "m": "how well your body is",
+    "e": "I think health is more important than money."
+   },
+   {
+    "w": "sorry",
+    "m": "used to say you regret something",
+    "e": "I am sorry, but I cannot support this."
+   },
+   {
+    "w": "better",
+    "m": "more good",
+    "e": "I believe there is a better way to do this."
+   },
+   {
+    "w": "vote",
+    "m": "to choose by raising a hand or on paper",
+    "e": "Since we cannot agree, let us vote."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "We do not have to decide today.",
+    "bad": [
+     "We not have to decide today.",
+     "We do not have decide today."
+    ],
+    "why": "Say 'do not have to' and the plain verb."
+   },
+   {
+    "ok": "Is there another way to do it?",
+    "bad": [
+     "Is there other way to do it?",
+     "Are there another way to do it?"
+    ],
+    "why": "Say 'another way' for one more way."
+   },
+   {
+    "ok": "He changed his mind after our talk.",
+    "bad": [
+     "He change his mind after our talk.",
+     "He was changed his mind after our talk."
+    ],
+    "why": "Use the past form 'changed'."
+   }
+  ],
+  "builds": [
+   "I am happy to hear your side",
+   "This is only my own opinion"
+  ],
+  "talk": {
+   "role": "Dr. Kamal, a doctor who says you must stop tea",
+   "scene": "You love tea and Dr. Kamal wants you to stop. Talk politely.",
+   "lines": [
+    "You drink six cups of tea a day. Can you stop it?",
+    "Why is it so hard for you?",
+    "What about only one cup in the morning?",
+    "Can you drink warm water instead?",
+    "When will you come back to show me the result?"
+   ]
+  },
+  "speak": "'Online exams are not fair.' Say what you think, with two reasons and polite words.",
+  "v": 2
+ }
+]

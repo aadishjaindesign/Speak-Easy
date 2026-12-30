@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x12-1",
+  "words": [
+   {
+    "w": "lovely",
+    "m": "very nice",
+    "e": "What a lovely garden you have!"
+   },
+   {
+    "w": "traffic",
+    "m": "cars and buses on the road",
+    "e": "The traffic was terrible, so I came late."
+   },
+   {
+    "w": "guest",
+    "m": "a person invited to an event",
+    "e": "Every guest got a small gift at the wedding."
+   },
+   {
+    "w": "compliment",
+    "m": "kind words about someone",
+    "e": "She gave me a compliment about my new shoes."
+   },
+   {
+    "w": "weekend",
+    "m": "Saturday and Sunday",
+    "e": "We are going to Pushkar this weekend."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Have you been here before?",
+    "bad": [
+     "Did you been here before?",
+     "Have you went here before?"
+    ],
+    "why": "Use have + been to ask about visits."
+   },
+   {
+    "ok": "What do you do for a living?",
+    "bad": [
+     "What you do for living?",
+     "What are you do for a living?"
+    ],
+    "why": "This is the polite way to ask about someone's job."
+   },
+   {
+    "ok": "It is very hot today, isn't it?",
+    "bad": [
+     "It is very hot today, is it not it?",
+     "It is very hot today, aren't it?"
+    ],
+    "why": "After 'it is', the short question is 'isn't it?'."
+   }
+  ],
+  "builds": [
+   "How long have you lived in Jaipur",
+   "That colour looks really nice on you"
+  ],
+  "talk": {
+   "role": "Neeraj, a passenger next to you on a train",
+   "scene": "You are on a five-hour train journey. Start a friendly talk.",
+   "lines": [
+    "Hello, is this seat free?",
+    "Thanks. How far are you going?",
+    "Nice, do you go there often?",
+    "This train is always late! How do you pass the time?",
+    "What should I see if I visit your city?"
+   ]
+  },
+  "speak": "You are at a friend's party and know nobody. Say how you will start a talk with someone, and what you will ask.",
+  "v": 2
+ },
+ {
+  "id": "x12-2",
+  "words": [
+   {
+    "w": "neighbour",
+    "m": "a person living next door",
+    "e": "My neighbour has a noisy dog."
+   },
+   {
+    "w": "snack",
+    "m": "a little food between meals",
+    "e": "Let us have a snack before dinner."
+   },
+   {
+    "w": "travel",
+    "m": "to go from place to place",
+    "e": "I travel by metro to save time."
+   },
+   {
+    "w": "joke",
+    "m": "a funny story",
+    "e": "Everybody laughed at his joke."
+   },
+   {
+    "w": "outfit",
+    "m": "clothes worn together",
+    "e": "Your blue outfit is perfect for the party."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I haven't seen you for a long time.",
+    "bad": [
+     "I didn't see you since long time.",
+     "I haven't saw you for a long time."
+    ],
+    "why": "Use haven't + third form, and 'for' with a length of time."
+   },
+   {
+    "ok": "Do you come here often?",
+    "bad": [
+     "Are you come here often?",
+     "Do you comes here often?"
+    ],
+    "why": "With 'you', use 'do' and the plain verb."
+   },
+   {
+    "ok": "See you next week.",
+    "bad": [
+     "See you on next week.",
+     "See to you next week."
+    ],
+    "why": "We do not use 'on' before 'next week'."
+   }
+  ],
+  "builds": [
+   "The tea at this stall is wonderful",
+   "My cousin works near your office"
+  ],
+  "talk": {
+   "role": "Mrs. Thomas, a parent waiting outside a school",
+   "scene": "You are both waiting to pick up children. Keep the conversation going.",
+   "lines": [
+    "It is so hot today, isn't it?",
+    "Which class is your child in?",
+    "How long have you lived in this area?",
+    "Do you know a good park near here?",
+    "What are you doing this Sunday?"
+   ]
+  },
+  "speak": "Talk for a minute about the weather, traffic and food in your city, as if you are chatting with a visitor.",
+  "v": 2
+ },
+ {
+  "id": "x5-12-1",
+  "words": [
+   {
+    "w": "hobby",
+    "m": "something you do for fun",
+    "e": "Painting is my favourite hobby."
+   },
+   {
+    "w": "hometown",
+    "m": "the place where you grew up",
+    "e": "Bikaner is my hometown, but I live in Jaipur now."
+   },
+   {
+    "w": "crowded",
+    "m": "full of people",
+    "e": "The market is always crowded before Diwali."
+   },
+   {
+    "w": "usually",
+    "m": "on most days",
+    "e": "I usually drink tea in the evening."
+   },
+   {
+    "w": "famous",
+    "m": "known by many people",
+    "e": "Agra is famous for the Taj Mahal."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Have you ever seen snow?",
+    "bad": [
+     "Have you ever saw snow?",
+     "Did you ever seen snow?"
+    ],
+    "why": "After 'have you ever', use the third form 'seen'."
+   },
+   {
+    "ok": "This tea is very good, isn't it?",
+    "bad": [
+     "This tea is very good, aren't it?",
+     "This tea very good, isn't it?"
+    ],
+    "why": "'This tea is' takes the short question 'isn't it'."
+   },
+   {
+    "ok": "What do you do in your free time?",
+    "bad": [
+     "What you do in your free time?",
+     "What do you doing in your free time?"
+    ],
+    "why": "Ask about habits with 'do' and the plain verb."
+   }
+  ],
+  "builds": [
+   "This place has very good tea",
+   "My cousin also lives in that area"
+  ],
+  "talk": {
+   "role": "Alok, a person sitting next to you at a cricket match",
+   "scene": "Start a friendly chat with Alok while you wait for the match.",
+   "lines": [
+    "Hi! What a big crowd today. Is this your first match here?",
+    "Which team do you support?",
+    "Do you play any sport yourself?",
+    "Who did you come with today?",
+    "What do you do when there is no match?"
+   ]
+  },
+  "speak": "You are waiting at a bus stop with a stranger. Say how you will start a chat and list three questions.",
+  "v": 2
+ },
+ {
+  "id": "x5-12-2",
+  "words": [
+   {
+    "w": "festival",
+    "m": "a special day people celebrate",
+    "e": "Holi is a colourful festival."
+   },
+   {
+    "w": "rain",
+    "m": "water that falls from the sky",
+    "e": "Take an umbrella because it may rain."
+   },
+   {
+    "w": "favourite",
+    "m": "liked more than all others",
+    "e": "Dal baati is my favourite dish."
+   },
+   {
+    "w": "married",
+    "m": "having a husband or wife",
+    "e": "My elder sister got married last winter."
+   },
+   {
+    "w": "movie",
+    "m": "a film",
+    "e": "We watched a funny movie at the cinema."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have heard a lot about you.",
+    "bad": [
+     "I have hear a lot about you.",
+     "I am heard a lot about you."
+    ],
+    "why": "After 'have', use the third form 'heard'."
+   },
+   {
+    "ok": "Do you live near this park?",
+    "bad": [
+     "Are you live near this park?",
+     "Do you lives near this park?"
+    ],
+    "why": "Ask with 'do you' and the plain verb."
+   },
+   {
+    "ok": "I love the food in this city.",
+    "bad": [
+     "I am love the food in this city.",
+     "I loves the food in this city."
+    ],
+    "why": "Use the simple present with 'love'."
+   }
+  ],
+  "builds": [
+   "How do you know the bride's family",
+   "I really like your new haircut"
+  ],
+  "talk": {
+   "role": "Sushma, a person walking in the park",
+   "scene": "You meet Sushma on a morning walk. Have a light chat.",
+   "lines": [
+    "Good morning! Lovely weather today, isn't it?",
+    "Do you come here every day?",
+    "How long do you walk?",
+    "What do you do after your walk?",
+    "Shall we walk together tomorrow?"
+   ]
+  },
+  "speak": "Talk about the weather, food and festivals of your city, as if you are speaking to a visitor.",
+  "v": 2
+ },
+ {
+  "id": "x5-12-3",
+  "words": [
+   {
+    "w": "busy",
+    "m": "having a lot to do",
+    "e": "Sunday is a busy day for shop owners."
+   },
+   {
+    "w": "cousin",
+    "m": "the child of your uncle or aunt",
+    "e": "My cousin and I played together as children."
+   },
+   {
+    "w": "holiday",
+    "m": "a day without work or school",
+    "e": "The bank is shut because today is a public holiday."
+   },
+   {
+    "w": "garden",
+    "m": "a place with plants and flowers",
+    "e": "My mother grows roses in our garden."
+   },
+   {
+    "w": "music",
+    "m": "songs and sounds people enjoy",
+    "e": "Loud music from the wedding kept us awake."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Nice talking to you, see you soon.",
+    "bad": [
+     "Nice talk to you, see you soon.",
+     "Nice to talking to you, see you soon."
+    ],
+    "why": "Say 'nice talking to you' at the end of a chat."
+   },
+   {
+    "ok": "How long have you lived here?",
+    "bad": [
+     "How long are you lived here?",
+     "How long you have lived here?"
+    ],
+    "why": "Use 'have you' and the third form."
+   },
+   {
+    "ok": "My sister enjoys cooking for guests.",
+    "bad": [
+     "My sister enjoy cooking for guests.",
+     "My sister enjoys to cooking for guests."
+    ],
+    "why": "Use 'enjoys' with the 'ing' form."
+   }
+  ],
+  "builds": [
+   "Your son speaks very good English",
+   "We moved to this city last year"
+  ],
+  "talk": {
+   "role": "Peter, a new neighbour in the lift",
+   "scene": "Peter moved in yesterday. Be friendly and start a chat.",
+   "lines": [
+    "Hello! I am Peter from flat twelve. Which floor do you live on?",
+    "How long have you been in this building?",
+    "Is there a good vegetable shop nearby?",
+    "What do people here do for fun?",
+    "Would you like to come over for tea?"
+   ]
+  },
+  "speak": "Say three nice things you can tell a person you just met, and explain when you would say each one.",
+  "v": 2
+ },
+ {
+  "id": "x7-12-1",
+  "words": [
+   {
+    "w": "sunny",
+    "m": "bright because of the sun",
+    "e": "What a sunny day after so much rain!"
+   },
+   {
+    "w": "family",
+    "m": "parents, children and relatives",
+    "e": "My family is coming to see me tomorrow."
+   },
+   {
+    "w": "cricket",
+    "m": "a game with a bat and ball",
+    "e": "Do you watch cricket or football?"
+   },
+   {
+    "w": "delicious",
+    "m": "tasting very good",
+    "e": "This biryani is delicious; who cooked it?"
+   },
+   {
+    "w": "relative",
+    "m": "a person in your family",
+    "e": "He is a relative of the bride, her uncle I think."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Are you enjoying the party so far?",
+    "bad": [
+     "Do you enjoying the party so far?",
+     "Are you enjoy the party so far?"
+    ],
+    "why": "Use 'are you' with the 'ing' form."
+   },
+   {
+    "ok": "I have not seen you for a long time.",
+    "bad": [
+     "I have not see you for a long time.",
+     "I did not seen you for a long time."
+    ],
+    "why": "After 'have not', use the third form 'seen'."
+   },
+   {
+    "ok": "Where did you buy this lovely scarf?",
+    "bad": [
+     "Where you bought this lovely scarf?",
+     "Where did you bought this lovely scarf?"
+    ],
+    "why": "After 'did', use the first form."
+   }
+  ],
+  "builds": [
+   "The food smells really good today",
+   "I also come here every Sunday"
+  ],
+  "talk": {
+   "role": "Mr. Roy, a man waiting at the barber shop",
+   "scene": "Both of you are waiting for a haircut. Start a light chat.",
+   "lines": [
+    "Long line today, isn't it?",
+    "Do you always come to this barber?",
+    "Do you live around here?",
+    "What do you do?",
+    "Did you watch the match last night?"
+   ]
+  },
+  "speak": "You sit next to a new student in class. Show how you will start talking and keep the chat going.",
+  "v": 2
+ },
+ {
+  "id": "x7-12-2",
+  "words": [
+   {
+    "w": "winter",
+    "m": "the cold season",
+    "e": "I love winter because I can drink hot soup."
+   },
+   {
+    "w": "children",
+    "m": "young boys and girls",
+    "e": "How old are your children now?"
+   },
+   {
+    "w": "restaurant",
+    "m": "a place where you buy and eat meals",
+    "e": "There is a new restaurant near the lake."
+   },
+   {
+    "w": "dance",
+    "m": "to move your body to music",
+    "e": "Everyone got up to dance at the wedding."
+   },
+   {
+    "w": "agree",
+    "m": "to think the same",
+    "e": "It is too hot, don't you agree?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "You must be tired after the journey.",
+    "bad": [
+     "You must tired after the journey.",
+     "You must being tired after the journey."
+    ],
+    "why": "Use 'must be' before 'tired'."
+   },
+   {
+    "ok": "My son is the same age as yours.",
+    "bad": [
+     "My son is same the age as yours.",
+     "My son is the same age than yours."
+    ],
+    "why": "Say 'the same age as'."
+   },
+   {
+    "ok": "Have a nice day and take care.",
+    "bad": [
+     "Having a nice day and take care.",
+     "Have nice a day and take care."
+    ],
+    "why": "Say 'have a nice day'."
+   }
+  ],
+  "builds": [
+   "Your daughter dances very well",
+   "I hope the rain stops soon"
+  ],
+  "talk": {
+   "role": "Mrs. Pillay, a patient in the waiting room",
+   "scene": "You and Mrs. Pillay wait for the same doctor.",
+   "lines": [
+    "Is the doctor always this late?",
+    "Have you been waiting long?",
+    "Did you come from far?",
+    "Is it only a check-up for you?",
+    "What do you do to pass the time?"
+   ]
+  },
+  "speak": "Say how you will talk to your friend's parents when you visit their home for the first time.",
+  "v": 2
+ },
+ {
+  "id": "x7-12-3",
+  "words": [
+   {
+    "w": "coffee",
+    "m": "a hot brown drink",
+    "e": "Would you like some coffee with milk?"
+   },
+   {
+    "w": "summer",
+    "m": "the hottest season",
+    "e": "Where do you go in the summer holidays?"
+   },
+   {
+    "w": "photo",
+    "m": "a picture from a camera",
+    "e": "Can you take a photo of us, please?"
+   },
+   {
+    "w": "school",
+    "m": "a place where children learn",
+    "e": "We went to the same school as children!"
+   },
+   {
+    "w": "interesting",
+    "m": "making you want to know more",
+    "e": "Your job sounds interesting; tell me about it."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Which part of the city are you from?",
+    "bad": [
+     "Which part of the city you are from?",
+     "Which part of the city are you come from?"
+    ],
+    "why": "In a question, 'are' comes before 'you'."
+   },
+   {
+    "ok": "I started learning English last month.",
+    "bad": [
+     "I start learning English last month.",
+     "I have started learning English last month."
+    ],
+    "why": "With 'last month', use the simple past."
+   },
+   {
+    "ok": "That sounds like a lot of fun.",
+    "bad": [
+     "That sound like a lot of fun.",
+     "That is sounds like a lot of fun."
+    ],
+    "why": "Use 'sounds' with 'that'."
+   }
+  ],
+  "builds": [
+   "We have a common friend in Delhi",
+   "Is this seat free or taken"
+  ],
+  "talk": {
+   "role": "Coach Anthony, a sports teacher at the park",
+   "scene": "You see Coach Anthony with a football team.",
+   "lines": [
+    "Hello! Do you like football?",
+    "Did you play any game in school?",
+    "Do you come to this park often?",
+    "How do you keep yourself fit?",
+    "Would you like to join us on Saturday?"
+   ]
+  },
+  "speak": "Talk about a person you met by chance and what you talked about.",
+  "v": 2
+ },
+ {
+  "id": "x7-12-4",
+  "words": [
+   {
+    "w": "shopping",
+    "m": "buying things from shops",
+    "e": "I did my Diwali shopping in one day."
+   },
+   {
+    "w": "village",
+    "m": "a small place outside a city",
+    "e": "I grew up in a village with only forty houses."
+   },
+   {
+    "w": "dress",
+    "m": "clothes, often worn by women",
+    "e": "What a beautiful dress; is it new?"
+   },
+   {
+    "w": "sleepy",
+    "m": "wanting to sleep",
+    "e": "I feel sleepy after a big lunch."
+   },
+   {
+    "w": "together",
+    "m": "with each other",
+    "e": "Let us have tea together some day."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Did you have any trouble finding the place?",
+    "bad": [
+     "Did you had any trouble finding the place?",
+     "Do you had any trouble finding the place?"
+    ],
+    "why": "After 'did', use the first form 'have'."
+   },
+   {
+    "ok": "My brother works in the same office.",
+    "bad": [
+     "My brother work in the same office.",
+     "My brother is work in the same office."
+    ],
+    "why": "Use 'works' with one person."
+   },
+   {
+    "ok": "I must go now, my bus is here.",
+    "bad": [
+     "I must to go now, my bus is here.",
+     "I must going now, my bus is here."
+    ],
+    "why": "After 'must', use the plain verb."
+   }
+  ],
+  "builds": [
+   "It was nice to see everyone again",
+   "The music here is a little loud"
+  ],
+  "talk": {
+   "role": "Chef Marco, a cook at a wedding party",
+   "scene": "You liked the food and meet Chef Marco. Start a chat.",
+   "lines": [
+    "Hello! Did you enjoy the food?",
+    "Which dish did you like most?",
+    "Can you cook too?",
+    "What do you eat at home on Sundays?",
+    "Whose side are you from, the bride or the groom?"
+   ]
+  },
+  "speak": "Name five safe topics for a chat with a stranger and two topics to avoid. Explain why.",
+  "v": 2
+ }
+]

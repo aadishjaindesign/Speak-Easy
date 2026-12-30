@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x26-1",
+  "words": [
+   {
+    "w": "instruction",
+    "m": "words that tell you what to do",
+    "e": "Give the AI one clear instruction at a time."
+   },
+   {
+    "w": "robot",
+    "m": "a machine that can do human work",
+    "e": "A robot cleans the floor in that hotel."
+   },
+   {
+    "w": "translate",
+    "m": "to change into another language",
+    "e": "This app can translate Hindi into English."
+   },
+   {
+    "w": "privacy",
+    "m": "keeping your information to yourself",
+    "e": "For your privacy, never type your bank details."
+   },
+   {
+    "w": "replace",
+    "m": "to take the place of",
+    "e": "Machines may replace some workers in factories."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Ask the AI to give examples.",
+    "bad": [
+     "Ask to the AI for give examples.",
+     "Ask the AI giving examples."
+    ],
+    "why": "Say 'ask someone to' + verb."
+   },
+   {
+    "ok": "AI can make mistakes.",
+    "bad": [
+     "AI can makes mistakes.",
+     "AI can to make mistakes."
+    ],
+    "why": "After 'can', use the plain verb."
+   },
+   {
+    "ok": "Do not trust every answer.",
+    "bad": [
+     "Do not trust every answers.",
+     "Not trust every answer."
+    ],
+    "why": "After 'every', use a singular noun."
+   }
+  ],
+  "builds": [
+   "Tell the tool who will read it",
+   "I use AI to practise my English"
+  ],
+  "talk": {
+   "role": "Priyanka, a college lecturer",
+   "scene": "She worries that students copy everything from AI. Share your view.",
+   "lines": [
+    "My students use AI for homework. Is that right?",
+    "How do you use it yourself?",
+    "How can I know if they really learned?",
+    "What should a student never do with AI?",
+    "Should schools teach AI? Why?"
+   ]
+  },
+  "speak": "Describe how you would ask an AI tool to help you prepare for an interview. Say the exact instructions you would give.",
+  "v": 2
+ },
+ {
+  "id": "x26-2",
+  "words": [
+   {
+    "w": "tool",
+    "m": "something that helps you do a job",
+    "e": "A calculator is a useful tool for shopkeepers."
+   },
+   {
+    "w": "fake",
+    "m": "not real",
+    "e": "That video of the actor was fake."
+   },
+   {
+    "w": "improve",
+    "m": "to make better",
+    "e": "Ask AI to improve your email, then read it again."
+   },
+   {
+    "w": "data",
+    "m": "facts and numbers",
+    "e": "The company studies data from one lakh customers."
+   },
+   {
+    "w": "creative",
+    "m": "full of new ideas",
+    "e": "Machines copy, but people are creative."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "It depends on your question.",
+    "bad": [
+     "It depend on your question.",
+     "It is depends of your question."
+    ],
+    "why": "Say 'it depends on'."
+   },
+   {
+    "ok": "AI is changing many jobs.",
+    "bad": [
+     "AI is change many jobs.",
+     "AI are changing many jobs."
+    ],
+    "why": "Use is + -ing for a change happening now."
+   },
+   {
+    "ok": "I asked it to write a letter.",
+    "bad": [
+     "I asked it write to a letter.",
+     "I asked to it for writing a letter."
+    ],
+    "why": "Say 'asked it to' + verb."
+   }
+  ],
+  "builds": [
+   "Read the answer before you use it",
+   "My phone understands my voice now"
+  ],
+  "talk": {
+   "role": "Vivek, a shop owner who has never used AI",
+   "scene": "He has heard about AI and wants to know if it can help his shop.",
+   "lines": [
+    "Everyone talks about AI. What is it in simple words?",
+    "Can it help a small shop like mine?",
+    "Do I need to know good English for it?",
+    "Can it give wrong answers?",
+    "What should I try first?"
+   ]
+  },
+  "speak": "'AI will take away more jobs than it creates.' Do you agree? Give two reasons and one example.",
+  "v": 2
+ },
+ {
+  "id": "x6-26-1",
+  "words": [
+   {
+    "w": "question",
+    "m": "something you ask",
+    "e": "Ask the AI one clear question at a time."
+   },
+   {
+    "w": "answer",
+    "m": "what you get after asking",
+    "e": "Never trust an answer without checking it."
+   },
+   {
+    "w": "simple",
+    "m": "easy to understand",
+    "e": "Tell the AI to use simple English for beginners."
+   },
+   {
+    "w": "machine",
+    "m": "a thing that does work for people",
+    "e": "AI is a machine; it does not have feelings."
+   },
+   {
+    "w": "choose",
+    "m": "to pick one",
+    "e": "Ask for three titles and choose the best one."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Explain this topic in five short points.",
+    "bad": [
+     "Explaining this topic in five short points.",
+     "Explain about this topic in five short point."
+    ],
+    "why": "Start an instruction with the plain verb."
+   },
+   {
+    "ok": "AI can make mistakes, so check the facts.",
+    "bad": [
+     "AI can makes mistakes, so check the facts.",
+     "AI can making mistakes, so check the facts."
+    ],
+    "why": "After 'can', use the plain verb."
+   },
+   {
+    "ok": "Do not share your password with a chatbot.",
+    "bad": [
+     "Not share your password with a chatbot.",
+     "Do not sharing your password with a chatbot."
+    ],
+    "why": "Use 'do not' and the plain verb."
+   }
+  ],
+  "builds": [
+   "Tell the AI who will read it",
+   "A clear question gets a clear answer"
+  ],
+  "talk": {
+   "role": "Mr. Joshi, a father who worries about AI",
+   "scene": "Mr. Joshi thinks AI will make students lazy. Talk to him.",
+   "lines": [
+    "My son uses AI for homework. Is that not cheating?",
+    "Then how should he use it?",
+    "Can AI give wrong answers?",
+    "Will AI take all our jobs?",
+    "What should young people learn now?"
+   ]
+  },
+  "speak": "Say the exact instruction you would give an AI to write a leave letter. Add the reason, the length and the tone.",
+  "v": 2
+ },
+ {
+  "id": "x6-26-2",
+  "words": [
+   {
+    "w": "example",
+    "m": "one thing that shows what you mean",
+    "e": "Give the AI an example of the style you want."
+   },
+   {
+    "w": "list",
+    "m": "names or items one below another",
+    "e": "Make a list of ten interview questions for me."
+   },
+   {
+    "w": "shorter",
+    "m": "with less length",
+    "e": "The letter is too long, so make it shorter."
+   },
+   {
+    "w": "careful",
+    "m": "paying attention to danger",
+    "e": "Be careful, AI photos can look real."
+   },
+   {
+    "w": "rewrite",
+    "m": "to write again in a new way",
+    "e": "Please rewrite this paragraph in a polite tone."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Which tool do you use for writing?",
+    "bad": [
+     "Which tool you use for writing?",
+     "Which tool do you using for writing?"
+    ],
+    "why": "Ask with 'do you' and the plain verb."
+   },
+   {
+    "ok": "I asked it to check my grammar.",
+    "bad": [
+     "I asked it check my grammar.",
+     "I asked it to checking my grammar."
+    ],
+    "why": "After 'asked it', use 'to' and the plain verb."
+   },
+   {
+    "ok": "This answer does not sound right.",
+    "bad": [
+     "This answer do not sound right.",
+     "This answer does not sounds right."
+    ],
+    "why": "Use 'does not' and then the plain verb."
+   }
+  ],
+  "builds": [
+   "Add two examples from daily life",
+   "Always read the text before sending it"
+  ],
+  "talk": {
+   "role": "Tanvi, a friend who cannot write good prompts",
+   "scene": "Tanvi gets bad answers from AI. Help her to ask better.",
+   "lines": [
+    "I typed 'write email' and got rubbish! What did I do wrong?",
+    "What details should I add?",
+    "How do I tell it to be polite?",
+    "What if the answer is too long?",
+    "Can I just copy and send it?"
+   ]
+  },
+  "speak": "Tell a shop owner two ways to use AI in their work, and one thing they must never share with it.",
+  "v": 2
+ },
+ {
+  "id": "x6-26-3",
+  "words": [
+   {
+    "w": "summary",
+    "m": "a short form of a long text",
+    "e": "I asked for a summary because the report had ninety pages."
+   },
+   {
+    "w": "search",
+    "m": "to look for information",
+    "e": "You can search for old news on the internet."
+   },
+   {
+    "w": "wrong",
+    "m": "not correct",
+    "e": "The date was wrong, so I checked it in the book."
+   },
+   {
+    "w": "learn",
+    "m": "to get new knowledge",
+    "e": "Use AI to learn, not to copy homework."
+   },
+   {
+    "w": "human",
+    "m": "a person",
+    "e": "A human must read the letter before it goes out."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Act like an interviewer and ask me questions.",
+    "bad": [
+     "Acting like an interviewer and ask me questions.",
+     "Act like an interviewer and asks me questions."
+    ],
+    "why": "Use the plain verb for both instructions."
+   },
+   {
+    "ok": "It saves me one hour every day.",
+    "bad": [
+     "It save me one hour every day.",
+     "It is saves me one hour every day."
+    ],
+    "why": "Use 'saves' with 'it'."
+   },
+   {
+    "ok": "How do you know this is true?",
+    "bad": [
+     "How you know this is true?",
+     "How do you knowing this is true?"
+    ],
+    "why": "Ask with 'do you' and the plain verb."
+   }
+  ],
+  "builds": [
+   "Write it for a ten year old child",
+   "My phone can turn speech into text"
+  ],
+  "talk": {
+   "role": "Ms. Elizabeth, an office manager",
+   "scene": "Ms. Elizabeth wants you to use AI at work, but safely.",
+   "lines": [
+    "Have you used AI for office work before?",
+    "What did you use it for?",
+    "How do you check that the answer is right?",
+    "Which information will you never type into it?",
+    "Can you teach the others in the team?"
+   ]
+  },
+  "speak": "Describe how you can use AI to practise English every day. Give the instructions you will type.",
+  "v": 2
+ },
+ {
+  "id": "x9-26-1",
+  "words": [
+   {
+    "w": "clear",
+    "m": "easy to understand",
+    "e": "Give the AI a clear task with all the details."
+   },
+   {
+    "w": "language",
+    "m": "words that people use to speak",
+    "e": "Ask it to explain in your own language first."
+   },
+   {
+    "w": "table",
+    "m": "rows and columns with information",
+    "e": "Ask the AI to put the prices in a table."
+   },
+   {
+    "w": "story",
+    "m": "a telling of what happened",
+    "e": "I asked AI to write a story for my little cousin."
+   },
+   {
+    "w": "limit",
+    "m": "the most that is allowed",
+    "e": "Set a limit of fifty words for the answer."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Give me the answer in simple words.",
+    "bad": [
+     "Giving me the answer in simple words.",
+     "Give me the answer in simples words."
+    ],
+    "why": "Start an instruction with the plain verb."
+   },
+   {
+    "ok": "It does not know what happened today.",
+    "bad": [
+     "It do not know what happened today.",
+     "It does not knows what happened today."
+    ],
+    "why": "Use 'does not' and the plain verb with 'it'."
+   },
+   {
+    "ok": "You can ask it to try again.",
+    "bad": [
+     "You can ask it try again.",
+     "You can asking it to try again."
+    ],
+    "why": "After 'ask it', use 'to' and the plain verb."
+   }
+  ],
+  "builds": [
+   "Tell it what you do not want",
+   "I check every number that AI gives me"
+  ],
+  "talk": {
+   "role": "Mrs. Handa, a boutique owner",
+   "scene": "Mrs. Handa wants to use AI to write about her dresses.",
+   "lines": [
+    "Can a computer really write about my dresses?",
+    "What should I tell it?",
+    "Will it know my prices?",
+    "What if other shops use the same words?",
+    "Can you show me one example now?"
+   ]
+  },
+  "speak": "Say the exact instructions you would give an AI to plan a two-day trip to Udaipur with a small budget.",
+  "v": 2
+ },
+ {
+  "id": "x9-26-2",
+  "words": [
+   {
+    "w": "mistake",
+    "m": "something that is wrong",
+    "e": "AI made a mistake in the date of the event."
+   },
+   {
+    "w": "student",
+    "m": "a person who learns",
+    "e": "Tell it that you are a student of class ten."
+   },
+   {
+    "w": "style",
+    "m": "the way something is written",
+    "e": "Write it in the style of a friendly letter."
+   },
+   {
+    "w": "doubt",
+    "m": "a feeling of not being sure",
+    "e": "If you have a doubt, ask it to explain again."
+   },
+   {
+    "w": "time",
+    "m": "minutes and hours",
+    "e": "This tool saves me a lot of time at work."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Which app is best for making pictures?",
+    "bad": [
+     "Which app are best for making pictures?",
+     "Which app is best for make pictures?"
+    ],
+    "why": "After 'for', use the 'ing' form."
+   },
+   {
+    "ok": "I use it for ideas, not for facts.",
+    "bad": [
+     "I am use it for ideas, not for facts.",
+     "I uses it for ideas, not for facts."
+    ],
+    "why": "Use the plain verb with 'I'."
+   },
+   {
+    "ok": "Never believe a video without checking.",
+    "bad": [
+     "Never believing a video without checking.",
+     "Never believe a video without check."
+    ],
+    "why": "After 'without', use the 'ing' form."
+   }
+  ],
+  "builds": [
+   "Ask the AI to be your teacher",
+   "Good questions give you much better answers"
+  ],
+  "talk": {
+   "role": "Mr. Sodhi, a farmer with a smartphone",
+   "scene": "Mr. Sodhi's crop has yellow leaves. Show him how AI can help.",
+   "lines": [
+    "My son says the phone can help me. How?",
+    "What should I ask it about my crop?",
+    "Can I send it a photo of the leaf?",
+    "Should I believe everything it says?",
+    "Whom should I ask before I buy medicine?"
+   ]
+  },
+  "speak": "Explain to your parents how to spot a fake video or voice call made with AI.",
+  "v": 2
+ },
+ {
+  "id": "x9-26-3",
+  "words": [
+   {
+    "w": "points",
+    "m": "short separate ideas",
+    "e": "Give me the news in three short points."
+   },
+   {
+    "w": "letter",
+    "m": "a written message on paper",
+    "e": "Write a letter to the bank about my lost card."
+   },
+   {
+    "w": "tone",
+    "m": "the feeling in your words",
+    "e": "Use a polite tone because he is my boss."
+   },
+   {
+    "w": "secret",
+    "m": "not to be told to others",
+    "e": "Keep your bank details secret from every app."
+   },
+   {
+    "w": "smarter",
+    "m": "more clever",
+    "e": "AI will not make you smarter if you only copy."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "What did you ask it to do?",
+    "bad": [
+     "What you asked it to do?",
+     "What did you asked it to do?"
+    ],
+    "why": "After 'did', use the first form."
+   },
+   {
+    "ok": "This photo was made by a computer.",
+    "bad": [
+     "This photo was make by a computer.",
+     "This photo made it by a computer."
+    ],
+    "why": "Say 'was made by'."
+   },
+   {
+    "ok": "The more details you give, the better.",
+    "bad": [
+     "The more details you give, the good.",
+     "More details you give, the more better."
+    ],
+    "why": "Say 'the more ... the better'."
+   }
+  ],
+  "builds": [
+   "Correct my English and tell me why",
+   "It wrote a poem in ten seconds"
+  ],
+  "talk": {
+   "role": "Ms. Noor, a newspaper editor",
+   "scene": "Ms. Noor wants to know if young writers should use AI.",
+   "lines": [
+    "Do you use AI when you write?",
+    "Is it honest to put your name on it?",
+    "How do you check if a fact is true?",
+    "What can a human do that AI cannot?",
+    "Will people still read newspapers after ten years?"
+   ]
+  },
+  "speak": "Give an AI the full instruction to prepare you for a job interview. Say your job, level and what you want.",
+  "v": 2
+ },
+ {
+  "id": "x9-26-4",
+  "words": [
+   {
+    "w": "topic",
+    "m": "the subject you write about",
+    "e": "Tell it the topic, the reader and the length."
+   },
+   {
+    "w": "job",
+    "m": "work that you get paid for",
+    "e": "Which job will AI change first?"
+   },
+   {
+    "w": "steps",
+    "m": "small actions, one after another",
+    "e": "Explain how to make a pivot table in five steps."
+   },
+   {
+    "w": "email",
+    "m": "a letter sent by computer",
+    "e": "It wrote a good email, but the name was wrong."
+   },
+   {
+    "w": "useful",
+    "m": "helpful for doing something",
+    "e": "I find it useful for learning new words."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Can you make this sentence more polite?",
+    "bad": [
+     "Can you making this sentence more polite?",
+     "Can you make this sentence more politer?"
+    ],
+    "why": "Say 'more polite', and use the plain verb after 'can you'."
+   },
+   {
+    "ok": "AI does not get tired like us.",
+    "bad": [
+     "AI do not get tired like us.",
+     "AI is not get tired like us."
+    ],
+    "why": "Use 'does not' with 'AI'."
+   },
+   {
+    "ok": "I told it that I am a beginner.",
+    "bad": [
+     "I telled it that I am a beginner.",
+     "I told to it that I am a beginner."
+    ],
+    "why": "The past of 'tell' is 'told', without 'to'."
+   }
+  ],
+  "builds": [
+   "Do not copy the answer word for word",
+   "I learned ten new words from it today"
+  ],
+  "talk": {
+   "role": "Mr. George, a school teacher against AI",
+   "scene": "Mr. George wants to stop AI in his class. Share your view politely.",
+   "lines": [
+    "Students do not think any more. Do you agree?",
+    "How can AI help a weak student?",
+    "What should students never do with it?",
+    "How will I know who wrote the homework?",
+    "Would you help me to make some rules?"
+   ]
+  },
+  "speak": "Which work in an office can AI do, and which work needs a person? Give two examples of each.",
+  "v": 2
+ }
+]

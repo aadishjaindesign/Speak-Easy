@@ -1,0 +1,805 @@
+[
+ {
+  "id": "my9q7qcs0",
+  "words": [
+   {
+    "w": "native",
+    "m": "the place where you were born",
+    "e": "My native place is a quiet village in Kerala."
+   },
+   {
+    "w": "degree",
+    "m": "a qualification given by a university",
+    "e": "He completed his degree in science last year."
+   },
+   {
+    "w": "graduate",
+    "m": "a person who finished university study",
+    "e": "She is a fresh graduate looking for work."
+   },
+   {
+    "w": "field",
+    "m": "a specific subject or area of work",
+    "e": "He wants a career in the accounting field."
+   },
+   {
+    "w": "aim",
+    "m": "something you try to reach or achieve",
+    "e": "My main aim is to get a job."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I live in Bengaluru.",
+    "bad": [
+     "I am living in Bengaluru since two years.",
+     "I living in Bengaluru since two years."
+    ],
+    "why": "Use 'have been living' or 'live', not 'am living since'."
+   },
+   {
+    "ok": "I completed my studies.",
+    "bad": [
+     "I have pass out my college.",
+     "I am pass out from college."
+    ],
+    "why": "Use 'completed my studies' or 'graduated', not 'pass out'."
+   },
+   {
+    "ok": "I have two years of experience.",
+    "bad": [
+     "I am having two years experience.",
+     "I having two years experience."
+    ],
+    "why": "Use 'I have' to show possession, not 'I am having'."
+   }
+  ],
+  "builds": [
+   "I am a commerce student from Pune",
+   "My aim is to become an accountant"
+  ],
+  "talk": {
+   "role": "Arun, a senior student mentor",
+   "scene": "Arun is helping new students settle in on the orientation day. He stops by your desk to chat.",
+   "lines": [
+    "Hello! I am Arun, your mentor. What is your full name?",
+    "Welcome! Which state or town do you come from?",
+    "That is nice! What did you study in college?",
+    "Are you aiming for a specific job after this?",
+    "Great! Are you ready for today's first practice exercise?"
+   ]
+  },
+  "speak": "Tell your mentor your name, hometown, educational background, and the job you hope to get.",
+  "v": 2
+ },
+ {
+  "id": "my9q7qcs1",
+  "words": [
+   {
+    "w": "reside",
+    "m": "to live in a particular place",
+    "e": "My grandparents reside in a small house near Patna."
+   },
+   {
+    "w": "stream",
+    "m": "a subject track chosen in school",
+    "e": "I chose the commerce stream after tenth standard."
+   },
+   {
+    "w": "target",
+    "m": "a result that you try to hit",
+    "e": "My target is to clear the exam soon."
+   },
+   {
+    "w": "growth",
+    "m": "the process of getting better or bigger",
+    "e": "This company offers good opportunities for professional growth."
+   },
+   {
+    "w": "knowledge",
+    "m": "information that you know from learning",
+    "e": "Books help us gain practical knowledge about life."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I graduated in 2022.",
+    "bad": [
+     "I passed out in 2022 year.",
+     "I am pass out in 2022."
+    ],
+    "why": "Use 'graduated in 2022', not 'pass out'."
+   },
+   {
+    "ok": "I am staying in a hostel.",
+    "bad": [
+     "I am staying at hostel.",
+     "I staying in hostel."
+    ],
+    "why": "Use the article 'a' before 'hostel'."
+   },
+   {
+    "ok": "I want to improve my speaking.",
+    "bad": [
+     "I want to improvement my speaking.",
+     "I want improve my speaking."
+    ],
+    "why": "Use 'to' + verb base form like 'to improve'."
+   }
+  ],
+  "builds": [
+   "I reside in a flat near Hyderabad",
+   "She wants to join the science stream"
+  ],
+  "talk": {
+   "role": "Pooja, an admissions counselor",
+   "scene": "Pooja is reviewing your registration details at the front office.",
+   "lines": [
+    "Good morning! May I know your full name please?",
+    "Thank you! Which city do you currently reside in?",
+    "What is your highest educational qualification so far?",
+    "Which stream did you study in higher secondary?",
+    "What main target do you hope to reach here?"
+   ]
+  },
+  "speak": "State your full name, current city, school or college stream, and your main target for this course.",
+  "v": 2
+ },
+ {
+  "id": "my9q7qcs2",
+  "words": [
+   {
+    "w": "locality",
+    "m": "a specific area of a town",
+    "e": "Our locality has a green park and clean streets."
+   },
+   {
+    "w": "batch",
+    "m": "a group of students learning together",
+    "e": "There are twenty students in our morning batch."
+   },
+   {
+    "w": "sector",
+    "m": "a distinct part of an economy",
+    "e": "She wants to work in the banking sector."
+   },
+   {
+    "w": "focus",
+    "m": "to give total attention to something",
+    "e": "Please focus on your main goal during class."
+   },
+   {
+    "w": "ability",
+    "m": "the power to do something well",
+    "e": "Practice increases your ability to speak clearly."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I stay near the metro station.",
+    "bad": [
+     "I stay nearby to metro station.",
+     "I stay near by the metro station."
+    ],
+    "why": "Use 'near' directly before the noun without 'by' or 'to'."
+   },
+   {
+    "ok": "I am studying English here.",
+    "bad": [
+     "I am study English here.",
+     "I studying English here."
+    ],
+    "why": "Use 'am' + verb-ing for continuous actions."
+   },
+   {
+    "ok": "He belongs to a small town.",
+    "bad": [
+     "He is belong to small town.",
+     "He belong to a small town."
+    ],
+    "why": "Say 'He belongs to' for third person singular."
+   }
+  ],
+  "builds": [
+   "I live in a quiet locality nearby",
+   "Our batch meets every evening at five"
+  ],
+  "talk": {
+   "role": "Vikram, a trainer running a quick check",
+   "scene": "Vikram is going around the room doing a 30-second speaking check with everyone.",
+   "lines": [
+    "Hello! Could you tell me your name quickly?",
+    "Which locality of the city do you live in?",
+    "What subject did you focus on during your studies?",
+    "Why did you choose to join this batch?",
+    "What basic ability do you want to build here?"
+   ]
+  },
+  "speak": "Introduce yourself to the trainer with your name, locality, main study subject, and what you plan to learn.",
+  "v": 2
+ },
+ {
+  "id": "my9q7qcs3",
+  "words": [
+   {
+    "w": "district",
+    "m": "an official division of a state",
+    "e": "He grew up in a rural district of Gujarat."
+   },
+   {
+    "w": "institute",
+    "m": "an organisation for educational work",
+    "e": "She joined a computer institute near the station."
+   },
+   {
+    "w": "profile",
+    "m": "a short description of a person",
+    "e": "Update your student profile on the website today."
+   },
+   {
+    "w": "strive",
+    "m": "to try very hard to achieve",
+    "e": "We strive to learn five new words daily."
+   },
+   {
+    "w": "talent",
+    "m": "a natural ability to do well",
+    "e": "She has a natural talent for quick math."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I completed standard ten.",
+    "bad": [
+     "I complete 10th standard in 2020.",
+     "I completed 10th standard year."
+    ],
+    "why": "Use past tense 'completed' for past events."
+   },
+   {
+    "ok": "I joined this institute today.",
+    "bad": [
+     "I join this institute today morning.",
+     "I am join this institute today."
+    ],
+    "why": "Use simple past 'joined' for a finished action today."
+   },
+   {
+    "ok": "My goal is to learn English.",
+    "bad": [
+     "My main goal is learn English.",
+     "My goal for learning English."
+    ],
+    "why": "Use 'to' + base verb: 'is to learn'."
+   }
+  ],
+  "builds": [
+   "She joined this computer institute this week",
+   "He wants to pursue a new course"
+  ],
+  "talk": {
+   "role": "Kavita, a lab assistant",
+   "scene": "Kavita is helping students fill out their practice forms in the computer lab.",
+   "lines": [
+    "Hi! What name should I write on your form?",
+    "Which district do you original come from?",
+    "What course did you pursue before coming here?",
+    "Which module are you starting today?",
+    "What skill do you strive to improve most?"
+   ]
+  },
+  "speak": "Introduce yourself for the registration form by stating your name, home district, past study course, and main goal.",
+  "v": 2
+ },
+ {
+  "id": "my9q7qct4",
+  "words": [
+   {
+    "w": "suburb",
+    "m": "an area outside a city center",
+    "e": "They live in a quiet suburb of Mumbai."
+   },
+   {
+    "w": "session",
+    "m": "a period devoted to an activity",
+    "e": "The afternoon session starts at two o'clock."
+   },
+   {
+    "w": "intent",
+    "m": "a clear aim or plan",
+    "e": "Her intent is to clear the job interview."
+   },
+   {
+    "w": "enrol",
+    "m": "to register officially for a course",
+    "e": "I want to enrol in a spoken class."
+   },
+   {
+    "w": "zone",
+    "m": "an area set aside for something",
+    "e": "This silent zone is reserved for study only."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I live in the western suburbs.",
+    "bad": [
+     "I live in western suburb side.",
+     "I living at western suburbs."
+    ],
+    "why": "Say 'in the western suburbs', not 'suburb side'."
+   },
+   {
+    "ok": "I enrolled for this course.",
+    "bad": [
+     "I am enrol for this course.",
+     "I enrolled to this course."
+    ],
+    "why": "Use 'enrolled for' or 'enrolled in'."
+   },
+   {
+    "ok": "My strength is hard work.",
+    "bad": [
+     "My strengths is hard working.",
+     "My strength are hard work."
+    ],
+    "why": "Use singular 'is' with singular 'strength'."
+   }
+  ],
+  "builds": [
+   "I live in a quiet suburb nearby",
+   "The morning session starts at nine sharp"
+  ],
+  "talk": {
+   "role": "Sanjay, a fellow classmate during break",
+   "scene": "Sanjay sits next to you in the cafeteria and starts a friendly conversation.",
+   "lines": [
+    "Hi there! My name is Sanjay. What is yours?",
+    "Nice to meet you! Do you live in a nearby suburb?",
+    "Why did you decide to enrol in this course?",
+    "What work domain do you want to join later?",
+    "What do you think is your main strength?"
+   ]
+  },
+  "speak": "Introduce yourself to Sanjay by telling your name, where you live, why you enrolled, and your main personal strength.",
+  "v": 2
+ },
+ {
+  "id": "my9v054i1",
+  "words": [
+   {
+    "w": "completed",
+    "m": "finished doing or making something",
+    "e": "She completed her school education in Kolkata."
+   },
+   {
+    "w": "passed",
+    "m": "succeeded in an exam or course",
+    "e": "I passed my tenth class exam easily."
+   },
+   {
+    "w": "college",
+    "m": "a place for higher education",
+    "e": "Our college is near the bus stand."
+   },
+   {
+    "w": "training",
+    "m": "learning practical skills for work",
+    "e": "I need computer training for office work."
+   },
+   {
+    "w": "learner",
+    "m": "a person who is learning",
+    "e": "Every beginner is a slow learner first."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I passed out of college in 2022.",
+    "bad": [
+     "I pass out college in 2022.",
+     "I am pass out college in 2022."
+    ],
+    "why": "Use 'passed out of' for graduating past years."
+   },
+   {
+    "ok": "I have a degree in arts.",
+    "bad": [
+     "I have a degree of arts.",
+     "I am having a degree in arts."
+    ],
+    "why": "Use 'degree in' for your field of study."
+   },
+   {
+    "ok": "I come from a small family.",
+    "bad": [
+     "I am coming from small family.",
+     "I belong from a small family."
+    ],
+    "why": "Say 'I come from' without using 'belong from'."
+   }
+  ],
+  "builds": [
+   "I passed my tenth exam last year",
+   "My college is close to my house"
+  ],
+  "talk": {
+   "role": "Priya, a student standing in the queue",
+   "scene": "You are waiting in line to get your course materials. Priya talks to you.",
+   "lines": [
+    "Hi there! Are you in the morning batch?",
+    "What is your name?",
+    "Which school did you go to?",
+    "What course are you doing right now?",
+    "What is your main reason to join?"
+   ]
+  },
+  "speak": "Tell a classmate about yourself. State your name, where you live, and what you studied.",
+  "v": 2
+ },
+ {
+  "id": "my9vb68x2",
+  "words": [
+   {
+    "w": "section",
+    "m": "a distinct part of something",
+    "e": "Please fill the personal section of this form."
+   },
+   {
+    "w": "status",
+    "m": "the current state of something",
+    "e": "His student status was confirmed yesterday."
+   },
+   {
+    "w": "mention",
+    "m": "to speak about briefly",
+    "e": "Do not mention your age on this paper."
+   },
+   {
+    "w": "term",
+    "m": "a period of time in school",
+    "e": "The third term begins next week."
+   },
+   {
+    "w": "level",
+    "m": "a position on a scale",
+    "e": "I am at the beginner level in English."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I graduated from Kolkata University.",
+    "bad": [
+     "I passout from Kolkata University.",
+     "I am graduated from Kolkata University."
+    ],
+    "why": "Say 'I graduated from' for university completion."
+   },
+   {
+    "ok": "I am working as an accountant.",
+    "bad": [
+     "I am working as accountant.",
+     "I am work as an accountant."
+    ],
+    "why": "Use 'as an' before a vowel job title."
+   },
+   {
+    "ok": "I am interested in computers.",
+    "bad": [
+     "I am interest in computers.",
+     "I have interest on computers."
+    ],
+    "why": "Use 'interested in' when talking about hobbies or subjects."
+   }
+  ],
+  "builds": [
+   "My sister studies law at the university",
+   "I joined this class to gain confidence"
+  ],
+  "talk": {
+   "role": "Deepak, an IT support staff",
+   "scene": "You are getting your student computer account set up. Deepak is verifying your identity.",
+   "lines": [
+    "Hello there! What is your full name please?",
+    "Thanks! Which town or city are you from?",
+    "Got it. Which computer course are you attending here?",
+    "Nice. Have you used desktop computers before?",
+    "Great! What time do you prefer for your daily lab class?"
+   ]
+  },
+  "speak": "Tell Deepak your name, where you come from, and what computer course you take.",
+  "v": 2
+ },
+ {
+  "id": "my9vcczu0",
+  "words": [
+   {
+    "w": "hometown",
+    "m": "the city where you grew up",
+    "e": "My hometown is famous for sweet mangoes."
+   },
+   {
+    "w": "skill",
+    "m": "an ability to do something well",
+    "e": "Typing fast is an important office skill."
+   },
+   {
+    "w": "presently",
+    "m": "at the present time",
+    "e": "I am presently living in North Delhi."
+   },
+   {
+    "w": "aspiration",
+    "m": "a strong hope to achieve something",
+    "e": "His main aspiration is to become fluent."
+   },
+   {
+    "w": "interest",
+    "m": "a feeling of wanting to know",
+    "e": "Coding is my primary area of interest."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I come from a small town.",
+    "bad": [
+     "I am coming from small town.",
+     "I comes from a small town."
+    ],
+    "why": "Use simple present tense for your permanent home town."
+   },
+   {
+    "ok": "I completed my graduation last year.",
+    "bad": [
+     "I am complete my graduation last year.",
+     "I have complete my graduation last year."
+    ],
+    "why": "Use past tense 'completed' for actions finished in the past."
+   },
+   {
+    "ok": "I am interested in computer science.",
+    "bad": [
+     "I am interest in computer science.",
+     "I am interesting in computer science."
+    ],
+    "why": "Use 'interested in' to talk about your personal feelings."
+   }
+  ],
+  "builds": [
+   "I am a recent graduate from Jaipur",
+   "My primary skill is basic computer operation"
+  ],
+  "talk": {
+   "role": "Rohan, a helpful classmate sitting nearby",
+   "scene": "It is five minutes before class starts. Rohan introduces himself to you.",
+   "lines": [
+    "Hello! I am Rohan. Are you new here?",
+    "Nice to meet you! What is your name?",
+    "Which city do you come from originally?",
+    "What did you study before joining this course?",
+    "What do you hope to learn in this class?"
+   ]
+  },
+  "speak": "Introduce yourself to your partner. Share your name, your home town, and what you studied.",
+  "v": 2
+ },
+ {
+  "id": "my9vcczu1",
+  "words": [
+   {
+    "w": "town",
+    "m": "a built-up area smaller than city",
+    "e": "Our town has two public libraries."
+   },
+   {
+    "w": "course",
+    "m": "a series of lessons",
+    "e": "This English course lasts two months."
+   },
+   {
+    "w": "desire",
+    "m": "a strong feeling of wanting something",
+    "e": "Her main desire is to travel."
+   },
+   {
+    "w": "clarity",
+    "m": "the quality of being clear",
+    "e": "He speaks with great clarity now."
+   },
+   {
+    "w": "task",
+    "m": "a piece of work to do",
+    "e": "This introduction is an easy task."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I speak Hindi and English.",
+    "bad": [
+     "I am speaking Hindi and English.",
+     "I speaks Hindi and English."
+    ],
+    "why": "Use simple present 'speak' for languages you know."
+   },
+   {
+    "ok": "I am learning new skills here.",
+    "bad": [
+     "I am learn new skills here.",
+     "I learning new skills here."
+    ],
+    "why": "Include the auxiliary verb 'am' before the '-ing' action."
+   },
+   {
+    "ok": "My name is Anita Roy.",
+    "bad": [
+     "Myself Anita Roy here.",
+     "Anita Roy is my self."
+    ],
+    "why": "Avoid using 'myself' to introduce your name."
+   }
+  ],
+  "builds": [
+   "I am an arts student from Chennai",
+   "I live in a small apartment nearby"
+  ],
+  "talk": {
+   "role": "Sunita, a teacher taking morning attendance",
+   "scene": "It is the start of the first class. Sunita calls your name from the register.",
+   "lines": [
+    "Good morning! Are you present today?",
+    "Could you please introduce yourself briefly?",
+    "Where are you living at present?",
+    "What is your educational qualification?",
+    "What do you want to achieve here?"
+   ]
+  },
+  "speak": "Answer the teacher by giving a short self-introduction covering your name, location, and studies.",
+  "v": 2
+ },
+ {
+  "id": "my9vd4yp0",
+  "words": [
+   {
+    "w": "greet",
+    "m": "to welcome someone with polite words",
+    "e": "I greet everyone when I enter the room."
+   },
+   {
+    "w": "dwell",
+    "m": "to live in a particular home",
+    "e": "They dwell in an apartment near the market."
+   },
+   {
+    "w": "curriculum",
+    "m": "the subjects studied in a course",
+    "e": "Our science curriculum includes basic physics and chemistry."
+   },
+   {
+    "w": "objective",
+    "m": "a plan you intend to reach",
+    "e": "His main objective is clearing the bank exam."
+   },
+   {
+    "w": "profession",
+    "m": "a type of work needing special training",
+    "e": "Teaching is a very respected profession in India."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am twenty years old today.",
+    "bad": [
+     "I am having twenty years old.",
+     "My age is having twenty years."
+    ],
+    "why": "Use 'I am' to state your age, not 'I am having'."
+   },
+   {
+    "ok": "I stay with my uncle in Pune.",
+    "bad": [
+     "I am staying with uncle at Pune.",
+     "I stay with uncle on Pune."
+    ],
+    "why": "Use 'in' for cities, and include 'my' before uncle."
+   },
+   {
+    "ok": "I finished my schooling last year.",
+    "bad": [
+     "I have pass my schooling last year.",
+     "I am pass my schooling last year."
+    ],
+    "why": "Use the past tense 'finished' with 'last year'."
+   }
+  ],
+  "builds": [
+   "My uncle lives in a quiet area",
+   "She studies commerce at a local centre"
+  ],
+  "talk": {
+   "role": "Meera, the library in-charge",
+   "scene": "You want to make a new library card. Meera needs your details before giving you the card.",
+   "lines": [
+    "Hello! What is your full name for the card?",
+    "Which city or state do you come from?",
+    "What subjects are you studying right now?",
+    "Why do you need to borrow our library books?",
+    "Which book would you like to read first today?"
+   ]
+  },
+  "speak": "Introduce yourself to the librarian: give your full name, where you stay, and your main study subject.",
+  "v": 2
+ },
+ {
+  "id": "my9vd4yq1",
+  "words": [
+   {
+    "w": "surname",
+    "m": "your family name",
+    "e": "My surname is Sharma and my first name is Amit."
+   },
+   {
+    "w": "state",
+    "m": "a large region inside a country",
+    "e": "Gujarat is an industrial state in western India."
+   },
+   {
+    "w": "certificate",
+    "m": "an official paper showing completed training",
+    "e": "He received a certificate after the typing test."
+   },
+   {
+    "w": "specialise",
+    "m": "to spend time studying one main thing",
+    "e": "Medical students specialise in surgery or child care."
+   },
+   {
+    "w": "occupation",
+    "m": "a job or regular paid work",
+    "e": "His father works in the farming occupation full time."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I live in Mumbai with my family.",
+    "bad": [
+     "I live at Mumbai with my family.",
+     "I am living at Mumbai with my family."
+    ],
+    "why": "Use 'in' for large cities like Mumbai, not 'at'."
+   },
+   {
+    "ok": "I completed my basic schooling in Delhi.",
+    "bad": [
+     "I complete my basic schooling in Delhi.",
+     "I am complete my basic schooling in Delhi."
+    ],
+    "why": "Use past tense 'completed' for past events."
+   },
+   {
+    "ok": "My father works as an accountant.",
+    "bad": [
+     "My father work as an accountant.",
+     "My father is work as an accountant."
+    ],
+    "why": "Singular subjects take 'works' in the present tense."
+   }
+  ],
+  "builds": [
+   "He works at a bank in Noida",
+   "We attend morning lectures every single day"
+  ],
+  "talk": {
+   "role": "Harish, a sports coach",
+   "scene": "You are signing up for the college badminton club. Harish is writing down your details.",
+   "lines": [
+    "Welcome! What is your name and department?",
+    "Where do you travel from every morning?",
+    "What are your main subjects this term?",
+    "Have you played any sports during your school days?",
+    "What time can you come for evening practise?"
+   ]
+  },
+  "speak": "Tell the coach your name, where you travel from, what you study, and your free time.",
+  "v": 2
+ }
+]

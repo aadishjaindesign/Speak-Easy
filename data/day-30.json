@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x30-1",
+  "words": [
+   {
+    "w": "improvement",
+    "m": "a change that makes something better",
+    "e": "My teacher sees a big improvement in my speaking."
+   },
+   {
+    "w": "thankful",
+    "m": "feeling glad for help",
+    "e": "We are thankful for your support this month."
+   },
+   {
+    "w": "habit",
+    "m": "something you do often",
+    "e": "Speaking daily is now my habit."
+   },
+   {
+    "w": "fluent",
+    "m": "able to speak a language easily",
+    "e": "She is fluent in three languages."
+   },
+   {
+    "w": "celebrate",
+    "m": "to enjoy a special day",
+    "e": "Let us celebrate the last day with cake."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I used to feel shy.",
+    "bad": [
+     "I use to felt shy.",
+     "I was used to feel shy."
+    ],
+    "why": "Use 'used to' + plain verb for the past."
+   },
+   {
+    "ok": "I speak better than before.",
+    "bad": [
+     "I speak more better than before.",
+     "I speak good than before."
+    ],
+    "why": "'Better' already means 'more good'."
+   },
+   {
+    "ok": "I will never stop learning.",
+    "bad": [
+     "I will never stop to learning.",
+     "I will never stopping learn."
+    ],
+    "why": "Say 'stop' + -ing."
+   }
+  ],
+  "builds": [
+   "My voice is louder and clearer now",
+   "I can talk to strangers without fear"
+  ],
+  "talk": {
+   "role": "Karishma, a student who starts the course tomorrow",
+   "scene": "She is nervous about starting. Tell her about your 30 days.",
+   "lines": [
+    "Hi! You finished the course. Was it hard?",
+    "What did you do every day?",
+    "Which day do you remember the most?",
+    "I make many mistakes. Will people laugh at me?",
+    "What is your best advice for me?"
+   ]
+  },
+  "speak": "Give a thank-you speech. Name the people who helped you, say what you learned, and share your next goal.",
+  "v": 2
+ },
+ {
+  "id": "x30-2",
+  "words": [
+   {
+    "w": "progress",
+    "m": "moving towards being better",
+    "e": "Look at your report to see your progress."
+   },
+   {
+    "w": "fear",
+    "m": "the feeling of being afraid",
+    "e": "I have lost my fear of the microphone."
+   },
+   {
+    "w": "farewell",
+    "m": "a goodbye party or speech",
+    "e": "We gave our seniors a farewell last evening."
+   },
+   {
+    "w": "memory",
+    "m": "something you remember",
+    "e": "The first class is my favourite memory."
+   },
+   {
+    "w": "certificate",
+    "m": "a paper that shows you passed",
+    "e": "Each student will get a certificate with their name."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "These thirty days went fast.",
+    "bad": [
+     "This thirty days went fast.",
+     "These thirty days goes fast."
+    ],
+    "why": "Use 'these' with a plural noun."
+   },
+   {
+    "ok": "I have made new friends.",
+    "bad": [
+     "I have make new friends.",
+     "I has made new friends."
+    ],
+    "why": "Use have + third form: made."
+   },
+   {
+    "ok": "I feel ready for an interview.",
+    "bad": [
+     "I am feel ready for an interview.",
+     "I feels ready for an interview."
+    ],
+    "why": "'Feel' does not need 'am'."
+   }
+  ],
+  "builds": [
+   "I want to help other students now",
+   "Every small step made me stronger"
+  ],
+  "talk": {
+   "role": "Mr. Jain, the head of your institute",
+   "scene": "He is giving certificates today and wants to hear from you.",
+   "lines": [
+    "Congratulations! How are you feeling today?",
+    "What could you not do thirty days ago?",
+    "What helped you the most?",
+    "How will you keep your English alive?",
+    "Would you like to say a few words to the class?"
+   ]
+  },
+  "speak": "Record a message for yourself, to hear one year from now. Say who you are today, what you can do, and what you hope for.",
+  "v": 2
+ },
+ {
+  "id": "x6-30-1",
+  "words": [
+   {
+    "w": "start",
+    "m": "the first part",
+    "e": "At the start of this course, I could not speak at all."
+   },
+   {
+    "w": "confident",
+    "m": "sure about yourself",
+    "e": "Now I feel confident when I pick up the phone."
+   },
+   {
+    "w": "practise",
+    "m": "to do again and again to get better",
+    "e": "I will practise for ten minutes every morning."
+   },
+   {
+    "w": "difference",
+    "m": "the way two things are not the same",
+    "e": "My friends can hear the difference in my voice."
+   },
+   {
+    "w": "teach",
+    "m": "to help someone learn",
+    "e": "I want to teach my little sister what I know."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I can speak without fear now.",
+    "bad": [
+     "I can speaking without fear now.",
+     "I can to speak without fear now."
+    ],
+    "why": "After 'can', use the plain verb."
+   },
+   {
+    "ok": "I used to think in Hindi first.",
+    "bad": [
+     "I use to think in Hindi first before.",
+     "I used to thinking in Hindi first."
+    ],
+    "why": "After 'used to', use the plain verb."
+   },
+   {
+    "ok": "Thirty days have passed very quickly.",
+    "bad": [
+     "Thirty days has passed very quickly.",
+     "Thirty days have pass very quickly."
+    ],
+    "why": "Use 'have' with 'days', and then the third form."
+   }
+  ],
+  "builds": [
+   "I speak English with my friends now",
+   "This is only the beginning for me"
+  ],
+  "talk": {
+   "role": "Mrs. Rajput, your proud aunt",
+   "scene": "Mrs. Rajput hears you speak English and is surprised.",
+   "lines": [
+    "Is that really you? When did you learn to speak like this?",
+    "What did you do every day?",
+    "What was the hardest part?",
+    "Who helped you the most?",
+    "What will you do with your English now?"
+   ]
+  },
+  "speak": "Introduce yourself again as on day 1. Then say three things that have changed in 30 days.",
+  "v": 2
+ },
+ {
+  "id": "x6-30-2",
+  "words": [
+   {
+    "w": "result",
+    "m": "what you get after hard work",
+    "e": "This result comes from thirty days of practice."
+   },
+   {
+    "w": "voice",
+    "m": "the sound you make when you speak",
+    "e": "My voice is louder and clearer than before."
+   },
+   {
+    "w": "remember",
+    "m": "to keep in your mind",
+    "e": "I will always remember my first day here."
+   },
+   {
+    "w": "daily",
+    "m": "every day",
+    "e": "Read one page of English daily, even on Sunday."
+   },
+   {
+    "w": "friend",
+    "m": "a person you like and trust",
+    "e": "I made a new friend in this class."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have finished all thirty days.",
+    "bad": [
+     "I have finish all thirty days.",
+     "I am finished all the thirty day."
+    ],
+    "why": "After 'have', use the third form 'finished'."
+   },
+   {
+    "ok": "My English is better than before.",
+    "bad": [
+     "My English is more better than before.",
+     "My English is better then before."
+    ],
+    "why": "Use 'better than', without 'more'."
+   },
+   {
+    "ok": "I will never stop learning new words.",
+    "bad": [
+     "I will never stop to learning new words.",
+     "I will never stopping learn new words."
+    ],
+    "why": "Say 'stop learning' with the 'ing' form."
+   }
+  ],
+  "builds": [
+   "Mistakes helped me to learn faster",
+   "I am proud of my hard work"
+  ],
+  "talk": {
+   "role": "Aryan, a reporter from a local channel",
+   "scene": "Aryan is making a video about students who finished the course.",
+   "lines": [
+    "Congratulations! How do you feel today?",
+    "What were you afraid of on the first day?",
+    "Which day did you enjoy the most?",
+    "What can you do now in English?",
+    "What message will you give to people who are shy?"
+   ]
+  },
+  "speak": "Give a one-minute speech for the last day of class. Thank people, share one memory and tell your next goal.",
+  "v": 2
+ },
+ {
+  "id": "x6-30-3",
+  "words": [
+   {
+    "w": "journey",
+    "m": "a trip or a long process",
+    "e": "My journey from silence to speaking was not easy."
+   },
+   {
+    "w": "easier",
+    "m": "less difficult",
+    "e": "Talking to strangers feels easier now."
+   },
+   {
+    "w": "forward",
+    "m": "towards the front or the future",
+    "e": "I will move forward and learn even harder things."
+   },
+   {
+    "w": "speech",
+    "m": "a talk to a group",
+    "e": "I gave my first speech in front of the class."
+   },
+   {
+    "w": "goodbye",
+    "m": "a word you say when you leave",
+    "e": "It is hard to say goodbye to this class."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am not the same person now.",
+    "bad": [
+     "I not the same person now.",
+     "I am not same person the now."
+    ],
+    "why": "Use 'am' before 'not', and say 'the same person'."
+   },
+   {
+    "ok": "Everyone in my family has noticed the change.",
+    "bad": [
+     "Everyone in my family have noticed the change.",
+     "Everyone in my family has notice the change."
+    ],
+    "why": "Use 'has' with 'everyone', and then the third form."
+   },
+   {
+    "ok": "If I can do it, you can too.",
+    "bad": [
+     "If I can doing it, you can too.",
+     "If I can do it, you can to doing."
+    ],
+    "why": "After 'can', use the plain verb."
+   }
+  ],
+  "builds": [
+   "I will keep a diary in English",
+   "My classmates gave me a lot of support"
+  ],
+  "talk": {
+   "role": "Ms. Vaidya, a manager who met you a month ago",
+   "scene": "Ms. Vaidya interviewed you before the course. Now she meets you again.",
+   "lines": [
+    "You sound very different! What happened?",
+    "Could you introduce yourself once more?",
+    "What did you do when you wanted to give up?",
+    "How will you keep your English alive?",
+    "Are you ready for the job now?"
+   ]
+  },
+  "speak": "Speak to yourself on day 1. What advice, warning and good news will you give?",
+  "v": 2
+ },
+ {
+  "id": "x9-30-1",
+  "words": [
+   {
+    "w": "change",
+    "m": "something that is different now",
+    "e": "The biggest change is that I am not shy now."
+   },
+   {
+    "w": "sentence",
+    "m": "a group of words with a full meaning",
+    "e": "Earlier I could not make even one sentence."
+   },
+   {
+    "w": "teacher",
+    "m": "a person who teaches",
+    "e": "I want to thank my teacher for this course."
+   },
+   {
+    "w": "stronger",
+    "m": "having more power",
+    "e": "Each mistake made my English stronger."
+   },
+   {
+    "w": "every",
+    "m": "each one of all",
+    "e": "I came to class every day for a month."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am going to miss this class.",
+    "bad": [
+     "I going to miss this class.",
+     "I am going to missing this class."
+    ],
+    "why": "Use 'am going to' and the plain verb."
+   },
+   {
+    "ok": "Speaking English is not hard any more.",
+    "bad": [
+     "Speak English is not hard any more.",
+     "Speaking English are not hard any more."
+    ],
+    "why": "Use the 'ing' form as the subject, with 'is'."
+   },
+   {
+    "ok": "I was afraid, but I did it.",
+    "bad": [
+     "I was afraid, but I do it that day.",
+     "I were afraid, but I did it."
+    ],
+    "why": "Keep both verbs in the past."
+   }
+  ],
+  "builds": [
+   "Today I can talk to anyone easily",
+   "I still have a lot to learn"
+  ],
+  "talk": {
+   "role": "Karim, the tea seller outside your institute",
+   "scene": "Karim saw you every day for a month. Now you talk in English.",
+   "lines": [
+    "You look very happy today! What is special?",
+    "Did you finish the full course?",
+    "What did you learn here?",
+    "Will you teach me one English sentence?",
+    "Will you still come here for tea?"
+   ]
+  },
+  "speak": "Say how you felt on day 1, day 15 and day 30. Use one small story for each.",
+  "v": 2
+ },
+ {
+  "id": "x9-30-2",
+  "words": [
+   {
+    "w": "last",
+    "m": "after all the others",
+    "e": "Today is the last day of our course."
+   },
+   {
+    "w": "brave",
+    "m": "not afraid",
+    "e": "I feel brave enough to speak on a stage."
+   },
+   {
+    "w": "pronunciation",
+    "m": "the way you say words",
+    "e": "My pronunciation of long words is much better."
+   },
+   {
+    "w": "mirror",
+    "m": "glass in which you see yourself",
+    "e": "I practised in front of a mirror every night."
+   },
+   {
+    "w": "next",
+    "m": "coming after this",
+    "e": "My next goal is to get a job."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I did not think I could do it.",
+    "bad": [
+     "I did not thought I could do it.",
+     "I not think I could do it."
+    ],
+    "why": "After 'did not', use the first form."
+   },
+   {
+    "ok": "My parents are very proud of me.",
+    "bad": [
+     "My parents is very proud of me.",
+     "My parents are very proud from me."
+    ],
+    "why": "Say 'proud of', and use 'are' with 'parents'."
+   },
+   {
+    "ok": "I have made many good friends here.",
+    "bad": [
+     "I have make many good friends here.",
+     "I has made many good friends here."
+    ],
+    "why": "After 'have', use the third form 'made'."
+   }
+  ],
+  "builds": [
+   "I will help the new students too",
+   "Learning is easier when you enjoy it"
+  ],
+  "talk": {
+   "role": "Ms. Ruth, an English speaker on a train",
+   "scene": "Ms. Ruth sits next to you and is happy that you speak English.",
+   "lines": [
+    "Your English is lovely! Where did you learn it?",
+    "How long did it take?",
+    "What was your secret?",
+    "Do you speak English at home too?",
+    "What advice can you give to my Indian students?"
+   ]
+  },
+  "speak": "Introduce yourself to a foreign visitor for one minute. Speak about your life, your city and your dream.",
+  "v": 2
+ },
+ {
+  "id": "x9-30-3",
+  "words": [
+   {
+    "w": "alone",
+    "m": "without other people",
+    "e": "I can now travel alone and ask for help in English."
+   },
+   {
+    "w": "course",
+    "m": "a set of lessons",
+    "e": "This course gave me a new voice."
+   },
+   {
+    "w": "words",
+    "m": "parts of a language that you say",
+    "e": "I learned more than a hundred new words."
+   },
+   {
+    "w": "promise",
+    "m": "to say that you will surely do it",
+    "e": "I promise to speak English every day."
+   },
+   {
+    "w": "laugh",
+    "m": "to make a happy sound",
+    "e": "Now I laugh at my own mistakes and carry on."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "It feels good to speak with confidence.",
+    "bad": [
+     "It feel good to speak with confidence.",
+     "It is feels good to speak with confidence."
+    ],
+    "why": "Use 'feels' with 'it'."
+   },
+   {
+    "ok": "I did not miss a single day.",
+    "bad": [
+     "I did not missed a single day.",
+     "I not miss a single day."
+    ],
+    "why": "After 'did not', use the first form."
+   },
+   {
+    "ok": "Who would have thought this was possible?",
+    "bad": [
+     "Who would has thought this was possible?",
+     "Who would have think this was possible?"
+    ],
+    "why": "After 'would have', use the third form 'thought'."
+   }
+  ],
+  "builds": [
+   "This class feels like my second home",
+   "I always speak first with new people"
+  ],
+  "talk": {
+   "role": "Mr. Batra, an old boss who meets you again",
+   "scene": "Mr. Batra once said that your English was poor. Meet him now.",
+   "lines": [
+    "Hello! Is it really you? You sound so different!",
+    "What have you been doing?",
+    "What made you work so hard?",
+    "Can you tell me about yourself in one minute?",
+    "I have a job for you. Are you interested?"
+   ]
+  },
+  "speak": "Thank three people who helped you in these 30 days. Say what each one did for you.",
+  "v": 2
+ },
+ {
+  "id": "x9-30-4",
+  "words": [
+   {
+    "w": "topic",
+    "m": "a subject to talk about",
+    "e": "I can talk about any topic for one minute."
+   },
+   {
+    "w": "open",
+    "m": "to start or make not closed",
+    "e": "English will open many doors for me."
+   },
+   {
+    "w": "mistakes",
+    "m": "things done wrong",
+    "e": "I am not afraid of mistakes any more."
+   },
+   {
+    "w": "star",
+    "m": "a person who shines and does well",
+    "e": "You are the star of this class."
+   },
+   {
+    "w": "keep",
+    "m": "to go on doing",
+    "e": "Keep speaking, even when you are not sure."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I will never forget these thirty days.",
+    "bad": [
+     "I will never forgot these thirty days.",
+     "I will never forgetting these thirty days."
+    ],
+    "why": "After 'will never', use the plain verb."
+   },
+   {
+    "ok": "Now I think in English sometimes.",
+    "bad": [
+     "Now I am think in English sometimes.",
+     "Now I thinks in English sometimes."
+    ],
+    "why": "Use the plain verb with 'I'."
+   },
+   {
+    "ok": "What will you do after this course?",
+    "bad": [
+     "What you will do after this course?",
+     "What will you doing after this course?"
+    ],
+    "why": "In a question, 'will' comes before 'you'."
+   }
+  ],
+  "builds": [
+   "I recorded my voice on the first day",
+   "My English journey does not end here"
+  ],
+  "talk": {
+   "role": "Jennifer, your online friend from Australia",
+   "scene": "Jennifer talks to you by video on your last day.",
+   "lines": [
+    "Hi! Today is your last day, right? How do you feel?",
+    "What can you do now that was hard before?",
+    "Which lesson helped you the most?",
+    "What will you do to keep practising?",
+    "Will you talk to me every week?"
+   ]
+  },
+  "speak": "Make a plan for the next 30 days of English. Say what you will do each morning, afternoon and night.",
+  "v": 2
+ }
+]

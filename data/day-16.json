@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x16-1",
+  "words": [
+   {
+    "w": "advice",
+    "m": "an opinion about what to do",
+    "e": "My father gave me good advice about money."
+   },
+   {
+    "w": "comfort",
+    "m": "to make a sad person feel better",
+    "e": "I tried to comfort the crying child."
+   },
+   {
+    "w": "silent",
+    "m": "making no sound",
+    "e": "He was silent for a minute and then spoke."
+   },
+   {
+    "w": "upset",
+    "m": "sad and worried",
+    "e": "She is upset because she failed the test."
+   },
+   {
+    "w": "patiently",
+    "m": "calmly, without hurry",
+    "e": "The doctor listened patiently to every question."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am sorry to hear that.",
+    "bad": [
+     "I am sorry to hearing that.",
+     "I am sorry for hear that."
+    ],
+    "why": "Say 'sorry to hear' for bad news."
+   },
+   {
+    "ok": "How are you feeling now?",
+    "bad": [
+     "How you are feeling now?",
+     "How are you feel now?"
+    ],
+    "why": "In questions, 'are' comes before the subject."
+   },
+   {
+    "ok": "Tell me more about it.",
+    "bad": [
+     "Tell to me more about it.",
+     "Say me more about it."
+    ],
+    "why": "Use 'tell me', without 'to'."
+   }
+  ],
+  "builds": [
+   "You can always talk to me",
+   "Take a deep breath and sit down"
+  ],
+  "talk": {
+   "role": "Ravi, a classmate who failed an exam",
+   "scene": "Ravi is sad and wants to leave the course. Listen and encourage him.",
+   "lines": [
+    "I failed again. Why is this so hard for me?",
+    "I studied, but I forgot everything. Has that happened to you?",
+    "My parents will be angry. What should I tell them?",
+    "Do you think I should leave the course?",
+    "Will you help me study this week?"
+   ]
+  },
+  "speak": "A friend tells you they are scared of speaking English. Say what you will ask them and how you will help.",
+  "v": 2
+ },
+ {
+  "id": "x16-2",
+  "words": [
+   {
+    "w": "hug",
+    "m": "to hold someone in your arms",
+    "e": "She ran to hug her brother at the airport."
+   },
+   {
+    "w": "trust",
+    "m": "to believe someone is honest",
+    "e": "I trust him because he never lies."
+   },
+   {
+    "w": "ignore",
+    "m": "to pay no notice",
+    "e": "Do not ignore your friend when he is sad."
+   },
+   {
+    "w": "lonely",
+    "m": "sad because you have no company",
+    "e": "He feels lonely in the new city."
+   },
+   {
+    "w": "cheer",
+    "m": "to make someone happier",
+    "e": "This song will cheer you up."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I know how you feel.",
+    "bad": [
+     "I know how do you feel.",
+     "I am knowing how you feel."
+    ],
+    "why": "'Know' is not used in the -ing form."
+   },
+   {
+    "ok": "You should take some rest.",
+    "bad": [
+     "You should to take some rest.",
+     "You should takes some rest."
+    ],
+    "why": "After 'should', use the plain verb."
+   },
+   {
+    "ok": "What happened to you?",
+    "bad": [
+     "What did happened to you?",
+     "What was happen to you?"
+    ],
+    "why": "When 'what' is the subject, do not use 'did'."
+   }
+  ],
+  "builds": [
+   "I am always here to help you",
+   "She listened without looking at her phone"
+  ],
+  "talk": {
+   "role": "Aunty Sharma, a lonely neighbour",
+   "scene": "Her children live abroad and she misses them. Listen to her kindly.",
+   "lines": [
+    "Come, sit with me. Do you have some time?",
+    "My son did not call this week. Do you think he forgot me?",
+    "I cook, but I eat alone. What do you do in the evening?",
+    "I want to learn video calling. Is it difficult?",
+    "Will you visit me again?"
+   ]
+  },
+  "speak": "Talk about the best listener you know. How do they listen, and what can other people learn from them?",
+  "v": 2
+ },
+ {
+  "id": "x6-16-1",
+  "words": [
+   {
+    "w": "feelings",
+    "m": "emotions such as joy or anger",
+    "e": "Talk about your feelings with someone you like."
+   },
+   {
+    "w": "problem",
+    "m": "something difficult to deal with",
+    "e": "Tell me your problem and we will find a way."
+   },
+   {
+    "w": "kind",
+    "m": "caring and helpful",
+    "e": "It was kind of you to visit me in hospital."
+   },
+   {
+    "w": "worried",
+    "m": "thinking about bad things that may happen",
+    "e": "She is worried because her son is not home yet."
+   },
+   {
+    "w": "shoulder",
+    "m": "the part where your arm joins your body",
+    "e": "He put his hand on my shoulder and said nothing."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I wish I could help you more.",
+    "bad": [
+     "I wish I could helping you more.",
+     "I wish I could to help you more."
+    ],
+    "why": "After 'could', use the plain verb."
+   },
+   {
+    "ok": "What did the doctor tell you?",
+    "bad": [
+     "What did the doctor told you?",
+     "What the doctor told to you?"
+    ],
+    "why": "After 'did', use the first form."
+   },
+   {
+    "ok": "That must be very hard for you.",
+    "bad": [
+     "That must very hard for you.",
+     "That must being very hard for you."
+    ],
+    "why": "Use 'must be' before 'hard'."
+   }
+  ],
+  "builds": [
+   "Take your time and tell me everything",
+   "I know how much you wanted this"
+  ],
+  "talk": {
+   "role": "Komal, a friend who lost her cat",
+   "scene": "Komal is very sad. Listen, ask gentle questions and comfort her.",
+   "lines": [
+    "My cat has been missing since last night. What should I do?",
+    "I looked everywhere. Where else can I check?",
+    "I cannot stop crying. Have you ever lost a pet?",
+    "Do you think she will come back?",
+    "Will you help me to look for her?"
+   ]
+  },
+  "speak": "A friend did not get a job. Say what you will tell them and what you will not say.",
+  "v": 2
+ },
+ {
+  "id": "x6-16-2",
+  "words": [
+   {
+    "w": "answer",
+    "m": "what you say after a question",
+    "e": "He thought for a minute before he gave an answer."
+   },
+   {
+    "w": "repeat",
+    "m": "to say one more time",
+    "e": "Could you repeat the last part, please?"
+   },
+   {
+    "w": "mean",
+    "m": "to want to say",
+    "e": "What do you mean by a small problem?"
+   },
+   {
+    "w": "tired",
+    "m": "needing rest or sleep",
+    "e": "You look tired, so please sit down."
+   },
+   {
+    "w": "agree",
+    "m": "to have the same opinion",
+    "e": "I agree with you, the bus is too slow."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "It sounds like you had a busy day.",
+    "bad": [
+     "It sound like you had a busy day.",
+     "It is sounds like you had a busy day."
+    ],
+    "why": "Use 'sounds' with 'it'."
+   },
+   {
+    "ok": "Let me see if I understood you.",
+    "bad": [
+     "Let me to see if I understood you.",
+     "Let me seeing if I understood you."
+    ],
+    "why": "After 'let me', use the plain verb."
+   },
+   {
+    "ok": "What happened after he left the room?",
+    "bad": [
+     "What did happened after he left the room?",
+     "What happen after he left the room?"
+    ],
+    "why": "Ask 'what happened' without 'did'."
+   }
+  ],
+  "builds": [
+   "I am here if you need anything",
+   "I will not tell anyone about this"
+  ],
+  "talk": {
+   "role": "Gurpreet, a colleague with too much work",
+   "scene": "Gurpreet is tired and angry. Listen well and respond.",
+   "lines": [
+    "I have worked late for six days. Can you believe it?",
+    "My boss gave me one more report today. What would you do?",
+    "Should I tell him that I need help?",
+    "What if he gets angry with me?",
+    "Thanks for listening. Do you want some tea?"
+   ]
+  },
+  "speak": "Talk about a person who listens well. What do they do, and how do you feel after talking to them?",
+  "v": 2
+ },
+ {
+  "id": "x6-16-3",
+  "words": [
+   {
+    "w": "news",
+    "m": "information about what happened",
+    "e": "I just heard the good news about your job!"
+   },
+   {
+    "w": "sorry",
+    "m": "feeling sad about something",
+    "e": "I am sorry that you could not come."
+   },
+   {
+    "w": "carefully",
+    "m": "with a lot of attention",
+    "e": "Listen carefully because I will say it only once."
+   },
+   {
+    "w": "nod",
+    "m": "to move your head to say yes",
+    "e": "You can nod to show that you are following."
+   },
+   {
+    "w": "relax",
+    "m": "to rest and feel calm",
+    "e": "Sit down, relax and drink some water."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Did I understand you correctly?",
+    "bad": [
+     "Did I understood you correctly?",
+     "Did I understanding you correctly?"
+    ],
+    "why": "After 'did', use the first form."
+   },
+   {
+    "ok": "What can I do for you?",
+    "bad": [
+     "What I can do for you?",
+     "What can I doing for you?"
+    ],
+    "why": "In a question, 'can' comes before 'I'."
+   },
+   {
+    "ok": "I would feel the same as you.",
+    "bad": [
+     "I would feeling the same as you.",
+     "I would felt the same as you."
+    ],
+    "why": "After 'would', use the plain verb."
+   }
+  ],
+  "builds": [
+   "Nobody can be right every time",
+   "Thank you for telling me the truth"
+  ],
+  "talk": {
+   "role": "Irfan, a friend moving to another city",
+   "scene": "Irfan is happy and sad about his new job. Listen and respond.",
+   "lines": [
+    "I got a job in Chennai! What do you think?",
+    "I am happy, but I will miss everyone. Is that strange?",
+    "I do not know anybody there. How will I make friends?",
+    "What should I take with me?",
+    "Will you come to visit me?"
+   ]
+  },
+  "speak": "Your younger brother says he hates his school. What questions will you ask him, and why?",
+  "v": 2
+ },
+ {
+  "id": "x8-16-1",
+  "words": [
+   {
+    "w": "hear",
+    "m": "to notice a sound",
+    "e": "I can hear that you are upset."
+   },
+   {
+    "w": "share",
+    "m": "to tell others",
+    "e": "You can share anything with me."
+   },
+   {
+    "w": "hurt",
+    "m": "feeling pain inside",
+    "e": "His words hurt me more than I showed."
+   },
+   {
+    "w": "hope",
+    "m": "to want something to happen",
+    "e": "I hope your father gets well soon."
+   },
+   {
+    "w": "tears",
+    "m": "water from the eyes",
+    "e": "Her eyes were full of tears."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Do you want to talk about it?",
+    "bad": [
+     "Are you want to talk about it?",
+     "Do you want talk about it?"
+    ],
+    "why": "Ask with 'do you', and use 'to' after 'want'."
+   },
+   {
+    "ok": "It was not your fault at all.",
+    "bad": [
+     "It were not your fault at all.",
+     "It not was your fault at all."
+    ],
+    "why": "Use 'was not' with 'it'."
+   },
+   {
+    "ok": "I am here to listen to you.",
+    "bad": [
+     "I am here for listen to you.",
+     "I am here to listen you."
+    ],
+    "why": "Say 'to listen to' a person."
+   }
+  ],
+  "builds": [
+   "You did your best in the exam",
+   "Everyone feels sad once in a while"
+  ],
+  "talk": {
+   "role": "Bilal, a friend who fought with his brother",
+   "scene": "Bilal is angry and sad. Listen and ask good questions.",
+   "lines": [
+    "I will never speak to my brother again! Do you know what he did?",
+    "He sold my bike without asking me. Is that fair?",
+    "He says he needed money. Should I believe him?",
+    "What would you do if you were me?",
+    "How do I start talking to him again?"
+   ]
+  },
+  "speak": "Your friend talks for ten minutes about a problem. What will you say so they know you listened?",
+  "v": 2
+ },
+ {
+  "id": "x8-16-2",
+  "words": [
+   {
+    "w": "sad",
+    "m": "not happy",
+    "e": "Why do you look so sad today?"
+   },
+   {
+    "w": "idea",
+    "m": "a thought or plan",
+    "e": "I have an idea that may help you."
+   },
+   {
+    "w": "flowers",
+    "m": "colourful parts of a plant",
+    "e": "My friends brought me flowers in hospital."
+   },
+   {
+    "w": "wise",
+    "m": "knowing what is right",
+    "e": "My grandfather is wise and never speaks in a hurry."
+   },
+   {
+    "w": "pause",
+    "m": "to stop for a short time",
+    "e": "Please pause for a second, I want to write this down."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "So the shop will be closed tomorrow?",
+    "bad": [
+     "So the shop will closed tomorrow?",
+     "So the shop will being closed tomorrow?"
+    ],
+    "why": "Say 'will be' before 'closed'."
+   },
+   {
+    "ok": "That is great news, well done!",
+    "bad": [
+     "That great news, well done!",
+     "That is a great news, well done!"
+    ],
+    "why": "'News' takes 'is', but never 'a'."
+   },
+   {
+    "ok": "Did he say when he will return?",
+    "bad": [
+     "Did he said when he will return?",
+     "Did he say when will he return back?"
+    ],
+    "why": "After 'did', use the first form."
+   }
+  ],
+  "builds": [
+   "Tell me more about your new job",
+   "I felt the same way last year"
+  ],
+  "talk": {
+   "role": "Mrs. Kutty, a neighbour whose son went abroad",
+   "scene": "Mrs. Kutty misses her son. Listen to her with care.",
+   "lines": [
+    "The house is so quiet now. Do you know my son left for Canada?",
+    "He calls only on Sundays. Is that normal?",
+    "I still cook food for two. Is that silly?",
+    "How can I see his face on the phone?",
+    "Will you come to have tea with me tomorrow?"
+   ]
+  },
+  "speak": "Describe a time when somebody did not listen to you. How did you feel, and what did you want?",
+  "v": 2
+ },
+ {
+  "id": "x8-16-3",
+  "words": [
+   {
+    "w": "matter",
+    "m": "a problem or subject",
+    "e": "What is the matter, why are you crying?"
+   },
+   {
+    "w": "gentle",
+    "m": "soft and kind",
+    "e": "Speak in a gentle voice to a scared child."
+   },
+   {
+    "w": "summary",
+    "m": "the main points in a few words",
+    "e": "Let me give a short summary of what you said."
+   },
+   {
+    "w": "bored",
+    "m": "not interested any more",
+    "e": "He looked bored and kept checking his phone."
+   },
+   {
+    "w": "exam",
+    "m": "a test of what you know",
+    "e": "I know the exam was hard for everyone."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I understand why you are angry.",
+    "bad": [
+     "I understand why are you angry.",
+     "I am understand why you are angry."
+    ],
+    "why": "Inside a sentence, say 'why you are'."
+   },
+   {
+    "ok": "You should not blame yourself for this.",
+    "bad": [
+     "You should not blaming yourself for this.",
+     "You not should blame yourself for this."
+    ],
+    "why": "After 'should not', use the plain verb."
+   },
+   {
+    "ok": "Did you mean Tuesday or Thursday?",
+    "bad": [
+     "Did you meant Tuesday or Thursday?",
+     "Do you meant Tuesday or Thursday?"
+    ],
+    "why": "After 'did', use the first form 'mean'."
+   }
+  ],
+  "builds": [
+   "Your friends will always stand by you",
+   "I did not know that about you"
+  ],
+  "talk": {
+   "role": "Gauri, a new worker who feels lost",
+   "scene": "Gauri joined your office yesterday and is confused.",
+   "lines": [
+    "Everything is so new here. Was it the same for you?",
+    "I forgot the manager's name. Is that bad?",
+    "Nobody talked to me at lunch. What should I do?",
+    "How long will it take to feel normal?",
+    "Can I ask you if I have a problem?"
+   ]
+  },
+  "speak": "A child is afraid of the dark. Say what you will ask, and how you will calm the child.",
+  "v": 2
+ },
+ {
+  "id": "x8-16-4",
+  "words": [
+   {
+    "w": "busy",
+    "m": "having a lot to do",
+    "e": "I am a little busy, can we talk at six?"
+   },
+   {
+    "w": "helpful",
+    "m": "giving help",
+    "e": "Your words were very helpful to me."
+   },
+   {
+    "w": "opinion",
+    "m": "what a person thinks",
+    "e": "I want to hear your opinion before I decide."
+   },
+   {
+    "w": "message",
+    "m": "the main idea someone wants to tell",
+    "e": "I think the message of her talk was hope."
+   },
+   {
+    "w": "sleep",
+    "m": "to rest at night",
+    "e": "Did you sleep well after the long journey?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "If you need help, just call me.",
+    "bad": [
+     "If you will need help, just call me.",
+     "If you needs help, just call me."
+    ],
+    "why": "After 'if', use the simple present."
+   },
+   {
+    "ok": "He has been unwell since Friday.",
+    "bad": [
+     "He is unwell since Friday.",
+     "He has unwell since Friday."
+    ],
+    "why": "With 'since', say 'has been'."
+   },
+   {
+    "ok": "What makes you think so?",
+    "bad": [
+     "What make you think so?",
+     "What does makes you think so?"
+    ],
+    "why": "Use 'makes' when 'what' does the action."
+   }
+  ],
+  "builds": [
+   "Your story reminds me of my father",
+   "Let us find an answer together"
+  ],
+  "talk": {
+   "role": "Officer Lama, a traffic police officer",
+   "scene": "Listen to Officer Lama carefully and give the right answers.",
+   "lines": [
+    "Good evening. Do you know why I stopped you?",
+    "You crossed the red light. Did you not see it?",
+    "Where are you going in such a hurry?",
+    "Do you have your licence with you?",
+    "Will you be more careful next time?"
+   ]
+  },
+  "speak": "Your friend got a job and you did not. Say how you will respond when they tell you.",
+  "v": 2
+ }
+]

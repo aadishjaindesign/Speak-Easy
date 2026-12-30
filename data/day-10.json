@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x10-1",
+  "words": [
+   {
+    "w": "crossing",
+    "m": "the place where you walk over a road",
+    "e": "Wait at the crossing until the light is green."
+   },
+   {
+    "w": "turning",
+    "m": "a place where one road leaves another",
+    "e": "Take the second turning after the school."
+   },
+   {
+    "w": "bridge",
+    "m": "a road built over water or a railway",
+    "e": "The river is deep, so use the bridge."
+   },
+   {
+    "w": "distance",
+    "m": "how far one place is from another",
+    "e": "The distance from here to Delhi is long."
+   },
+   {
+    "w": "entrance",
+    "m": "the door or gate where you go in",
+    "e": "Meet me at the main entrance of the mall."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Go past the petrol pump.",
+    "bad": [
+     "Go pass the petrol pump.",
+     "Go to past of the petrol pump."
+    ],
+    "why": "'Past' shows movement beyond a place."
+   },
+   {
+    "ok": "It takes ten minutes on foot.",
+    "bad": [
+     "It takes ten minutes by foots.",
+     "It take ten minutes on foot."
+    ],
+    "why": "We say 'on foot'."
+   },
+   {
+    "ok": "The shop is between the bank and the school.",
+    "bad": [
+     "The shop is between the bank or the school.",
+     "The shop is in between of bank and school."
+    ],
+    "why": "Use 'between ... and ...'."
+   }
+  ],
+  "builds": [
+   "Take the lift to the third floor",
+   "Walk past the park and turn right"
+  ],
+  "talk": {
+   "role": "Meera, an old friend visiting your area",
+   "scene": "Meera is at the railway station and wants to reach your home.",
+   "lines": [
+    "I am outside the station! Which way should I go?",
+    "Okay, should I take an auto or walk?",
+    "I can see a big temple. What next?",
+    "Which floor do you live on?",
+    "How will I know your building?"
+   ]
+  },
+  "speak": "Explain how to go from your classroom to the nearest place for tea or food. Name three things people will see on the way.",
+  "v": 2
+ },
+ {
+  "id": "x10-2",
+  "words": [
+   {
+    "w": "ahead",
+    "m": "in front, further on",
+    "e": "Keep walking and you will see a red gate ahead."
+   },
+   {
+    "w": "behind",
+    "m": "at the back of something",
+    "e": "The parking area is behind the building, not in front."
+   },
+   {
+    "w": "signboard",
+    "m": "a board with a name or information",
+    "e": "Look for a blue signboard that says City Hospital."
+   },
+   {
+    "w": "roundabout",
+    "m": "a circle where many roads meet",
+    "e": "Drive slowly around the roundabout and take the third road."
+   },
+   {
+    "w": "shortcut",
+    "m": "a quicker way to a place",
+    "e": "This narrow lane is a shortcut to the market."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Turn right after the bridge.",
+    "bad": [
+     "Turn to right side after the bridge.",
+     "Turning right after the bridge."
+    ],
+    "why": "For directions, use the plain verb: 'Turn right'."
+   },
+   {
+    "ok": "How far is the station?",
+    "bad": [
+     "How much far is the station?",
+     "How far the station is?"
+    ],
+    "why": "Use 'how far' and put 'is' before the subject."
+   },
+   {
+    "ok": "There is a chemist near my house.",
+    "bad": [
+     "There are a chemist near my house.",
+     "There is a chemist near to house my."
+    ],
+    "why": "Use 'there is' for one thing."
+   }
+  ],
+  "builds": [
+   "Keep the river on your left side",
+   "You will see a red building"
+  ],
+  "talk": {
+   "role": "Suresh, an auto driver new to the city",
+   "scene": "You are sitting in his auto. Guide him to your office.",
+   "lines": [
+    "Good morning. Where do you want to go?",
+    "I am new here. Is it near the main market?",
+    "There is a traffic jam. Do you know another way?",
+    "Should I turn left or right here?",
+    "Is this the gate where I should stop?"
+   ]
+  },
+  "speak": "A tourist wants to see three places in your city in one day. Tell them where to start and how to go from place to place.",
+  "v": 2
+ },
+ {
+  "id": "x5-10-1",
+  "words": [
+   {
+    "w": "signal",
+    "m": "the red, yellow and green road lights",
+    "e": "Stop when the signal turns red."
+   },
+   {
+    "w": "lane",
+    "m": "a narrow street",
+    "e": "My house is in the third lane behind the temple."
+   },
+   {
+    "w": "upstairs",
+    "m": "on a higher floor",
+    "e": "The office is upstairs, on the second floor."
+   },
+   {
+    "w": "towards",
+    "m": "in the direction of",
+    "e": "Walk towards the big clock tower."
+   },
+   {
+    "w": "kilometre",
+    "m": "one thousand metres",
+    "e": "The hospital is only one kilometre away."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Go straight and take the second right.",
+    "bad": [
+     "Go straight and take second the right.",
+     "Going straight and take the second right."
+    ],
+    "why": "Say 'the second right', and start with the plain verb."
+   },
+   {
+    "ok": "The shop is next to the bank.",
+    "bad": [
+     "The shop is next the bank.",
+     "The shop is next of the bank."
+    ],
+    "why": "Say 'next to' for a place beside another."
+   },
+   {
+    "ok": "How can I get to the station?",
+    "bad": [
+     "How I can get to the station?",
+     "How can I getting to the station?"
+    ],
+    "why": "In a question, 'can' comes before 'I'."
+   }
+  ],
+  "builds": [
+   "You will see a temple on your left",
+   "Take the first bus from this stop"
+  ],
+  "talk": {
+   "role": "Lucy, a tourist at the railway station",
+   "scene": "Lucy wants to see the famous places in your city. Guide her.",
+   "lines": [
+    "Excuse me! Which famous place should I see first?",
+    "How can I go there from this station?",
+    "How much time will it take?",
+    "Which side should I turn after I get down?",
+    "Is there a good place to eat nearby?"
+   ]
+  },
+  "speak": "Explain the way from your institute to the nearest bus stop. Use at least three landmarks.",
+  "v": 2
+ },
+ {
+  "id": "x5-10-2",
+  "words": [
+   {
+    "w": "footpath",
+    "m": "the side of the road for walkers",
+    "e": "Walk on the footpath, not on the road."
+   },
+   {
+    "w": "north",
+    "m": "the direction opposite to south",
+    "e": "Kashmir is in the north of India."
+   },
+   {
+    "w": "exit",
+    "m": "the way out of a place",
+    "e": "Take exit number two from the metro station."
+   },
+   {
+    "w": "highway",
+    "m": "a big main road between cities",
+    "e": "Trucks drive fast on the highway at night."
+   },
+   {
+    "w": "cross",
+    "m": "to go to the other side",
+    "e": "Look both ways before you cross the road."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "It is on the third floor.",
+    "bad": [
+     "It is in the third floor.",
+     "It is at third floor."
+    ],
+    "why": "Say 'on the' with the floor of a building."
+   },
+   {
+    "ok": "You have to change trains at Kota.",
+    "bad": [
+     "You have to changing trains at Kota.",
+     "You has to change trains at Kota."
+    ],
+    "why": "After 'have to', use the plain verb."
+   },
+   {
+    "ok": "Do not turn at the first crossing.",
+    "bad": [
+     "Not turn at the first crossing.",
+     "Do not turning at the first crossing."
+    ],
+    "why": "Use 'do not' and the plain verb."
+   }
+  ],
+  "builds": [
+   "The hospital is behind the petrol pump",
+   "Walk past the school and turn left"
+  ],
+  "talk": {
+   "role": "Joseph, a cab driver on the phone",
+   "scene": "Joseph is driving to your house but cannot find it. Help him.",
+   "lines": [
+    "Hello, I am near the main market. Which way should I go?",
+    "Okay, I can see a petrol pump. Do I turn left or right?",
+    "How far is your house from here?",
+    "What is the colour of your gate?",
+    "Where can I park the car?"
+   ]
+  },
+  "speak": "A guest is coming to your home for the first time. Give the full route on the phone.",
+  "v": 2
+ },
+ {
+  "id": "x5-10-3",
+  "words": [
+   {
+    "w": "map",
+    "m": "a drawing that shows places",
+    "e": "Open the map on your phone and find the park."
+   },
+   {
+    "w": "flyover",
+    "m": "a road built above another road",
+    "e": "Do not go up the flyover, take the road below it."
+   },
+   {
+    "w": "platform",
+    "m": "the place where you get on a train",
+    "e": "The Delhi train leaves from platform six."
+   },
+   {
+    "w": "lift",
+    "m": "a machine that carries people up",
+    "e": "Take the lift to the seventh floor."
+   },
+   {
+    "w": "block",
+    "m": "a group of buildings",
+    "e": "Our flat is in block C, near the garden."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "The bus stop is in front of the school.",
+    "bad": [
+     "The bus stop is front of the school.",
+     "The bus stop is in front the school."
+    ],
+    "why": "Say 'in front of' for a place facing another."
+   },
+   {
+    "ok": "Which road goes to the airport?",
+    "bad": [
+     "Which road go to the airport?",
+     "Which road going to the airport?"
+    ],
+    "why": "'Which road' is one thing, so use 'goes'."
+   },
+   {
+    "ok": "You cannot miss the big red building.",
+    "bad": [
+     "You cannot to miss the big red building.",
+     "You cannot missing the big red building."
+    ],
+    "why": "After 'cannot', use the plain verb."
+   }
+  ],
+  "builds": [
+   "The library is across the road",
+   "Ask the guard near the main gate"
+  ],
+  "talk": {
+   "role": "Harpreet, a new student in your institute",
+   "scene": "Harpreet is lost inside the building. Help Harpreet find the way.",
+   "lines": [
+    "Hi, I am new here. Where is the computer lab?",
+    "Which floor is it on?",
+    "Should I take the stairs or the lift?",
+    "And where can I find the office?",
+    "Is there a water cooler near the classroom?"
+   ]
+  },
+  "speak": "Tell a visitor how to go from the main gate to your classroom, step by step.",
+  "v": 2
+ },
+ {
+  "id": "x7-10-1",
+  "words": [
+   {
+    "w": "narrow",
+    "m": "not wide",
+    "e": "The street is so narrow that no car can enter."
+   },
+   {
+    "w": "stairs",
+    "m": "steps that go up or down",
+    "e": "Climb the stairs to reach the first floor."
+   },
+   {
+    "w": "second",
+    "m": "coming after the first",
+    "e": "Take the second left, not the first."
+   },
+   {
+    "w": "past",
+    "m": "further than a place",
+    "e": "Go past the school and you will see a well."
+   },
+   {
+    "w": "arrow",
+    "m": "a sign that shows which way",
+    "e": "Follow the red arrow painted on the wall."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Is this the right way to the zoo?",
+    "bad": [
+     "Is this right the way to the zoo?",
+     "Is this the right way for go to the zoo?"
+    ],
+    "why": "Say 'the right way to' a place."
+   },
+   {
+    "ok": "Turn right when you see the temple.",
+    "bad": [
+     "Turn right when you will see the temple.",
+     "Turning right when you see the temple."
+    ],
+    "why": "After 'when', use the simple present."
+   },
+   {
+    "ok": "The bus goes from this side.",
+    "bad": [
+     "The bus go from this side.",
+     "The bus is goes from this side."
+    ],
+    "why": "Use 'goes' with one bus."
+   }
+  ],
+  "builds": [
+   "Keep walking until you reach the river",
+   "The post office is above the bakery"
+  ],
+  "talk": {
+   "role": "Marta, a hotel guest from Spain",
+   "scene": "Marta wants to go out from the hotel. Tell her the way.",
+   "lines": [
+    "Good morning! How do I get to the old market?",
+    "Can I walk or should I take an auto?",
+    "What will I see on the way?",
+    "How will I know that I have reached?",
+    "What is the last time to come back?"
+   ]
+  },
+  "speak": "Explain how to go from your home to the nearest hospital, in the shortest way.",
+  "v": 2
+ },
+ {
+  "id": "x7-10-2",
+  "words": [
+   {
+    "w": "gate",
+    "m": "a big door in a wall or fence",
+    "e": "Wait for me outside the main gate."
+   },
+   {
+    "w": "station",
+    "m": "the place where trains stop",
+    "e": "The train will reach the station at noon."
+   },
+   {
+    "w": "circle",
+    "m": "a round place where roads meet",
+    "e": "Drive around the circle and take the third road."
+   },
+   {
+    "w": "between",
+    "m": "in the middle of two things",
+    "e": "The shop is between the bank and the school."
+   },
+   {
+    "w": "floor",
+    "m": "one level of a building",
+    "e": "My office is on the top floor."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Which bus should I take from here?",
+    "bad": [
+     "Which bus I should take from here?",
+     "Which bus should I taking from here?"
+    ],
+    "why": "In a question, 'should' comes before 'I'."
+   },
+   {
+    "ok": "My house is far from the station.",
+    "bad": [
+     "My house is far to the station.",
+     "My house far from the station."
+    ],
+    "why": "Say 'far from' a place."
+   },
+   {
+    "ok": "Get off the bus at the third stop.",
+    "bad": [
+     "Get off from the bus in the third stop.",
+     "Getting off the bus at the third stop."
+    ],
+    "why": "Say 'get off the bus', and 'at' a stop."
+   }
+  ],
+  "builds": [
+   "You will pass two small bridges",
+   "The road on the right is closed"
+  ],
+  "talk": {
+   "role": "Bharat, a truck driver from another state",
+   "scene": "Bharat has a big truck and does not know your town.",
+   "lines": [
+    "Brother, which road goes to the vegetable market?",
+    "Can a big truck go on that road?",
+    "Where should I turn?",
+    "Is there a place to park?",
+    "Where can I get food at this hour?"
+   ]
+  },
+  "speak": "Describe the inside of your institute. Say where the office, labs and washrooms are.",
+  "v": 2
+ },
+ {
+  "id": "x7-10-3",
+  "words": [
+   {
+    "w": "outside",
+    "m": "not in a building",
+    "e": "The auto stand is just outside the hospital."
+   },
+   {
+    "w": "wall",
+    "m": "a side of a room or garden",
+    "e": "There is a big painting on the wall."
+   },
+   {
+    "w": "petrol",
+    "m": "what most cars run on",
+    "e": "We stopped to put petrol in the car."
+   },
+   {
+    "w": "square",
+    "m": "an open place in a town",
+    "e": "People meet in the town square every evening."
+   },
+   {
+    "w": "building",
+    "m": "a thing with walls and a roof",
+    "e": "It is the tallest building on this street."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "There are shops on both sides.",
+    "bad": [
+     "There is shops on both sides.",
+     "There are shops on both side."
+    ],
+    "why": "Use 'there are' and 'sides' for more than one."
+   },
+   {
+    "ok": "You can see it from far away.",
+    "bad": [
+     "You can seeing it from far away.",
+     "You can to see it from far away."
+    ],
+    "why": "After 'can', use the plain verb."
+   },
+   {
+    "ok": "How far do I have to walk?",
+    "bad": [
+     "How far I have to walk?",
+     "How far do I has to walk?"
+    ],
+    "why": "Use 'do' before 'I' in a question."
+   }
+  ],
+  "builds": [
+   "Our shop faces the city park",
+   "Walk along the wall of the fort"
+  ],
+  "talk": {
+   "role": "Mrs. Sen, an old lady at a crossing",
+   "scene": "Mrs. Sen cannot see well. Help her to find the clinic.",
+   "lines": [
+    "Child, can you help me? Where is Dr. Roy's clinic?",
+    "Is it on this side of the road?",
+    "How many steps are there?",
+    "What is next to the clinic?",
+    "Can you walk with me?"
+   ]
+  },
+  "speak": "A lost child knows only the name of a park near home. Say how you will help the child reach home.",
+  "v": 2
+ },
+ {
+  "id": "x7-10-4",
+  "words": [
+   {
+    "w": "paper",
+    "m": "a thin thing that you write on",
+    "e": "I drew the way to my house on a piece of paper."
+   },
+   {
+    "w": "bank",
+    "m": "a place that keeps money",
+    "e": "Turn left after the bank with the blue board."
+   },
+   {
+    "w": "metro",
+    "m": "a fast city train",
+    "e": "Take the metro to avoid the traffic."
+   },
+   {
+    "w": "wrong",
+    "m": "not correct",
+    "e": "We took the wrong road and got lost."
+   },
+   {
+    "w": "visitor",
+    "m": "a person who comes to see a place",
+    "e": "Every visitor must write a name at the gate."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "We are almost there, just two minutes more.",
+    "bad": [
+     "We almost there, just two minutes more.",
+     "We are almost there, just two minute more."
+    ],
+    "why": "Use 'are' with 'we', and 'minutes' for two."
+   },
+   {
+    "ok": "Do not cross when the light is red.",
+    "bad": [
+     "Do not crossing when the light is red.",
+     "No cross when the light is red."
+    ],
+    "why": "Use 'do not' and the plain verb."
+   },
+   {
+    "ok": "I will wait for you near the gate.",
+    "bad": [
+     "I will wait you near the gate.",
+     "I will waiting for you near the gate."
+    ],
+    "why": "Say 'wait for' a person."
+   }
+  ],
+  "builds": [
+   "The parking is under the building",
+   "Show this address to the auto driver"
+  ],
+  "talk": {
+   "role": "Nikita, a friend on her way to your party",
+   "scene": "Nikita is driving and calls you for directions.",
+   "lines": [
+    "Hi, I just crossed the river. Now where do I go?",
+    "I see two roads. Which one is it?",
+    "There is a school here. Did I go too far?",
+    "What is near your house?",
+    "Will you come down and meet me?"
+   ]
+  },
+  "speak": "You are a tour guide. Tell a group how to walk around the old city in one hour.",
+  "v": 2
+ }
+]

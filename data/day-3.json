@@ -1,0 +1,659 @@
+[
+ {
+  "id": "my9q9ccw0",
+  "words": [
+   {
+    "w": "quiet",
+    "m": "making little or no noise",
+    "e": "The small library remains quiet throughout the day."
+   },
+   {
+    "w": "busy",
+    "m": "having a lot of activity",
+    "e": "The main road is busy during peak hours."
+   },
+   {
+    "w": "clean",
+    "m": "free from dirt or waste",
+    "e": "Volunteers sweep the street to keep it clean."
+   },
+   {
+    "w": "kind",
+    "m": "caring and helpful to others",
+    "e": "Our neighbour is kind and shares food often."
+   },
+   {
+    "w": "spacious",
+    "m": "having a lot of room inside",
+    "e": "Their new flat is spacious with wide rooms."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "There are many temples in my city.",
+    "bad": [
+     "There is many temples in my city.",
+     "There are much temples in my city."
+    ],
+    "why": "Use 'there are' and 'many' for plural countable nouns like temples."
+   },
+   {
+    "ok": "My uncle lives in Mumbai.",
+    "bad": [
+     "My uncle live in Mumbai.",
+     "My uncle is live in Mumbai."
+    ],
+    "why": "Singular subjects take singular verbs like 'lives'."
+   },
+   {
+    "ok": "This park is cleaner than that one.",
+    "bad": [
+     "This park is more clean than that one.",
+     "This park is cleaner then that one."
+    ],
+    "why": "Short adjectives add '-er' for comparisons, followed by 'than'."
+   }
+  ],
+  "builds": [
+   "My cousin lives in a small town",
+   "The local market opens early every morning"
+  ],
+  "talk": {
+   "role": "David, a new colleague from London",
+   "scene": "David has just moved to your office in Bengaluru and wants to learn about your hometown.",
+   "lines": [
+    "Hello! Where is your family originally from?",
+    "That sounds interesting! Is your city large or small?",
+    "What kind of places do people visit there?",
+    "How far is your hometown from this office?",
+    "Which dish should I try if I visit your town?"
+   ]
+  },
+  "speak": "Describe your hometown to a new friend. Mention its size and two interesting facts about it.",
+  "v": 2
+ },
+ {
+  "id": "my9q9ccx1",
+  "words": [
+   {
+    "w": "narrow",
+    "m": "measuring a small distance from side to side",
+    "e": "Cars cannot enter this narrow lane in the market."
+   },
+   {
+    "w": "friendly",
+    "m": "behaving in a pleasant and kind way",
+    "e": "The friendly shopkeeper always greets every customer warmly."
+   },
+   {
+    "w": "polluted",
+    "m": "dirty with harmful fumes or waste",
+    "e": "The industrial area has highly polluted air."
+   },
+   {
+    "w": "strict",
+    "m": "demanding that rules are obeyed exactly",
+    "e": "Our strict grandfather expects us home before dark."
+   },
+   {
+    "w": "safe",
+    "m": "protected from danger or harm",
+    "e": "This gated colony is safe for children at night."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My father drives to work every day.",
+    "bad": [
+     "My father drive to work every day.",
+     "My father is drive to work every day."
+    ],
+    "why": "Use singular verb form 'drives' for regular actions with singular subjects."
+   },
+   {
+    "ok": "She is the tallest person in our family.",
+    "bad": [
+     "She is the most tallest person in our family.",
+     "She is tallest person in our family."
+    ],
+    "why": "Superlative forms need 'the' and do not use 'most' with '-est'."
+   },
+   {
+    "ok": "We have two houses in Kolkata.",
+    "bad": [
+     "We are having two houses in Kolkata.",
+     "We have two house in Kolkata."
+    ],
+    "why": "State verbs of possession do not take continuous '-ing' forms."
+   }
+  ],
+  "builds": [
+   "My aunt lives near the metro station",
+   "The narrow lanes are full of shops"
+  ],
+  "talk": {
+   "role": "Anita, a new neighbour in your building",
+   "scene": "Anita just shifted to your apartment building and wants to know about the local area and your family.",
+   "lines": [
+    "Hi! How long have you lived in this locality?",
+    "Is the main market near our apartment building?",
+    "Are there good parks for children nearby?",
+    "Do your family members live in this building too?",
+    "Where can I buy fresh vegetables every morning?"
+   ]
+  },
+  "speak": "Talk about the neighbourhood where you live. What makes it a good or bad place to live?",
+  "v": 2
+ },
+ {
+  "id": "my9q9ccx2",
+  "words": [
+   {
+    "w": "caring",
+    "m": "showing kindness and concern for others",
+    "e": "She is a caring mother who looks after everyone."
+   },
+   {
+    "w": "noisy",
+    "m": "making a lot of loud sound",
+    "e": "The construction site opposite our house is very noisy."
+   },
+   {
+    "w": "hilly",
+    "m": "having many elevated land areas",
+    "e": "Driving is slow along the hilly roads of Shimla."
+   },
+   {
+    "w": "cozy",
+    "m": "warm and comfortable in a small space",
+    "e": "Our living room feels cozy with soft lights."
+   },
+   {
+    "w": "coastal",
+    "m": "located near the sea ocean",
+    "e": "Kochi is a coastal city with many fishing boats."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My mother cooks lunch for us.",
+    "bad": [
+     "My mother cook lunch for us.",
+     "My mother is cook lunch for us."
+    ],
+    "why": "Use 'cooks' with a third-person singular subject in daily routines."
+   },
+   {
+    "ok": "Delhi is hotter than Chennai in June.",
+    "bad": [
+     "Delhi is more hot than Chennai in June.",
+     "Delhi is hotter then Chennai in June."
+    ],
+    "why": "Short adjectives double the final consonant and add '-er' with 'than'."
+   },
+   {
+    "ok": "There are few cars on the road today.",
+    "bad": [
+     "There is few cars on the road today.",
+     "There are few car on the road today."
+    ],
+    "why": "Plural countable nouns need 'are' and the plural noun form."
+   }
+  ],
+  "builds": [
+   "My younger sister studies at the university",
+   "The hilly region receives heavy rainfall every year"
+  ],
+  "talk": {
+   "role": "Rohit, your new college classmate",
+   "scene": "Rohit sits next to you on the first day of class and starts a conversation about home and family.",
+   "lines": [
+    "Hello! Which part of the city do you live in?",
+    "How many members are there in your family?",
+    "What does your father do for work?",
+    "Is your area quiet or noisy during the night?",
+    "What is your favourite spot in this city?"
+   ]
+  },
+  "speak": "Describe one member of your family. Talk about their personality and what they like to do.",
+  "v": 2
+ },
+ {
+  "id": "my9q9ccx3",
+  "words": [
+   {
+    "w": "creative",
+    "m": "good at making new things or ideas",
+    "e": "My creative sister paints beautiful landscape pictures."
+   },
+   {
+    "w": "dirty",
+    "m": "not clean and covered with dirt",
+    "e": "Please wash those dirty shoes before entering."
+   },
+   {
+    "w": "active",
+    "m": "doing many activities and moving often",
+    "e": "Our active grandfather walks five kilometres daily."
+   },
+   {
+    "w": "bright",
+    "m": "full of light or vivid colour",
+    "e": "Sunlight makes the entire room bright and warm."
+   },
+   {
+    "w": "polite",
+    "m": "showing good manners and respect",
+    "e": "The polite waiter spoke softly to every guest."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Both my brothers work in Pune.",
+    "bad": [
+     "Both my brother work in Pune.",
+     "Both my brothers works in Pune."
+    ],
+    "why": "Plural subjects like 'both my brothers' take plural verb forms like 'work'."
+   },
+   {
+    "ok": "It is colder in the hills than here.",
+    "bad": [
+     "It is more cold in the hills than here.",
+     "It is colder in the hills then here."
+    ],
+    "why": "Use '-er' for one-syllable adjectives and 'than' for comparison."
+   },
+   {
+    "ok": "There is a park near my house.",
+    "bad": [
+     "There are a park near my house.",
+     "There is park near my house."
+    ],
+    "why": "Singular countable nouns require 'a' and 'there is'."
+   }
+  ],
+  "builds": [
+   "My creative mother designs beautiful traditional clothes",
+   "The flat land is ideal for farming"
+  ],
+  "talk": {
+   "role": "Priya, a project partner at work",
+   "scene": "Priya is working with you on a group project and takes a tea break to chat about your background.",
+   "lines": [
+    "Hi! Do you live in a joint or nuclear family?",
+    "Which member of your family are you closest to?",
+    "Is your neighbourhood clean and well maintained?",
+    "What is the best way to travel around your city?",
+    "Where does your family usually go on weekends?"
+   ]
+  },
+  "speak": "Compare your city with another city you have visited. Talk about the roads, weather, or crowd.",
+  "v": 2
+ },
+ {
+  "id": "my9q9ccx4",
+  "words": [
+   {
+    "w": "humble",
+    "m": "not proud and treating others equally",
+    "e": "Despite his wealth, the businessman remains humble."
+   },
+   {
+    "w": "wet",
+    "m": "covered or soaked with water liquid",
+    "e": "The street became wet after the sudden shower."
+   },
+   {
+    "w": "distant",
+    "m": "far away in space or time",
+    "e": "Our distant relatives live in a remote village."
+   },
+   {
+    "w": "calm",
+    "m": "peaceful and not showing agitation",
+    "e": "The lake was calm without any waves."
+   },
+   {
+    "w": "smart",
+    "m": "clean in appearance or intelligent",
+    "e": "My smart brother solved the puzzle quickly."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My parents live in Ahmedabad.",
+    "bad": [
+     "My parents lives in Ahmedabad.",
+     "My parents is living in Ahmedabad."
+    ],
+    "why": "Plural subject 'parents' requires plural verb 'live'."
+   },
+   {
+    "ok": "The weather is warmer today than yesterday.",
+    "bad": [
+     "The weather is more warm today than yesterday.",
+     "The weather is warmer today then yesterday."
+    ],
+    "why": "Use '-er' for short adjectives and compare using 'than'."
+   },
+   {
+    "ok": "There are many markets in this city.",
+    "bad": [
+     "There is many markets in this city.",
+     "There are much markets in this city."
+    ],
+    "why": "Plural countable nouns like 'markets' use 'there are' and 'many'."
+   }
+  ],
+  "builds": [
+   "The central library stays open until evening",
+   "My smart brother completed his degree early"
+  ],
+  "talk": {
+   "role": "Karan, an interviewer for a skill course",
+   "scene": "Karan is conducting a short interview before enrolling you in an English communication course.",
+   "lines": [
+    "Welcome! Could you describe your current city briefly?",
+    "What kind of family do you live with?",
+    "What is one positive thing about your local area?",
+    "How do you usually spend time with your family?",
+    "What places in your city would you show to a visitor?"
+   ]
+  },
+  "speak": "Describe a place in your city that you visit often. Explain why you like going there.",
+  "v": 2
+ },
+ {
+  "id": "x7-3-1",
+  "words": [
+   {
+    "w": "joint",
+    "m": "shared by many family members",
+    "e": "We live in a joint family of twelve people."
+   },
+   {
+    "w": "traffic",
+    "m": "cars and buses on the road",
+    "e": "There is heavy traffic on this road at six."
+   },
+   {
+    "w": "elder",
+    "m": "older than another person",
+    "e": "My elder brother has two children."
+   },
+   {
+    "w": "temple",
+    "m": "a place where Hindus pray",
+    "e": "The old temple is on top of the hill."
+   },
+   {
+    "w": "population",
+    "m": "the number of people in a place",
+    "e": "The population of Mumbai is very large."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My grandmother tells very good stories.",
+    "bad": [
+     "My grandmother tell very good stories.",
+     "My grandmother is tells very good stories."
+    ],
+    "why": "Use 'tells' with one person."
+   },
+   {
+    "ok": "This is the oldest fort in the state.",
+    "bad": [
+     "This is the older fort in the state.",
+     "This is the most oldest fort in the state."
+    ],
+    "why": "Use 'the oldest' to compare one thing with all others."
+   },
+   {
+    "ok": "Our street has a lot of trees.",
+    "bad": [
+     "Our street have a lot of trees.",
+     "Our street has a lot of tree."
+    ],
+    "why": "Use 'has' with one street, and 'trees' for many."
+   }
+  ],
+  "builds": [
+   "My uncle has a small farm",
+   "The lake is near the old palace"
+  ],
+  "talk": {
+   "role": "Olga, a student from Russia",
+   "scene": "Olga is new in India and wants to know about your family.",
+   "lines": [
+    "Hello! How many people live in your house?",
+    "Who is the oldest person in your family?",
+    "What does your father do?",
+    "Who cooks the food at home?",
+    "What do you all do together on Sundays?"
+   ]
+  },
+  "speak": "Describe your street from morning to night. What do you see and hear?",
+  "v": 2
+ },
+ {
+  "id": "x7-3-2",
+  "words": [
+   {
+    "w": "twins",
+    "m": "two children born together",
+    "e": "The twins look the same, but one is taller."
+   },
+   {
+    "w": "palace",
+    "m": "the big house of a king",
+    "e": "The king lived in a palace with a hundred rooms."
+   },
+   {
+    "w": "helpful",
+    "m": "ready to do things for others",
+    "e": "Our neighbours are helpful when we are ill."
+   },
+   {
+    "w": "river",
+    "m": "a long line of moving water",
+    "e": "People take boats across the river."
+   },
+   {
+    "w": "modern",
+    "m": "new and not old in style",
+    "e": "The new airport looks very modern."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My sister and I share a room.",
+    "bad": [
+     "My sister and I shares a room.",
+     "My sister and me shares a room."
+    ],
+    "why": "Two people take the plain verb 'share'."
+   },
+   {
+    "ok": "Summers are very hot in our city.",
+    "bad": [
+     "Summers is very hot in our city.",
+     "Summers are very hotter in our city."
+    ],
+    "why": "Use 'are' with 'summers'."
+   },
+   {
+    "ok": "There is a big market near my school.",
+    "bad": [
+     "There a big market near my school.",
+     "There are a big market near my school."
+    ],
+    "why": "Use 'there is' with one thing."
+   }
+  ],
+  "builds": [
+   "My cousin studies in a big college",
+   "People here speak three different languages"
+  ],
+  "talk": {
+   "role": "Mr. Bora, a bus passenger from Assam",
+   "scene": "Mr. Bora is visiting your city for the first time.",
+   "lines": [
+    "Excuse me, are you from this city?",
+    "What is this city famous for?",
+    "Which food should I try here?",
+    "How are the people here?",
+    "Is it safe to walk at night?"
+   ]
+  },
+  "speak": "Compare two people in your family. How are they the same and how are they different?",
+  "v": 2
+ },
+ {
+  "id": "x7-3-3",
+  "words": [
+   {
+    "w": "museum",
+    "m": "a place that shows old things",
+    "e": "We saw old swords and coins in the museum."
+   },
+   {
+    "w": "funny",
+    "m": "making people laugh",
+    "e": "My uncle is so funny that we laugh all day."
+   },
+   {
+    "w": "nephew",
+    "m": "the son of your brother or sister",
+    "e": "My sister's son, my nephew, is three years old."
+   },
+   {
+    "w": "bazaar",
+    "m": "a street with many small shops",
+    "e": "You can buy cheap bangles in this bazaar."
+   },
+   {
+    "w": "greenery",
+    "m": "many plants and trees",
+    "e": "I like the hills because of the greenery."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Nobody in my family eats meat.",
+    "bad": [
+     "Nobody in my family eat meat.",
+     "Nobody in my family are eating meat."
+    ],
+    "why": "Use 'eats' with 'nobody'."
+   },
+   {
+    "ok": "My city is not as big as Delhi.",
+    "bad": [
+     "My city is not as bigger as Delhi.",
+     "My city is not so big than Delhi."
+    ],
+    "why": "Say 'as big as' to compare."
+   },
+   {
+    "ok": "We have lived here since 2010.",
+    "bad": [
+     "We are living here since 2010.",
+     "We live here since 2010."
+    ],
+    "why": "With 'since', say 'have lived'."
+   }
+  ],
+  "builds": [
+   "My grandfather planted these mango trees",
+   "The shops open late on Sundays"
+  ],
+  "talk": {
+   "role": "Fiona, a video call friend from Ireland",
+   "scene": "Fiona has never seen India. Tell her about your home and city.",
+   "lines": [
+    "Hi! What can you see from your window?",
+    "What kind of house do you live in?",
+    "How is your city different from a village?",
+    "Which festival is the biggest in your family?",
+    "If I visit you, what will we do first?"
+   ]
+  },
+  "speak": "Talk about the best place in your city for a family picnic. Say how to get there and what to carry.",
+  "v": 2
+ },
+ {
+  "id": "x7-3-4",
+  "words": [
+   {
+    "w": "stadium",
+    "m": "a big place for sports",
+    "e": "Fifty thousand people watched the match in the stadium."
+   },
+   {
+    "w": "parents",
+    "m": "your mother and father",
+    "e": "My parents got married thirty years ago."
+   },
+   {
+    "w": "hospital",
+    "m": "a place for sick people",
+    "e": "The nearest hospital has only two doctors."
+   },
+   {
+    "w": "generous",
+    "m": "happy to give to others",
+    "e": "My aunt is generous and gives food to the poor."
+   },
+   {
+    "w": "cheap",
+    "m": "costing little money",
+    "e": "Food is cheap here; you can eat for fifty rupees."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My brother does not live with us.",
+    "bad": [
+     "My brother do not live with us.",
+     "My brother not live with us."
+    ],
+    "why": "Use 'does not' with one person."
+   },
+   {
+    "ok": "The roads are wider than before.",
+    "bad": [
+     "The roads are more wider than before.",
+     "The roads is wider than before."
+    ],
+    "why": "Use 'wider than', without 'more'."
+   },
+   {
+    "ok": "Everybody knows my father in this area.",
+    "bad": [
+     "Everybody know my father in this area.",
+     "Everybody are knowing my father in this area."
+    ],
+    "why": "Use 'knows' with 'everybody'."
+   }
+  ],
+  "builds": [
+   "The bus stand is always full",
+   "My mother runs a small shop"
+  ],
+  "talk": {
+   "role": "Mr. Alam, a house owner",
+   "scene": "You want to rent Mr. Alam's flat. He asks about your family.",
+   "lines": [
+    "Good evening. How many people will live in the flat?",
+    "What do the members of your family do?",
+    "Where do you live now?",
+    "Why do you want to move to this area?",
+    "Do you have any pets or a vehicle?"
+   ]
+  },
+  "speak": "What is one thing you want to change in your city? Say why and how it can happen.",
+  "v": 2
+ }
+]

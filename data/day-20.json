@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x20-1",
+  "words": [
+   {
+    "w": "subject",
+    "m": "the short title line of an email",
+    "e": "Write 'Leave request' in the subject line."
+   },
+   {
+    "w": "leave",
+    "m": "permission to be away from work",
+    "e": "I need two days of leave for a wedding."
+   },
+   {
+    "w": "forward",
+    "m": "to send a received email to another",
+    "e": "Please forward his email to the whole team."
+   },
+   {
+    "w": "regards",
+    "m": "a polite word at the end of an email",
+    "e": "Best regards, Amit Verma."
+   },
+   {
+    "w": "urgent",
+    "m": "needing action now",
+    "e": "The matter is urgent, please answer today."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am writing to ask about the job.",
+    "bad": [
+     "I am writing for ask about the job.",
+     "I am write to ask about the job."
+    ],
+    "why": "Use 'writing to' + verb to give your reason."
+   },
+   {
+    "ok": "Thank you for your quick reply.",
+    "bad": [
+     "Thank you for you quickly reply.",
+     "Thanks you for your quick reply."
+    ],
+    "why": "Use 'quick' before a noun and 'thank you for'."
+   },
+   {
+    "ok": "I look forward to your reply.",
+    "bad": [
+     "I look forward for your reply.",
+     "I am look forward to your reply."
+    ],
+    "why": "Say 'look forward to'."
+   }
+  ],
+  "builds": [
+   "Kindly send me the price list",
+   "The meeting has moved to Thursday"
+  ],
+  "talk": {
+   "role": "Mr. Menon, a client waiting for his order",
+   "scene": "His order is two days late. Speak to him professionally.",
+   "lines": [
+    "Hello, I am calling about my order. Where is it?",
+    "This is the second delay. What went wrong?",
+    "When exactly will I get it?",
+    "Can you send me that in an email?",
+    "What will you do so that this does not happen again?"
+   ]
+  },
+  "speak": "Speak an email aloud to your teacher. Say sorry for missing a class, give the reason, and ask for the notes.",
+  "v": 2
+ },
+ {
+  "id": "x20-2",
+  "words": [
+   {
+    "w": "invoice",
+    "m": "a paper asking for payment",
+    "e": "We sent an invoice of five thousand rupees."
+   },
+   {
+    "w": "colleague",
+    "m": "a person who works with you",
+    "e": "My colleague sits next to me in the office."
+   },
+   {
+    "w": "draft",
+    "m": "a first copy that can be changed",
+    "e": "This is only a draft, I will correct it tonight."
+   },
+   {
+    "w": "agenda",
+    "m": "a list of points for a meeting",
+    "e": "The first point on the agenda is the budget."
+   },
+   {
+    "w": "update",
+    "m": "the newest news about something",
+    "e": "Please give me an update on the project."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Could we meet on Tuesday?",
+    "bad": [
+     "Could we meeting on Tuesday?",
+     "Could we to meet at Tuesday?"
+    ],
+    "why": "After 'could we', use the plain verb; use 'on' with days."
+   },
+   {
+    "ok": "I am sorry for the late reply.",
+    "bad": [
+     "I am sorry for the lately reply.",
+     "I am sorry the late reply for."
+    ],
+    "why": "'Lately' means 'recently', so use 'late'."
+   },
+   {
+    "ok": "The report is ready.",
+    "bad": [
+     "The report is readied up.",
+     "The report are ready."
+    ],
+    "why": "One report takes 'is'."
+   }
+  ],
+  "builds": [
+   "Please find my resume with this email",
+   "Our office will be closed on Friday"
+  ],
+  "talk": {
+   "role": "Ms. Kulkarni, a project manager",
+   "scene": "She needs an update about your work before a meeting.",
+   "lines": [
+    "Good morning. How is the project going?",
+    "Which part is still not complete?",
+    "Do you need help from anyone?",
+    "Can you send me a short summary by four?",
+    "Is there any problem I should tell the client about?"
+   ]
+  },
+  "speak": "Your office computer is very slow. Say an email to the IT team: explain the problem, how it affects work, and what you need.",
+  "v": 2
+ },
+ {
+  "id": "x6-20-1",
+  "words": [
+   {
+    "w": "reply",
+    "m": "to write an answer",
+    "e": "Please reply to this email by Friday."
+   },
+   {
+    "w": "meeting",
+    "m": "a time when people talk about work",
+    "e": "The meeting will start at eleven in room two."
+   },
+   {
+    "w": "signature",
+    "m": "your name written at the end",
+    "e": "Put your signature and phone number below the message."
+   },
+   {
+    "w": "spelling",
+    "m": "the correct letters of a word",
+    "e": "Check the spelling of the client's name twice."
+   },
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "Even a short message should be polite."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am sending you the report today.",
+    "bad": [
+     "I am send you the report today.",
+     "I sending you the report today."
+    ],
+    "why": "Use 'am' with the 'ing' form."
+   },
+   {
+    "ok": "Please read the second page carefully.",
+    "bad": [
+     "Please reading the second page carefully.",
+     "Please to read the second page carefully."
+    ],
+    "why": "After 'please', use the plain verb."
+   },
+   {
+    "ok": "Please let me know your answer.",
+    "bad": [
+     "Please let me to know your answer.",
+     "Please let me knowing your answer."
+    ],
+    "why": "After 'let me', use the plain verb."
+   }
+  ],
+  "builds": [
+   "The meeting has moved to Monday morning",
+   "I will send the report by evening"
+  ],
+  "talk": {
+   "role": "Mr. Lobo, a college office head",
+   "scene": "You forgot to submit your fee form. Explain it in a professional way.",
+   "lines": [
+    "Good morning. I did not get your form. What happened?",
+    "When can you send it?",
+    "Did you read my email about the last date?",
+    "Do you have the fee receipt?",
+    "Can you confirm all this in a short email?"
+   ]
+  },
+  "speak": "Say aloud an email to your boss asking for leave on Friday. Include the reason and who will do your work.",
+  "v": 2
+ },
+ {
+  "id": "x6-20-2",
+  "words": [
+   {
+    "w": "receive",
+    "m": "to get something",
+    "e": "Did you receive the photos I sent last night?"
+   },
+   {
+    "w": "short",
+    "m": "not long",
+    "e": "Keep your message short, maximum five lines."
+   },
+   {
+    "w": "mistake",
+    "m": "something that is wrong",
+    "e": "There is a mistake in the date of the letter."
+   },
+   {
+    "w": "confirm",
+    "m": "to say that something is sure",
+    "e": "Please confirm your seat before Tuesday."
+   },
+   {
+    "w": "apologise",
+    "m": "to say sorry",
+    "e": "We apologise for the delay in your order."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have sent you the price list.",
+    "bad": [
+     "I have send you the price list.",
+     "I has sent you the price list."
+    ],
+    "why": "After 'have', use the third form 'sent'."
+   },
+   {
+    "ok": "We are happy to help you.",
+    "bad": [
+     "We are happy to helping you.",
+     "We happy to help you."
+    ],
+    "why": "Use 'are' before 'happy' and the plain verb after 'to'."
+   },
+   {
+    "ok": "Could you send me the address again?",
+    "bad": [
+     "Could you sending me the address again?",
+     "Could you sent me the address again?"
+    ],
+    "why": "After 'could you', use the plain verb."
+   }
+  ],
+  "builds": [
+   "Please read the full message before replying",
+   "My phone number is given below"
+  ],
+  "talk": {
+   "role": "Ms. Tandon, a client who got the wrong file",
+   "scene": "You emailed the wrong file to Ms. Tandon. Speak professionally.",
+   "lines": [
+    "Hello, I opened your email, but this is not my file. What went wrong?",
+    "Is my file safe with you?",
+    "When will I get the correct one?",
+    "Can you also add last month's bills?",
+    "How will you make sure this does not happen again?"
+   ]
+  },
+  "speak": "Your order is late. Say a professional message to the company with the order date, problem and request.",
+  "v": 2
+ },
+ {
+  "id": "x6-20-3",
+  "words": [
+   {
+    "w": "reminder",
+    "m": "a message that helps you remember",
+    "e": "This is a small reminder about tomorrow's test."
+   },
+   {
+    "w": "greeting",
+    "m": "the first friendly words of a letter",
+    "e": "Begin your email with a greeting such as Dear Sir."
+   },
+   {
+    "w": "question",
+    "m": "words that ask for an answer",
+    "e": "If you have any question, please call me."
+   },
+   {
+    "w": "weekly",
+    "m": "happening every seven days",
+    "e": "I send a weekly report to my manager every Saturday."
+   },
+   {
+    "w": "soon",
+    "m": "in a short time",
+    "e": "We hope to hear from you soon."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Your parcel will reach you on Thursday.",
+    "bad": [
+     "Your parcel will reaching you on Thursday.",
+     "Your parcel will reached you on Thursday."
+    ],
+    "why": "After 'will', use the plain verb."
+   },
+   {
+    "ok": "I look forward to meeting you.",
+    "bad": [
+     "I look forward to meet you.",
+     "I am look forward to meet you."
+    ],
+    "why": "After 'look forward to', use the 'ing' form."
+   },
+   {
+    "ok": "Sorry, I did not see your message.",
+    "bad": [
+     "Sorry, I did not saw your message.",
+     "Sorry, I not see your message."
+    ],
+    "why": "After 'did not', use the first form."
+   }
+  ],
+  "builds": [
+   "Please find the bill in this email",
+   "Our office will stay closed on Monday"
+  ],
+  "talk": {
+   "role": "Mr. Das, a manager who prefers phone calls",
+   "scene": "Mr. Das missed your email. Give him the main points on the phone.",
+   "lines": [
+    "I did not read your email. What was it about?",
+    "Which part is the most important?",
+    "How much will it cost?",
+    "Who else knows about this?",
+    "What do you need from me today?"
+   ]
+  },
+  "speak": "Say a professional message to your teacher because you cannot come tomorrow. Be polite and clear.",
+  "v": 2
+ },
+ {
+  "id": "x8-20-1",
+  "words": [
+   {
+    "w": "send",
+    "m": "to make something go to a person",
+    "e": "I will send the photos before noon."
+   },
+   {
+    "w": "office",
+    "m": "a place where people work",
+    "e": "Our office is closed on Republic Day."
+   },
+   {
+    "w": "number",
+    "m": "digits, used for a phone",
+    "e": "You can reach me on this number after six."
+   },
+   {
+    "w": "topic",
+    "m": "what a message is about",
+    "e": "Write the topic of your email in the first line."
+   },
+   {
+    "w": "list",
+    "m": "items written one below another",
+    "e": "Here is the list of things we need to buy."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I will check it and reply soon.",
+    "bad": [
+     "I will checking it and reply soon.",
+     "I will checked it and reply soon."
+    ],
+    "why": "After 'will', use the plain verb."
+   },
+   {
+    "ok": "Can we meet at eleven on Tuesday?",
+    "bad": [
+     "Can we meeting at eleven on Tuesday?",
+     "Can we meet in eleven at Tuesday?"
+    ],
+    "why": "Use 'at' with a time and 'on' with a day."
+   },
+   {
+    "ok": "The price includes the delivery charge.",
+    "bad": [
+     "The price include the delivery charge.",
+     "The price is includes the delivery charge."
+    ],
+    "why": "Use 'includes' with 'the price'."
+   }
+  ],
+  "builds": [
+   "I have added your name to the list",
+   "Please print two copies of this letter"
+  ],
+  "talk": {
+   "role": "Mr. Zubin, a landlord who reads only short messages",
+   "scene": "Tell Mr. Zubin in a few clear words that the tap is broken.",
+   "lines": [
+    "Yes, what is the matter?",
+    "Since when is it broken?",
+    "Did you call a plumber?",
+    "How much money does he want?",
+    "Can you send me a photo of it?"
+   ]
+  },
+  "speak": "Say aloud a professional message to thank someone for an interview.",
+  "v": 2
+ },
+ {
+  "id": "x8-20-2",
+  "words": [
+   {
+    "w": "kindly",
+    "m": "in a polite and nice way",
+    "e": "He kindly agreed to change the date."
+   },
+   {
+    "w": "copy",
+    "m": "a second one that is the same",
+    "e": "Please keep a copy of this letter for yourself."
+   },
+   {
+    "w": "delay",
+    "m": "a time when something is late",
+    "e": "We are sorry for the delay in sending the goods."
+   },
+   {
+    "w": "price",
+    "m": "how much something costs",
+    "e": "The price of each chair is two thousand rupees."
+   },
+   {
+    "w": "visit",
+    "m": "to go and see",
+    "e": "Our engineer will visit your shop on Monday."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "We received your payment this morning.",
+    "bad": [
+     "We receive your payment this morning at nine.",
+     "We was received your payment this morning."
+    ],
+    "why": "Use the past form 'received' for finished work."
+   },
+   {
+    "ok": "Let me know if you need anything.",
+    "bad": [
+     "Let me know if you needs anything.",
+     "Let me to know if you need anything."
+    ],
+    "why": "After 'let me', use the plain verb 'know'."
+   },
+   {
+    "ok": "I will be out of office tomorrow.",
+    "bad": [
+     "I will out of office tomorrow.",
+     "I will being out of office tomorrow."
+    ],
+    "why": "Say 'will be'."
+   }
+  ],
+  "builds": [
+   "The address on the bill is wrong",
+   "We hope that you like our service"
+  ],
+  "talk": {
+   "role": "Ms. Clara, an online teacher",
+   "scene": "You could not open the class link. Explain it to Ms. Clara.",
+   "lines": [
+    "Hi, you were not in class today. What happened?",
+    "What did you see on the screen?",
+    "Did you try another phone or computer?",
+    "Shall I send you the link again?",
+    "How will you complete today's work?"
+   ]
+  },
+  "speak": "Say an email to a shop asking for the price of ten chairs, the delivery date and the guarantee.",
+  "v": 2
+ },
+ {
+  "id": "x8-20-3",
+  "words": [
+   {
+    "w": "thanks",
+    "m": "a short word to show you are grateful",
+    "e": "Many thanks for your help with the files."
+   },
+   {
+    "w": "error",
+    "m": "a mistake",
+    "e": "There was an error in the last bill, so we made a new one."
+   },
+   {
+    "w": "document",
+    "m": "a paper with information",
+    "e": "The signed document must reach us by post."
+   },
+   {
+    "w": "team",
+    "m": "people who work together",
+    "e": "Our team will solve your problem in one day."
+   },
+   {
+    "w": "free",
+    "m": "not busy",
+    "e": "Are you free for a short call at four?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Please do not share this file.",
+    "bad": [
+     "Please not share this file.",
+     "Please do not sharing this file."
+    ],
+    "why": "Use 'do not' and the plain verb."
+   },
+   {
+    "ok": "Your request has been accepted.",
+    "bad": [
+     "Your request has accepted.",
+     "Your request have been accepted."
+    ],
+    "why": "Someone else accepts it, so say 'has been accepted'."
+   },
+   {
+    "ok": "We would like to invite you.",
+    "bad": [
+     "We would like invite you.",
+     "We would like to inviting you."
+    ],
+    "why": "After 'would like', use 'to' and the plain verb."
+   }
+  ],
+  "builds": [
+   "The new price list starts from Monday",
+   "Please send your answer in one line"
+  ],
+  "talk": {
+   "role": "Mr. Gaurav, a manager who asks for daily news",
+   "scene": "Give Mr. Gaurav a short update about your work today.",
+   "lines": [
+    "What did you finish today?",
+    "What is still left?",
+    "Did you face any problem?",
+    "Do you need help from anyone?",
+    "What is your plan for tomorrow?"
+   ]
+  },
+  "speak": "You must cancel a meeting with a client. Say the message: sorry, reason and a new date.",
+  "v": 2
+ },
+ {
+  "id": "x8-20-4",
+  "words": [
+   {
+    "w": "website",
+    "m": "pages on the internet",
+    "e": "You will find the form on our website."
+   },
+   {
+    "w": "answer",
+    "m": "what you say or write back",
+    "e": "I am waiting for an answer from the bank."
+   },
+   {
+    "w": "date",
+    "m": "a day of the month",
+    "e": "Please write the date at the top of the letter."
+   },
+   {
+    "w": "advance",
+    "m": "before something happens",
+    "e": "Thank you in advance for your help."
+   },
+   {
+    "w": "company",
+    "m": "a business",
+    "e": "Our company makes school bags."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Who should I send the bill to?",
+    "bad": [
+     "Who I should send the bill to?",
+     "Who should I sending the bill to?"
+    ],
+    "why": "In a question, 'should' comes before 'I'."
+   },
+   {
+    "ok": "There is a small change in the plan.",
+    "bad": [
+     "There a small change in the plan.",
+     "There are a small change in the plan."
+    ],
+    "why": "Use 'there is' with one change."
+   },
+   {
+    "ok": "We are waiting for your signature.",
+    "bad": [
+     "We are wait for your signature.",
+     "We waiting for your signature."
+    ],
+    "why": "Use 'are' with the 'ing' form."
+   }
+  ],
+  "builds": [
+   "My manager has read your email",
+   "The last date to apply is Friday"
+  ],
+  "talk": {
+   "role": "Ms. Harini, a bank officer writing to you",
+   "scene": "Ms. Harini calls about an email you sent to the bank.",
+   "lines": [
+    "Hello, I read your email. Can you explain the problem again?",
+    "On which date did it happen?",
+    "How much money is missing?",
+    "Can you email me a photo of your passbook?",
+    "Is this the right number to call you back?"
+   ]
+  },
+  "speak": "Say a message to your team: the meeting is at three, bring your reports and be on time.",
+  "v": 2
+ }
+]

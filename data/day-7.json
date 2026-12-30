@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x7-1",
+  "words": [
+   {
+    "w": "beginning",
+    "m": "the first part of something",
+    "e": "The beginning of the film was slow."
+   },
+   {
+    "w": "courage",
+    "m": "strength to face fear",
+    "e": "It takes courage to speak on a stage."
+   },
+   {
+    "w": "failure",
+    "m": "not getting success",
+    "e": "One failure cannot stop me forever."
+   },
+   {
+    "w": "dream",
+    "m": "something you hope for in life",
+    "e": "My dream is to open my own shop."
+   },
+   {
+    "w": "turning",
+    "m": "changing direction or going round",
+    "e": "That day was a turning point in my life."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have changed a lot.",
+    "bad": [
+     "I has changed a lot.",
+     "I have change a lot."
+    ],
+    "why": "Use have + third form: changed."
+   },
+   {
+    "ok": "My parents supported me.",
+    "bad": [
+     "My parents was supported me.",
+     "My parents supporting me."
+    ],
+    "why": "Use the simple past for a finished action."
+   },
+   {
+    "ok": "I hope to find a good job.",
+    "bad": [
+     "I hope to finding a good job.",
+     "I am hope to find a good job."
+    ],
+    "why": "After 'hope to', use the plain verb."
+   }
+  ],
+  "builds": [
+   "I was afraid of speaking in class",
+   "My teacher gave me a second chance"
+  ],
+  "talk": {
+   "role": "Sonal, a writer for a college magazine",
+   "scene": "Sonal is writing a page about brave students. She wants your story.",
+   "lines": [
+    "Thank you for meeting me. Where does your story begin?",
+    "What was the hardest time for you?",
+    "Who helped you, and how?",
+    "What changed after that?",
+    "What do you want to tell our readers?"
+   ]
+  },
+  "speak": "Tell the story of a person in your family who worked hard. Where did they start, and what did you learn from them?",
+  "v": 2
+ },
+ {
+  "id": "x7-2",
+  "words": [
+   {
+    "w": "childhood",
+    "m": "the time when you were young",
+    "e": "I spent my childhood in a small village."
+   },
+   {
+    "w": "struggle",
+    "m": "a long and hard fight with problems",
+    "e": "His life was a struggle, but he never gave up."
+   },
+   {
+    "w": "support",
+    "m": "help and encouragement",
+    "e": "I could not do this without your support."
+   },
+   {
+    "w": "habit",
+    "m": "something you do often",
+    "e": "Reading at night is my best habit."
+   },
+   {
+    "w": "success",
+    "m": "reaching what you wanted",
+    "e": "Hard work is the key to success."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I started this course last week.",
+    "bad": [
+     "I have start this course last week.",
+     "I was started this course last week."
+    ],
+    "why": "With 'last week', use the simple past."
+   },
+   {
+    "ok": "I am proud of my work.",
+    "bad": [
+     "I am proud on my work.",
+     "I proud of my work."
+    ],
+    "why": "'Proud' goes with 'of'."
+   },
+   {
+    "ok": "It was not easy for me.",
+    "bad": [
+     "It was not easy to me for.",
+     "It were not easy for me."
+    ],
+    "why": "With 'it', use 'was'."
+   }
+  ],
+  "builds": [
+   "I learned English by watching short videos",
+   "My first day at work was difficult"
+  ],
+  "talk": {
+   "role": "Harsh, a former student who now has a job",
+   "scene": "Harsh wants to know how your first week of English went.",
+   "lines": [
+    "Hey! You finished your first week. How do you feel?",
+    "What was new for you this week?",
+    "What mistake did you make, and what did it teach you?",
+    "Who do you practise English with?",
+    "What will you do better next week?"
+   ]
+  },
+  "speak": "Tell a story about something you were afraid of as a child. What was it, what happened, and how do you feel now?",
+  "v": 2
+ },
+ {
+  "id": "my9vuudm0",
+  "words": [
+   {
+    "w": "story",
+    "m": "an account of events in life",
+    "e": "I wrote a short story about my school."
+   },
+   {
+    "w": "past",
+    "m": "the time before now",
+    "e": "In the past I was afraid of speaking."
+   },
+   {
+    "w": "memory",
+    "m": "something you remember from before",
+    "e": "My best memory is winning the sports race."
+   },
+   {
+    "w": "change",
+    "m": "to become different over time",
+    "e": "I want to change my daily study habits."
+   },
+   {
+    "w": "fear",
+    "m": "a bad feeling about danger or failure",
+    "e": "I had a fear of talking in public."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have been studying here for three months.",
+    "bad": [
+     "I am studying here since three months.",
+     "I study here from three months."
+    ],
+    "why": "For length of time: have been + -ing + for."
+   },
+   {
+    "ok": "My teacher taught me how to write.",
+    "bad": [
+     "My teacher teached me how to write.",
+     "My teacher learned me how to write."
+    ],
+    "why": "The past of 'teach' is 'taught'."
+   },
+   {
+    "ok": "I want to share my life story today.",
+    "bad": [
+     "I want share my life story today.",
+     "I want to sharing my life story today."
+    ],
+    "why": "After 'want', use 'to' + verb."
+   }
+  ],
+  "builds": [
+   "My past has made me very strong",
+   "Every small effort helps us to grow"
+  ],
+  "talk": {
+   "role": "Anita, a friendly journalist",
+   "scene": "You are meeting Anita for a local newspaper interview about adult learners.",
+   "lines": [
+    "Hello! Can you start by telling me your name?",
+    "What was your life like a few years ago?",
+    "Which subject was the hardest for you back then?",
+    "What action did you take to change your situation?",
+    "What is your main goal for the coming year?"
+   ]
+  },
+  "speak": "Talk about your personal journey for 45 seconds. Mention your past difficulties and what you hope to achieve next.",
+  "v": 2
+ },
+ {
+  "id": "my9vuudm1",
+  "words": [
+   {
+    "w": "truth",
+    "m": "the real facts about something",
+    "e": "He told the truth about his past mistakes."
+   },
+   {
+    "w": "event",
+    "m": "an important thing that happens",
+    "e": "The school sports day was a big event."
+   },
+   {
+    "w": "person",
+    "m": "a human being",
+    "e": "My uncle is a very helpful person."
+   },
+   {
+    "w": "belief",
+    "m": "a feeling that something is true",
+    "e": "Hard work is my main belief in life."
+   },
+   {
+    "w": "secret",
+    "m": "something that is kept hidden",
+    "e": "She told me her secret for learning fast."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have lived in Mumbai for five years.",
+    "bad": [
+     "I am living in Mumbai since five years.",
+     "I live in Mumbai from five years."
+    ],
+    "why": "For past to now: have lived + for."
+   },
+   {
+    "ok": "She taught us how to introduce ourselves.",
+    "bad": [
+     "She teached us how to introduce ourselves.",
+     "She learned us how to introduce ourselves."
+    ],
+    "why": "Use 'taught' as the past form of 'teach'."
+   },
+   {
+    "ok": "They want to speak good English soon.",
+    "bad": [
+     "They want speak good English soon.",
+     "They want to speaking good English soon."
+    ],
+    "why": "Use 'to' + base verb after 'want'."
+   }
+  ],
+  "builds": [
+   "Every person has a unique life story",
+   "He told the truth about his mistakes"
+  ],
+  "talk": {
+   "role": "Rohan, a career advisor",
+   "scene": "You are meeting Rohan to discuss your personal growth and future plans.",
+   "lines": [
+    "Welcome to my office! What is your full name?",
+    "How would you describe your life so far?",
+    "What was a big problem you faced recently?",
+    "How did you work to solve that problem?",
+    "Where do you see yourself in two years?"
+   ]
+  },
+  "speak": "Give a short talk about a key event from your life. Explain what happened and what you learned from it.",
+  "v": 2
+ },
+ {
+  "id": "x5-7-1",
+  "words": [
+   {
+    "w": "effort",
+    "m": "hard work to do something",
+    "e": "Learning a language takes daily effort."
+   },
+   {
+    "w": "moment",
+    "m": "a very short time",
+    "e": "Wait a moment, I will open the door."
+   },
+   {
+    "w": "goal",
+    "m": "something you want to reach",
+    "e": "My goal is to speak without fear."
+   },
+   {
+    "w": "lesson",
+    "m": "something you learn from what happened",
+    "e": "That loss taught me a big lesson."
+   },
+   {
+    "w": "brave",
+    "m": "not afraid of danger",
+    "e": "The brave girl jumped in and saved the child."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have never spoken on a stage.",
+    "bad": [
+     "I have never speak on a stage.",
+     "I have never spoke on a stage."
+    ],
+    "why": "After 'have never', use the third form of the verb."
+   },
+   {
+    "ok": "My parents have always supported me.",
+    "bad": [
+     "My parents has always supported me.",
+     "My parents have always support me."
+    ],
+    "why": "Use 'have' with 'parents', and the third form after it."
+   },
+   {
+    "ok": "I started this course because I wanted a job.",
+    "bad": [
+     "I start this course because I wanted a job.",
+     "I started this course because I want a job yesterday."
+    ],
+    "why": "Keep both parts in the past for a past reason."
+   }
+  ],
+  "builds": [
+   "I want to become a confident speaker",
+   "This week taught me many new words"
+  ],
+  "talk": {
+   "role": "Farhan, a new student who joins tomorrow",
+   "scene": "Farhan is afraid to start the course. Tell him about your first week.",
+   "lines": [
+    "Hi! I am a little scared. How was your first day?",
+    "What was the most difficult part?",
+    "What can you do now that you could not do before?",
+    "How do you practise at home?",
+    "What advice will you give me for my first day?"
+   ]
+  },
+  "speak": "Tell your story in one minute: who you were one year ago, who you are today, and who you want to be.",
+  "v": 2
+ },
+ {
+  "id": "x7-7-1",
+  "words": [
+   {
+    "w": "patience",
+    "m": "staying calm while you wait",
+    "e": "It takes patience to teach a small child."
+   },
+   {
+    "w": "result",
+    "m": "what you get after work",
+    "e": "The result of the exam came on Friday."
+   },
+   {
+    "w": "discover",
+    "m": "to find something new",
+    "e": "I began to discover new things about myself."
+   },
+   {
+    "w": "choice",
+    "m": "the act of picking one thing",
+    "e": "Joining this class was the best choice I made."
+   },
+   {
+    "w": "strong",
+    "m": "having a lot of power",
+    "e": "Hard times made my mother strong."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I was afraid to speak in class.",
+    "bad": [
+     "I was afraid to speaking in class.",
+     "I were afraid to speak in class."
+    ],
+    "why": "After 'afraid to', use the plain verb."
+   },
+   {
+    "ok": "I like to read before I sleep.",
+    "bad": [
+     "I like read before I sleep.",
+     "I am like to read before I sleep."
+    ],
+    "why": "After 'like', use 'to' and the plain verb."
+   },
+   {
+    "ok": "My teacher asked me why I was late.",
+    "bad": [
+     "My teacher asked me why was I late.",
+     "My teacher ask me why I was late yesterday."
+    ],
+    "why": "Inside a sentence, say 'why I was', not 'why was I'."
+   }
+  ],
+  "builds": [
+   "My story starts in a small village",
+   "I made two new friends this week"
+  ],
+  "talk": {
+   "role": "Mr. Salman, a radio host",
+   "scene": "Mr. Salman wants to hear your story on the radio.",
+   "lines": [
+    "Welcome to the show! Where does your story begin?",
+    "What did you want to become as a child?",
+    "Who changed your life?",
+    "What do you do in a normal day now?",
+    "Where will we see you after five years?"
+   ]
+  },
+  "speak": "Describe your family, your city and your day in one short story.",
+  "v": 2
+ },
+ {
+  "id": "x7-7-2",
+  "words": [
+   {
+    "w": "grandparents",
+    "m": "the parents of your mother or father",
+    "e": "I lived with my grandparents until I was ten."
+   },
+   {
+    "w": "practise",
+    "m": "to do again and again to get better",
+    "e": "I practise ten new sentences every night."
+   },
+   {
+    "w": "healthy",
+    "m": "not sick",
+    "e": "My grandfather walks daily and stays healthy."
+   },
+   {
+    "w": "respect",
+    "m": "a good feeling for someone you admire",
+    "e": "I have great respect for my first teacher."
+   },
+   {
+    "w": "simple",
+    "m": "easy, not difficult",
+    "e": "My father lives a simple life with few things."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have two sisters and one brother.",
+    "bad": [
+     "I have two sister and one brother.",
+     "I has two sisters and one brother."
+    ],
+    "why": "Use 'sisters' for more than one."
+   },
+   {
+    "ok": "Last year I worked in a factory.",
+    "bad": [
+     "Last year I work in a factory.",
+     "Last year I was work in a factory."
+    ],
+    "why": "Use the past form with 'last year'."
+   },
+   {
+    "ok": "What makes you happy in life?",
+    "bad": [
+     "What make you happy in life?",
+     "What does makes you happy in life?"
+    ],
+    "why": "Use 'makes' when 'what' does the action."
+   }
+  ],
+  "builds": [
+   "I ask questions without fear now",
+   "My mother is my best teacher"
+  ],
+  "talk": {
+   "role": "Ms. Bose, a book writer",
+   "scene": "Ms. Bose writes about the lives of young people. Tell her yours.",
+   "lines": [
+    "I write real stories. Can you tell me who you are?",
+    "What is your happiest memory?",
+    "What was the hardest day of your life?",
+    "What do you like about yourself?",
+    "What title should I give to your story?"
+   ]
+  },
+  "speak": "Tell the story of one person in your family. Use the past and the present.",
+  "v": 2
+ },
+ {
+  "id": "x7-7-3",
+  "words": [
+   {
+    "w": "progress",
+    "m": "getting better step by step",
+    "e": "My teacher is happy with my progress in one week."
+   },
+   {
+    "w": "regular",
+    "m": "happening at the same time each day",
+    "e": "I keep a regular time for my English practice."
+   },
+   {
+    "w": "shy",
+    "m": "not comfortable with new people",
+    "e": "I was so shy that I hid behind my mother."
+   },
+   {
+    "w": "hope",
+    "m": "to want something to happen",
+    "e": "I hope to get a good job this year."
+   },
+   {
+    "w": "remember",
+    "m": "to keep in your mind",
+    "e": "I still remember my first day at school."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I got up early and went for a walk.",
+    "bad": [
+     "I got up early and go for a walk.",
+     "I get up early and went for a walk yesterday."
+    ],
+    "why": "Keep both verbs in the past."
+   },
+   {
+    "ok": "Do you want to hear my story?",
+    "bad": [
+     "Are you want to hear my story?",
+     "Do you want hear my story?"
+    ],
+    "why": "Ask with 'do you', and use 'to' after 'want'."
+   },
+   {
+    "ok": "I like cooking because it relaxes me.",
+    "bad": [
+     "I like cooking because it relax me.",
+     "I like cooking because of it relaxes me."
+    ],
+    "why": "Use 'relaxes' with 'it'."
+   }
+  ],
+  "builds": [
+   "We live near a very old fort",
+   "I will not stop after this week"
+  ],
+  "talk": {
+   "role": "Sunny, a friend you meet after ten years",
+   "scene": "Sunny was your school friend. Tell Sunny about your life.",
+   "lines": [
+    "Wow, is it really you? How have you been?",
+    "What did you do after school?",
+    "How is your family?",
+    "What are you learning these days?",
+    "Do you remember any funny day from our school?"
+   ]
+  },
+  "speak": "Say what you learned this week in English. Give one example from each day you remember.",
+  "v": 2
+ },
+ {
+  "id": "x7-7-4",
+  "words": [
+   {
+    "w": "advice",
+    "m": "words that help you decide",
+    "e": "My uncle gave me good advice about money."
+   },
+   {
+    "w": "village",
+    "m": "a small place outside a city",
+    "e": "My village has one school and no hospital."
+   },
+   {
+    "w": "begin",
+    "m": "to start",
+    "e": "My days begin with a glass of warm water."
+   },
+   {
+    "w": "famous",
+    "m": "known by many people",
+    "e": "One day I want to be a famous singer."
+   },
+   {
+    "w": "difficult",
+    "m": "not easy",
+    "e": "The first month in the hostel was difficult."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My life has changed a lot.",
+    "bad": [
+     "My life have changed a lot.",
+     "My life has change a lot."
+    ],
+    "why": "Use 'has' with 'my life' and then the third form."
+   },
+   {
+    "ok": "I do not want to give up.",
+    "bad": [
+     "I not want to give up.",
+     "I do not want give up."
+    ],
+    "why": "Use 'do not want to' and the plain verb."
+   },
+   {
+    "ok": "I am happier than I was before.",
+    "bad": [
+     "I am more happier than I was before.",
+     "I am happy than I was before."
+    ],
+    "why": "Use 'happier than', without 'more'."
+   }
+  ],
+  "builds": [
+   "Nobody believed that I could do it",
+   "I still have the first book I read"
+  ],
+  "talk": {
+   "role": "Mrs. Lepcha, a guest at your institute",
+   "scene": "Mrs. Lepcha gives a prize for the best life story. Tell yours.",
+   "lines": [
+    "Please tell me, where were you born?",
+    "What problem did you face in your life?",
+    "How did you solve it?",
+    "Who are you thankful to?",
+    "If you win the prize, what will you do?"
+   ]
+  },
+  "speak": "Tell a story called 'The day I felt proud'. Give it a beginning, a middle and an end.",
+  "v": 2
+ }
+]

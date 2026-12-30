@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x4-1",
+  "words": [
+   {
+    "w": "topic",
+    "m": "the subject people talk about",
+    "e": "Today's topic is saving money."
+   },
+   {
+    "w": "detail",
+    "m": "a small piece of information",
+    "e": "Please give me one more detail about the fee."
+   },
+   {
+    "w": "repeat",
+    "m": "to say again",
+    "e": "Sorry, could you repeat your phone number?"
+   },
+   {
+    "w": "certain",
+    "m": "completely sure",
+    "e": "Are you certain that the office is closed?"
+   },
+   {
+    "w": "purpose",
+    "m": "the reason for doing something",
+    "e": "What is the purpose of this form?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Why are you late?",
+    "bad": [
+     "Why you are late?",
+     "Why you late are?"
+    ],
+    "why": "In questions, 'are' comes before the subject."
+   },
+   {
+    "ok": "How many students are there?",
+    "bad": [
+     "How much students are there?",
+     "How many student is there?"
+    ],
+    "why": "Use 'how many' with things you can count."
+   },
+   {
+    "ok": "Did you finish the work?",
+    "bad": [
+     "Did you finished the work?",
+     "You did finished the work?"
+    ],
+    "why": "After 'did', use the first form of the verb."
+   }
+  ],
+  "builds": [
+   "How long does the course take",
+   "Who will teach us this evening"
+  ],
+  "talk": {
+   "role": "Farah, a hostel manager",
+   "scene": "You want a room in a hostel near your institute. This time, YOU ask the questions.",
+   "lines": [
+    "Hello, welcome to Green Hostel. What would you like to know?",
+    "Yes, we have rooms. What else do you want to ask me?",
+    "Good question, food is included. Any question about the timings?",
+    "The gate closes at ten. Do you want to ask about the rent?",
+    "All right. Is there anything else you want to know?"
+   ]
+  },
+  "speak": "You are choosing a new phone in a shop. Say the 5 questions you will ask the seller, and why each one matters.",
+  "v": 2
+ },
+ {
+  "id": "x4-2",
+  "words": [
+   {
+    "w": "reply",
+    "m": "an answer",
+    "e": "I am still waiting for his reply."
+   },
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "A polite question always gets a better answer."
+   },
+   {
+    "w": "exact",
+    "m": "correct in every detail",
+    "e": "Tell me the exact time of the train."
+   },
+   {
+    "w": "reason",
+    "m": "why something happens",
+    "e": "Give me one good reason for your absence."
+   },
+   {
+    "w": "guide",
+    "m": "a person who shows you around",
+    "e": "Our guide showed us the old palace."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Which bus goes to Sikar?",
+    "bad": [
+     "Which bus go to Sikar?",
+     "Which bus is go to Sikar?"
+    ],
+    "why": "One bus is singular, so use 'goes'."
+   },
+   {
+    "ok": "Do you know where he lives?",
+    "bad": [
+     "Do you know where does he live?",
+     "Do you know where he live?"
+    ],
+    "why": "In a question inside a question, use normal word order."
+   },
+   {
+    "ok": "Is there a lift in this building?",
+    "bad": [
+     "There is a lift in this building is?",
+     "Is there lift in this building are?"
+    ],
+    "why": "For a yes/no question, start with 'Is there'."
+   }
+  ],
+  "builds": [
+   "Where can I pay the fees",
+   "What should I bring to the exam"
+  ],
+  "talk": {
+   "role": "Mr. Joseph, a travel agent",
+   "scene": "You want to plan a trip to Goa. YOU ask the questions about price, hotel and dates.",
+   "lines": [
+    "Good afternoon. Which trip would you like to ask about?",
+    "Goa is lovely in winter. What do you want to know first?",
+    "The hotel is near the beach. What other questions do you have?",
+    "Breakfast is free. Would you like to ask about the price?",
+    "I can book it today. Do you have a last question for me?"
+   ]
+  },
+  "speak": "Imagine you are a news reporter meeting a farmer. Say the questions you will ask and what you hope to learn.",
+  "v": 2
+ },
+ {
+  "id": "my9vp0fk0",
+  "words": [
+   {
+    "w": "details",
+    "m": "small pieces of information",
+    "e": "Please share the details of the event."
+   },
+   {
+    "w": "option",
+    "m": "a thing that you can choose",
+    "e": "Taking the train is a fast option."
+   },
+   {
+    "w": "doubt",
+    "m": "a feeling of being unsure",
+    "e": "She cleared every doubt before the exam."
+   },
+   {
+    "w": "fee",
+    "m": "money paid for a work",
+    "e": "The library fee is paid every year."
+   },
+   {
+    "w": "timing",
+    "m": "the time when something happens",
+    "e": "What is the timing of your flight?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Why are you leaving early today?",
+    "bad": [
+     "Why you are leaving early today?",
+     "Why you leaving early today?"
+    ],
+    "why": "Put the verb before the subject."
+   },
+   {
+    "ok": "How much does this bottle cost?",
+    "bad": [
+     "How much this bottle costs?",
+     "How much do this bottle cost?"
+    ],
+    "why": "Use 'does' for singular nouns."
+   },
+   {
+    "ok": "Could you explain the plan again?",
+    "bad": [
+     "Could you to explain the plan again?",
+     "Could you explained the plan again?"
+    ],
+    "why": "Use plain verb after 'could'."
+   }
+  ],
+  "builds": [
+   "Where do you usually buy your groceries",
+   "How often do you visit your hometown"
+  ],
+  "talk": {
+   "role": "Rohan, a gym instructor",
+   "scene": "You want to join a fitness centre. Ask Rohan for information.",
+   "lines": [
+    "Welcome! What brings you to our fitness centre today?",
+    "Our basic plan includes all equipment. Do you want to see the main hall?",
+    "We open at six in the morning. Which time suits your schedule best?",
+    "The monthly fee is one thousand rupees. Shall I write your name down?",
+    "Yes, we have personal trainers. Do you have any health problems?"
+   ]
+  },
+  "speak": "You want to rent a flat. Ask the owner 4 questions about the rent and water supply.",
+  "v": 2
+ },
+ {
+  "id": "my9vp0fk1",
+  "words": [
+   {
+    "w": "cost",
+    "m": "the amount of money needed",
+    "e": "The cost of the ticket is high."
+   },
+   {
+    "w": "method",
+    "m": "a way of doing something",
+    "e": "Payment by card is a safe method."
+   },
+   {
+    "w": "length",
+    "m": "how long something is",
+    "e": "The length of the movie is two hours."
+   },
+   {
+    "w": "register",
+    "m": "to put your name on a list",
+    "e": "You must register before taking the test."
+   },
+   {
+    "w": "inquire",
+    "m": "to ask for information",
+    "e": "I called to inquire about the job."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "What time does the bus leave?",
+    "bad": [
+     "What time the bus leaves?",
+     "What time leaves the bus?"
+    ],
+    "why": "Use 'does' before the subject."
+   },
+   {
+    "ok": "Where can I find a doctor?",
+    "bad": [
+     "Where I can find a doctor?",
+     "Where can find I a doctor?"
+    ],
+    "why": "Put 'can' before the subject."
+   },
+   {
+    "ok": "Why did you change your plan?",
+    "bad": [
+     "Why you changed your plan?",
+     "Why you did change your plan?"
+    ],
+    "why": "Use 'did' plus plain verb."
+   }
+  ],
+  "builds": [
+   "How do you travel to your office",
+   "Which newspaper do you read every day"
+  ],
+  "talk": {
+   "role": "Pooja, an admissions officer",
+   "scene": "You are at a computer institute to join a course. Ask Pooja questions.",
+   "lines": [
+    "Hello! Are you here for the graphic design diploma?",
+    "The classes run for six months. Do you want weekday or weekend classes?",
+    "We offer discounts for early payments. Would you like to pay online?",
+    "You will get a certificate after passing. Do you have more questions?",
+    "Our office closes at five. Can you submit your form by then?"
+   ]
+  },
+  "speak": "Imagine you are buying a used bicycle. Ask the owner 4 questions about its condition.",
+  "v": 2
+ },
+ {
+  "id": "my9vp0fk2",
+  "words": [
+   {
+    "w": "advance",
+    "m": "done or paid before time",
+    "e": "You must pay an advance for booking."
+   },
+   {
+    "w": "duration",
+    "m": "the length of time something lasts",
+    "e": "The duration of the test is one hour."
+   },
+   {
+    "w": "address",
+    "m": "the place where someone lives",
+    "e": "Please write your full address here."
+   },
+   {
+    "w": "facility",
+    "m": "a room or equipment provided",
+    "e": "This hotel has a great sports facility."
+   },
+   {
+    "w": "permission",
+    "m": "allowance to do something",
+    "e": "Do you have permission to enter?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Which car do you want to buy?",
+    "bad": [
+     "Which car you want to buy?",
+     "Which car do you wants to buy?"
+    ],
+    "why": "Use 'do' with plural or 'you'."
+   },
+   {
+    "ok": "Do you know the way to the station?",
+    "bad": [
+     "Are you know the way to the station?",
+     "Do you knows the way to the station?"
+    ],
+    "why": "Start direct yes-no questions with 'do'."
+   },
+   {
+    "ok": "How much money do we need?",
+    "bad": [
+     "How much money we need?",
+     "How much money does we need?"
+    ],
+    "why": "Use 'do' for the subject 'we'."
+   }
+  ],
+  "builds": [
+   "What time do you eat your lunch",
+   "How many books did you buy yesterday"
+  ],
+  "talk": {
+   "role": "Suresh, a bank manager",
+   "scene": "You want to open a new savings account. Ask Suresh for details.",
+   "lines": [
+    "Good afternoon! How can I help you with your banking today?",
+    "You need an identity card and proof of residence. Do you have them?",
+    "Our minimum balance is two thousand rupees. Is that suitable for you?",
+    "We issue debit cards within seven days. Would you like internet banking too?",
+    "You can fill the form now. Do you need a pen?"
+   ]
+  },
+  "speak": "You want to join a local library. Ask the librarian 4 questions about rules and fees.",
+  "v": 2
+ },
+ {
+  "id": "my9vp0fk3",
+  "words": [
+   {
+    "w": "advice",
+    "m": "an opinion about what to do",
+    "e": "He gave me useful advice yesterday."
+   },
+   {
+    "w": "proof",
+    "m": "facts that show truth",
+    "e": "Bring your ID as proof of age."
+   },
+   {
+    "w": "validity",
+    "m": "the time a document is good",
+    "e": "What is the validity of this pass?"
+   },
+   {
+    "w": "select",
+    "m": "to choose from a group",
+    "e": "Select the correct answer from the list."
+   },
+   {
+    "w": "obtain",
+    "m": "to get or receive something",
+    "e": "You can obtain a pass at the gate."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "How far is the market from here?",
+    "bad": [
+     "How far the market is from here?",
+     "How far is from here the market?"
+    ],
+    "why": "Place verb before the main noun."
+   },
+   {
+    "ok": "What did the manager say to you?",
+    "bad": [
+     "What the manager said to you?",
+     "What did the manager said to you?"
+    ],
+    "why": "Do not double past tense with 'did'."
+   },
+   {
+    "ok": "Are you coming to the party tonight?",
+    "bad": [
+     "Do you coming to the party tonight?",
+     "Are you come to the party tonight?"
+    ],
+    "why": "Invert subject and 'are' for questions."
+   }
+  ],
+  "builds": [
+   "What kind of music do you listen to",
+   "How did you solve this difficult problem"
+  ],
+  "talk": {
+   "role": "Deepak, a doctor",
+   "scene": "You have a mild headache and visit a clinic. Ask Deepak about your treatment.",
+   "lines": [
+    "Hello! What health trouble are you having today?",
+    "I see. How many days have you had this pain?",
+    "It seems simple. Do you take coffee or tea very often?",
+    "I will write a light medicine. Are you allergic to any pills?",
+    "Take rest for two days. Do you need a medical note for work?"
+   ]
+  },
+  "speak": "You are planning a trip with a friend. Ask your friend 4 questions about the budget and date.",
+  "v": 2
+ },
+ {
+  "id": "my9vp0fk4",
+  "words": [
+   {
+    "w": "notice",
+    "m": "a written warning or statement",
+    "e": "Read the notice on the wall carefully."
+   },
+   {
+    "w": "policy",
+    "m": "a set of official rules",
+    "e": "Our company has a strict safety policy."
+   },
+   {
+    "w": "amount",
+    "m": "a quantity of money or substance",
+    "e": "Pay the full amount at the counter."
+   },
+   {
+    "w": "route",
+    "m": "the way to get somewhere",
+    "e": "Which route is best for the airport?"
+   },
+   {
+    "w": "service",
+    "m": "work done for a customer",
+    "e": "The hotel service was very fast."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Whose umbrella is this on the floor?",
+    "bad": [
+     "Whose umbrella this is on the floor?",
+     "Whose is this umbrella floor on?"
+    ],
+    "why": "Put 'is this' after noun phrase."
+   },
+   {
+    "ok": "What present did you buy for her?",
+    "bad": [
+     "What present you bought for her?",
+     "What present did you bought for her?"
+    ],
+    "why": "Use present form after auxiliary 'did'."
+   },
+   {
+    "ok": "Where does your brother work now?",
+    "bad": [
+     "Where your brother works now?",
+     "Where do your brother work now?"
+    ],
+    "why": "Use 'does' for third person singular."
+   }
+  ],
+  "builds": [
+   "When does the evening bus usually arrive",
+   "Where can I buy some fresh fruits"
+  ],
+  "talk": {
+   "role": "Anil, a car rental clerk",
+   "scene": "You want to hire a car for a day trip. Ask Anil about the process.",
+   "lines": [
+    "Good morning! Looking to rent a car for today?",
+    "We have small hatchbacks and big SUVs. Which type do you prefer?",
+    "The rate is two thousand rupees per day. Will you drive yourself?",
+    "We need your driving licence. Can you show it to me now?",
+    "You must return the car by nine tonight. Is that time okay?"
+   ]
+  },
+  "speak": "You are buying a new phone at a shop. Ask the salesperson 4 questions about warranty and price.",
+  "v": 2
+ },
+ {
+  "id": "x7-4-1",
+  "words": [
+   {
+    "w": "invite",
+    "m": "to ask someone to come",
+    "e": "Whom will you invite to your wedding?"
+   },
+   {
+    "w": "explain",
+    "m": "to make something clear",
+    "e": "Can you explain this rule in easy words?"
+   },
+   {
+    "w": "often",
+    "m": "many times",
+    "e": "How often do you clean your room?"
+   },
+   {
+    "w": "allowed",
+    "m": "permitted to do something",
+    "e": "Are dogs allowed inside this park?"
+   },
+   {
+    "w": "weigh",
+    "m": "to have a certain heaviness",
+    "e": "How much does this bag weigh?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Who told you about this place?",
+    "bad": [
+     "Who did told you about this place?",
+     "Who tell you about this place yesterday?"
+    ],
+    "why": "When 'who' does the action, do not use 'did'."
+   },
+   {
+    "ok": "Is the library open on Sundays?",
+    "bad": [
+     "Does the library open is on Sundays?",
+     "Is the library opens on Sundays?"
+    ],
+    "why": "Use 'is' before the subject with 'open'."
+   },
+   {
+    "ok": "How old is your younger brother?",
+    "bad": [
+     "How old your younger brother is?",
+     "What old is your younger brother?"
+    ],
+    "why": "In a question, 'is' comes before the person."
+   }
+  ],
+  "builds": [
+   "Which train goes to Udaipur at night",
+   "Can I pay the fee next week"
+  ],
+  "talk": {
+   "role": "Ms. Paul, a dance teacher",
+   "scene": "You want to join a dance class. This time, YOU ask the questions.",
+   "lines": [
+    "Welcome to my studio! What do you want to know?",
+    "The class is one hour. Do you want to ask about the days?",
+    "We meet three days a week. What else would you like to know?",
+    "Yes, beginners are welcome. Any question about the fee?",
+    "The first class is free. Is there anything else?"
+   ]
+  },
+  "speak": "You will meet your new teacher tomorrow. Say five questions you will ask and why.",
+  "v": 2
+ },
+ {
+  "id": "x7-4-2",
+  "words": [
+   {
+    "w": "difference",
+    "m": "the way two things are not the same",
+    "e": "What is the difference between these two plans?"
+   },
+   {
+    "w": "spell",
+    "m": "to say the letters of a word",
+    "e": "How do you spell your last name?"
+   },
+   {
+    "w": "borrow",
+    "m": "to take and give back later",
+    "e": "May I borrow your pen for a minute?"
+   },
+   {
+    "w": "mean",
+    "m": "to have a certain idea",
+    "e": "What does this red sign mean?"
+   },
+   {
+    "w": "cancel",
+    "m": "to stop something that was planned",
+    "e": "Can I cancel my ticket and get my money back?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Have you finished your homework yet?",
+    "bad": [
+     "Have you finish your homework yet?",
+     "Did you finished your homework yet?"
+    ],
+    "why": "After 'have you', use the third form."
+   },
+   {
+    "ok": "How did you learn to cook?",
+    "bad": [
+     "How you learned to cook?",
+     "How did you learned to cook?"
+    ],
+    "why": "After 'did', use the first form."
+   },
+   {
+    "ok": "What will happen if I am late?",
+    "bad": [
+     "What will happens if I am late?",
+     "What will happen if I will be late?"
+    ],
+    "why": "Use the plain verb after 'will', and 'am' after 'if'."
+   }
+  ],
+  "builds": [
+   "Who is the owner of this shop",
+   "Where should I keep my wet umbrella"
+  ],
+  "talk": {
+   "role": "Mr. Kabra, a job office worker",
+   "scene": "You want to know about jobs. Ask Mr. Kabra good questions.",
+   "lines": [
+    "Good morning. What kind of job are you looking for?",
+    "There are two jobs in shops. What do you want to know about them?",
+    "The first one is near the station. Any question about the timing?",
+    "The pay is ten thousand. Do you want to ask about holidays?",
+    "You can apply today. What else should I tell you?"
+   ]
+  },
+  "speak": "Your friend bought a new scooter. Ask five questions about it and guess the answers.",
+  "v": 2
+ }
+]

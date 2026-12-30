@@ -1,0 +1,207 @@
+@9
+withdraw|to take money out of a bank|I want to withdraw two thousand rupees.
+queue|a line of waiting people|Please stand in the queue behind that man.
+balance|the money left in an account|My account balance is very low this month.
+stamp|an official mark put on paper|The clerk put a round stamp on my letter.
+photocopy|a copy of a page made by a machine|Bring one photocopy of your Aadhaar card.
+Where do I sign?|Where I do sign?|Where do I signing?|In questions, 'do' comes before the subject.
+I have lost my passbook.|I have lose my passbook.|I has lost my passbook.|Use have + third form: lost.
+Can I pay by card?|Can I pay with by card?|Can I paying by card?|We say 'pay by card'.
+Which counter should I go to|I need a new cheque book today
+Ms. D'Souza, a post office clerk|You want to send a parcel to your brother in Pune.|Next, please. How can I help you?|What is inside the parcel?|Do you want fast delivery or normal delivery?|Have you written the full address with the PIN code?|It will be ninety rupees. How would you like to pay?
+You are helping an older person open a bank account. Explain what to bring and what to do at each counter.
+loan|money you borrow and pay back|He took a loan to buy a tractor.
+form|a paper with blanks to fill|Write your name at the top of the form.
+cash|notes and coins|The shop takes only cash, no cards.
+branch|one local office of a bank|Our nearest branch is on Station Road.
+token|a small slip with a waiting number|My token number is forty, so I must wait.
+I need to update my address.|I need update to my address.|I need to updating my address.|After 'need to', use the plain verb.
+The bank opens at ten.|The bank open at ten.|The bank is opens at ten.|One bank is singular, so add s.
+Please check these papers.|Please check this papers.|Please to check these papers.|Use 'these' for more than one thing.
+Please write the amount in words|My new card has not arrived yet
+Mr. Saxena, an electricity office worker|Your electricity bill is too high this month. Ask him to check it.|Yes, what can I do for you?|Let me see the bill. How much do you usually pay?|Did you use any new machine this month?|Can you show me a photo of the meter?|I will send someone. Which day is good for you?
+Explain how to pay a bill or buy a ticket online. Give clear steps, as if you are helping your parents.
+@10
+crossing|the place where you walk over a road|Wait at the crossing until the light is green.
+turning|a place where one road leaves another|Take the second turning after the school.
+bridge|a road built over water or a railway|The river is deep, so use the bridge.
+distance|how far one place is from another|The distance from here to Delhi is long.
+entrance|the door or gate where you go in|Meet me at the main entrance of the mall.
+Go past the petrol pump.|Go pass the petrol pump.|Go to past of the petrol pump.|'Past' shows movement beyond a place.
+It takes ten minutes on foot.|It takes ten minutes by foots.|It take ten minutes on foot.|We say 'on foot'.
+The shop is between the bank and the school.|The shop is between the bank or the school.|The shop is in between of bank and school.|Use 'between ... and ...'.
+Take the lift to the third floor|Walk past the park and turn right
+Meera, an old friend visiting your area|Meera is at the railway station and wants to reach your home.|I am outside the station! Which way should I go?|Okay, should I take an auto or walk?|I can see a big temple. What next?|Which floor do you live on?|How will I know your building?
+Explain how to go from your classroom to the nearest place for tea or food. Name three things people will see on the way.
+ahead|in front, further on|Keep walking and you will see a red gate ahead.
+behind|at the back of something|The parking area is behind the building, not in front.
+signboard|a board with a name or information|Look for a blue signboard that says City Hospital.
+roundabout|a circle where many roads meet|Drive slowly around the roundabout and take the third road.
+shortcut|a quicker way to a place|This narrow lane is a shortcut to the market.
+Turn right after the bridge.|Turn to right side after the bridge.|Turning right after the bridge.|For directions, use the plain verb: 'Turn right'.
+How far is the station?|How much far is the station?|How far the station is?|Use 'how far' and put 'is' before the subject.
+There is a chemist near my house.|There are a chemist near my house.|There is a chemist near to house my.|Use 'there is' for one thing.
+Keep the river on your left side|You will see a red building
+Suresh, an auto driver new to the city|You are sitting in his auto. Guide him to your office.|Good morning. Where do you want to go?|I am new here. Is it near the main market?|There is a traffic jam. Do you know another way?|Should I turn left or right here?|Is this the gate where I should stop?
+A tourist wants to see three places in your city in one day. Tell them where to start and how to go from place to place.
+@11
+complaint|words saying you are not happy|I want to make a complaint about this fan.
+exchange|to give back and get another|Can I exchange this shirt for a bigger size?
+warranty|a promise to repair for free|The mixer has a two-year warranty.
+delay|when something is late|Sorry for the delay, your food is coming soon.
+manager|the person who runs a shop or team|I would like to speak to the manager.
+The soup is cold.|The soup is colding.|The soup are cold.|Soup is one thing, so use 'is'.
+I ordered this ten days ago.|I have ordered this before ten days.|I ordered this before ten days ago.|For time in the past, say 'ten days ago'.
+This is not what I ordered.|This is not that I ordered.|This not what I ordered.|Use 'what' to mean 'the thing that'.
+I have been waiting for thirty minutes|The screen has a small crack
+Rakesh, a restaurant manager|Your food came late and it was the wrong dish. Complain politely.|Good evening. Is everything all right with your meal?|I am very sorry. What did you order?|How long did you wait for the food?|Would you like a new dish or your money back?|Can I offer you a free dessert?
+The internet in your building stops every evening. Make a polite complaint to the company and ask for a clear date for repair.
+faulty|not working properly|The switch is faulty and gives no light.
+apologise|to say sorry|The driver did not apologise for his mistake.
+scratch|a thin line on a surface|There is a long scratch on the new table.
+service|the help customers get|The food was good, but the service was slow.
+bill|a paper showing what you must pay|Please check the bill, the total is wrong.
+Could you look into this matter?|Could you looking into this matter?|Could you look in to this matter does?|After 'could you', use the plain verb.
+The size does not fit me.|The size do not fit me.|The size is not fit me.|With 'the size', use 'does not'.
+I was charged twice.|I was charge twice.|I am charged two time.|Use was + third form: charged.
+I would like to return this kettle|The new chair broke after two days
+Mr. Pillai, a hotel front desk officer|The AC in your hotel room does not work and the room is noisy.|Good evening. How is your stay with us?|Oh, I am sorry. Since when is it not working?|Is there any other problem in the room?|Would you like to change your room?|Is there anything I can send to your room now?
+A shop gave you old bread. Tell the shopkeeper about the problem in a calm way, and say what you want them to do.
+@12
+lovely|very nice|What a lovely garden you have!
+traffic|cars and buses on the road|The traffic was terrible, so I came late.
+guest|a person invited to an event|Every guest got a small gift at the wedding.
+compliment|kind words about someone|She gave me a compliment about my new shoes.
+weekend|Saturday and Sunday|We are going to Pushkar this weekend.
+Have you been here before?|Did you been here before?|Have you went here before?|Use have + been to ask about visits.
+What do you do for a living?|What you do for living?|What are you do for a living?|This is the polite way to ask about someone's job.
+It is very hot today, isn't it?|It is very hot today, is it not it?|It is very hot today, aren't it?|After 'it is', the short question is 'isn't it?'.
+How long have you lived in Jaipur|That colour looks really nice on you
+Neeraj, a passenger next to you on a train|You are on a five-hour train journey. Start a friendly talk.|Hello, is this seat free?|Thanks. How far are you going?|Nice, do you go there often?|This train is always late! How do you pass the time?|What should I see if I visit your city?
+You are at a friend's party and know nobody. Say how you will start a talk with someone, and what you will ask.
+neighbour|a person living next door|My neighbour has a noisy dog.
+snack|a little food between meals|Let us have a snack before dinner.
+travel|to go from place to place|I travel by metro to save time.
+joke|a funny story|Everybody laughed at his joke.
+outfit|clothes worn together|Your blue outfit is perfect for the party.
+I haven't seen you for a long time.|I didn't see you since long time.|I haven't saw you for a long time.|Use haven't + third form, and 'for' with a length of time.
+Do you come here often?|Are you come here often?|Do you comes here often?|With 'you', use 'do' and the plain verb.
+See you next week.|See you on next week.|See to you next week.|We do not use 'on' before 'next week'.
+The tea at this stall is wonderful|My cousin works near your office
+Mrs. Thomas, a parent waiting outside a school|You are both waiting to pick up children. Keep the conversation going.|It is so hot today, isn't it?|Which class is your child in?|How long have you lived in this area?|Do you know a good park near here?|What are you doing this Sunday?
+Talk for a minute about the weather, traffic and food in your city, as if you are chatting with a visitor.
+@13
+password|a secret word to open an account|Never share your password with anyone.
+download|to bring a file from the internet|I will download the form from the website.
+delete|to remove a file|Please delete the old photos to make space.
+screen|the part of a computer you look at|The screen is black because the power is off.
+print|to put a file on paper|Can you print two pages for me?
+First, turn on the computer.|First, turn on to the computer.|First, turning on the computer.|For steps, use the plain verb: 'turn on'.
+The photo is too big to send.|The photo is too big for send.|The photo is to big to send.|Use too + adjective + to + verb.
+This button opens the menu.|This button open the menu.|This button is opens the menu.|One button is singular, so add s.
+Type your name in the empty box|Press this key to go back
+Mr. Lal, a retired teacher|He wants to send a photo to his son on WhatsApp but does not know how. Help him.|Hello, can you help me with this phone?|Which green picture should I touch?|I can see my son's name. What now?|Where do I find my photos?|It is sent! How will I know he has seen it?
+Explain to a beginner how to make a strong password and why it is important. Give two examples of bad passwords.
+search|to look for something online|You can search for any song by its name.
+charger|a wire that gives power to a phone|My battery is dead and I left my charger at home.
+link|an address you click to open a page|Do not click on a link from a stranger.
+virus|a bad program that harms a computer|A virus damaged all the files on my laptop.
+keyboard|the part with letters to type on|The letter A on my keyboard does not work.
+Do not switch off the printer.|Not switch off the printer.|Do not switching off the printer.|To say no to an action, use 'Do not' + plain verb.
+I have saved the document.|I have save the document.|I has saved the document.|Use have + third form: saved.
+It is easier than before.|It is more easier than before.|It is easy than before.|'Easier' already means 'more easy'.
+Click here to change the colour|Your phone needs more free space
+Kamla Devi, a small tailor shop owner|She wants to take payments by phone. Explain how it works.|People keep asking me for a QR code. What is it?|Is my money safe in this?|How will I know that the money has come?|What if the internet is not working?|What is the first thing I should do today?
+Choose one phone app you use every day. Tell a person who has never used it what it does and how to start.
+@14
+bargain|a good thing at a low price|This jacket for three hundred rupees is a real bargain.
+quality|how good something is|The cloth is cheap, but the quality is poor.
+model|one type of a product|This phone is an older model from last year.
+offer|a special lower price for some days|The buy-one-get-one offer ends tonight.
+packet|a small bag or box of something|Give me one packet of biscuits, please.
+Would you like to try it?|Would you like try it?|Do you would like to try it?|Say 'Would you like to' + verb.
+This one is cheaper than that one.|This one is more cheaper than that one.|This one is cheap than that one.|'Cheaper' already means 'more cheap'.
+How may I help you?|How I may help you?|How may I helps you?|In questions, 'may' comes before the subject.
+This printer comes with a free cable|Please pay at the front counter
+Ms. Kaur, a customer buying a gift|You work in a gift shop. She wants a gift for her mother but has a small budget.|Hello, can you suggest a gift for my mother?|She likes useful things. What do you have?|That is nice, but is there something cheaper?|Can you pack it as a gift?|What if she does not like it?
+You are selling a second-hand bike. Describe it honestly, give its price, and answer one question a buyer may ask.
+stock|things kept in a shop to sell|The blue shirts are finished, but new stock comes on Monday.
+deliver|to bring something to a home|We can deliver the fridge to your house tomorrow.
+size|how big or small something is|These shoes are tight, I need a bigger size.
+brand|the name of the company that makes it|Which brand of toothpaste do you use?
+refuse|to say no|We never refuse to change a broken item.
+We have many colours.|We has many colours.|We are having many colour.|With 'we', use 'have'.
+I am sorry to keep you waiting.|I am sorry to keep you wait.|I am sorry for keep you waiting.|Say 'keep you waiting'.
+It costs five hundred rupees.|It cost of five hundred rupees.|It is costs five hundred rupees.|With 'it', add s: 'costs'.
+You can pay with your phone|I will show you another colour
+Mr. Bedi, an angry customer|You work in a mobile shop. The phone he bought yesterday does not start.|Listen, this phone is dead! What did you sell me?|I charged it all night. What will you do now?|How long will the repair take?|Can you give me another phone until then?|Will I have to pay anything?
+You work in a shop and a customer says, 'It is too costly.' Explain politely why the price is fair and offer one other choice.
+@15
+handshake|holding hands as a greeting|He greeted me with a firm handshake.
+smile|to make a happy face|Look at people and smile when you meet them.
+neat|clean and tidy|Wear a neat shirt to the interview.
+greeting|words you say when you meet|Namaste is a common Indian greeting.
+nod|to move your head to show yes|They nod when they agree with you.
+It is a pleasure to meet you.|It is a pleasure to meeting you.|It is pleasure for meet you.|Say 'a pleasure to' + verb.
+She dresses neatly.|She dresses neat.|She dress neatly.|To describe how someone does something, use -ly.
+Let me introduce my colleague.|Let me to introduce my colleague.|Let me introducing my colleague.|After 'let me', use the plain verb.
+Please stand straight when you speak|I arrived ten minutes before the meeting
+Mr. Arora, your new office neighbour|It is your first morning in a new office. He sits at the next desk.|Good morning! Are you the new team member?|Welcome! Which department are you joining?|Where did you work or study before this?|How did you come to the office today?|Would you like to join us for lunch?
+Imagine you are welcoming a guest to your institute. Greet them, introduce yourself, and tell them about the place.
+charming|very pleasant and easy to like|The host was charming and everyone liked her.
+appearance|the way someone looks|Clean clothes improve your appearance.
+nervous|worried and a little afraid|My hands shake when I am nervous.
+tone|the way your voice sounds|Speak in a friendly tone, not an angry one.
+handle|to take care of a situation|She knows how to handle new people.
+I have heard a lot about you.|I have hear a lot about you.|I am heard a lot about you.|Use have + third form: heard.
+Please have a seat.|Please have seat down.|Please take a sit.|'Have a seat' is the polite way to ask someone to sit.
+He looks smart in that suit.|He looks smartly in that suit.|He look smart in that suit.|After 'looks', use an adjective like 'smart'.
+Look at the person while you talk|My uncle always wears polished shoes
+Mrs. Banerjee, the mother of your close friend|You are visiting your friend's home for the first time.|Come in, come in! You must be my son's friend?|Please sit. How do you two know each other?|What are you studying these days?|Will you have tea or cold water?|What does your family do?
+Talk about a person who made a great first impression on you. What did they do, say and wear?
+@16
+advice|an opinion about what to do|My father gave me good advice about money.
+comfort|to make a sad person feel better|I tried to comfort the crying child.
+silent|making no sound|He was silent for a minute and then spoke.
+upset|sad and worried|She is upset because she failed the test.
+patiently|calmly, without hurry|The doctor listened patiently to every question.
+I am sorry to hear that.|I am sorry to hearing that.|I am sorry for hear that.|Say 'sorry to hear' for bad news.
+How are you feeling now?|How you are feeling now?|How are you feel now?|In questions, 'are' comes before the subject.
+Tell me more about it.|Tell to me more about it.|Say me more about it.|Use 'tell me', without 'to'.
+You can always talk to me|Take a deep breath and sit down
+Ravi, a classmate who failed an exam|Ravi is sad and wants to leave the course. Listen and encourage him.|I failed again. Why is this so hard for me?|I studied, but I forgot everything. Has that happened to you?|My parents will be angry. What should I tell them?|Do you think I should leave the course?|Will you help me study this week?
+A friend tells you they are scared of speaking English. Say what you will ask them and how you will help.
+hug|to hold someone in your arms|She ran to hug her brother at the airport.
+trust|to believe someone is honest|I trust him because he never lies.
+ignore|to pay no notice|Do not ignore your friend when he is sad.
+lonely|sad because you have no company|He feels lonely in the new city.
+cheer|to make someone happier|This song will cheer you up.
+I know how you feel.|I know how do you feel.|I am knowing how you feel.|'Know' is not used in the -ing form.
+You should take some rest.|You should to take some rest.|You should takes some rest.|After 'should', use the plain verb.
+What happened to you?|What did happened to you?|What was happen to you?|When 'what' is the subject, do not use 'did'.
+I am always here to help you|She listened without looking at her phone
+Aunty Sharma, a lonely neighbour|Her children live abroad and she misses them. Listen to her kindly.|Come, sit with me. Do you have some time?|My son did not call this week. Do you think he forgot me?|I cook, but I eat alone. What do you do in the evening?|I want to learn video calling. Is it difficult?|Will you visit me again?
+Talk about the best listener you know. How do they listen, and what can other people learn from them?
+@17
+debate|a talk between two sides|The two teams had a debate about homework.
+opposite|completely different|My brother likes noise, but I am the opposite.
+convince|to make someone believe you|Give me facts if you want to convince me.
+partly|not completely|I partly agree, but I have one doubt.
+calmly|without anger|Say it calmly, do not shout.
+I don't think that is true.|I am not think that is true.|I doesn't think that is true.|With I, use 'don't think'.
+You may be right.|You may right.|You may are right.|After 'may', use 'be'.
+I have a different idea.|I am having different idea.|I has a different idea.|Use 'have' for ideas, not 'am having'.
+There is another way to see this|We can agree on one small thing
+Pooja, a roommate who wants to change the rules|Pooja says nobody should cook in the room. You do not agree. Be polite.|I think we should stop cooking here. What do you say?|The smell gives me a headache. Do you understand?|Outside food is easy. Why do you want to cook?|What if we cook only on Sundays?|So what rule should we write down?
+'Homework should be stopped in schools.' Say if you agree or not. Give two reasons and respect the other side.
+argue|to speak angrily because you disagree|My neighbours argue about parking every night.
+solve|to find an answer to a problem|We can solve this problem together.
+fair|treating everyone equally|It is not fair if only one person cleans.
+doubt|a feeling of not being sure|I have a doubt about the last answer.
+accept|to say yes to something|He did not accept my idea at first.
+That is a good point.|That is good a point.|That are a good point.|'A' comes before the adjective: 'a good point'.
+I agree up to a point.|I am agree up to a point.|I agree upto the point of.|'Agree' is a verb, so do not add 'am'.
+Let us talk about it tomorrow.|Let us to talk about it tomorrow.|Let us talking about it tomorrow.|After 'let us', use the plain verb.
+I understand why you feel that way|Your plan is good but too expensive
+Mr. Chauhan, your uncle|He says you should take a government job, but you want to work in a private company.|So, when will you apply for a government job?|A private job is not safe. Don't you worry about that?|What will you do if the company closes?|Who told you to think like this?|Will you at least try one exam for me?
+'People should not use phones during meals.' Give your opinion, one reason, and one point from the other side.

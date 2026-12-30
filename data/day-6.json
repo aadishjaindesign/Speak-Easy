@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x6-1",
+  "words": [
+   {
+    "w": "visited",
+    "m": "went to see a place or person",
+    "e": "We visited my grandmother in Ajmer last Sunday."
+   },
+   {
+    "w": "forgot",
+    "m": "did not remember",
+    "e": "I forgot my umbrella on the bus."
+   },
+   {
+    "w": "repaired",
+    "m": "fixed something broken",
+    "e": "The mechanic repaired my bike in one hour."
+   },
+   {
+    "w": "crowd",
+    "m": "many people in one place",
+    "e": "There was a big crowd outside the stadium."
+   },
+   {
+    "w": "luckily",
+    "m": "by good chance",
+    "e": "I fell off my cycle, but luckily I was not hurt."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I bought a new bag last week.",
+    "bad": [
+     "I buyed a new bag last week.",
+     "I have buy a new bag last week."
+    ],
+    "why": "The past of 'buy' is 'bought'."
+   },
+   {
+    "ok": "He was not at home last night.",
+    "bad": [
+     "He were not at home last night.",
+     "He did not at home last night."
+    ],
+    "why": "With he, use 'was' for the past."
+   },
+   {
+    "ok": "Did you see the match?",
+    "bad": [
+     "Did you saw the match?",
+     "You saw did the match?"
+    ],
+    "why": "After 'did', use 'see', not 'saw'."
+   }
+  ],
+  "builds": [
+   "My father cooked dinner for us yesterday",
+   "I lost my keys on the way home"
+  ],
+  "talk": {
+   "role": "Officer Rathore, a policeman",
+   "scene": "You lost your bag at the bus stand yesterday. Tell the officer what happened.",
+   "lines": [
+    "Please sit down. What did you lose?",
+    "I see. Where did you last see your bag?",
+    "What time was it, and who was with you?",
+    "What things were inside the bag?",
+    "Thank you. What did you do after you lost it?"
+   ]
+  },
+  "speak": "Tell the story of a journey that went wrong. Where were you going, what happened, and how did you reach?",
+  "v": 2
+ },
+ {
+  "id": "x6-2",
+  "words": [
+   {
+    "w": "borrowed",
+    "m": "took something to give back later",
+    "e": "I borrowed two books from the library yesterday."
+   },
+   {
+    "w": "broke",
+    "m": "damaged into pieces",
+    "e": "The glass fell down and broke."
+   },
+   {
+    "w": "midnight",
+    "m": "twelve o'clock at night",
+    "e": "The train arrived at midnight, so the city was asleep."
+   },
+   {
+    "w": "injured",
+    "m": "hurt in the body",
+    "e": "Two players were injured in the match."
+   },
+   {
+    "w": "relieved",
+    "m": "happy that a worry is over",
+    "e": "I was relieved when I found my phone."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "They came home at nine.",
+    "bad": [
+     "They comed home at nine.",
+     "They was come home at nine."
+    ],
+    "why": "The past of 'come' is 'came'."
+   },
+   {
+    "ok": "I was sleeping when you called.",
+    "bad": [
+     "I was sleep when you called.",
+     "I am sleeping when you called."
+    ],
+    "why": "Use was + -ing for an action in progress in the past."
+   },
+   {
+    "ok": "She did not eat anything.",
+    "bad": [
+     "She did not ate anything.",
+     "She not ate anything."
+    ],
+    "why": "After 'did not', use the first form 'eat'."
+   }
+  ],
+  "builds": [
+   "We missed the last bus from the station",
+   "The rain stopped before the match started"
+  ],
+  "talk": {
+   "role": "Bua ji, an aunt who loves family news",
+   "scene": "Your aunt missed your cousin's birthday party last night. Tell her everything.",
+   "lines": [
+    "I could not come last night. How was the party?",
+    "Lovely! Who came to the house?",
+    "What did you all eat?",
+    "Did anything funny happen?",
+    "What did you do after the guests left?"
+   ]
+  },
+  "speak": "Talk about your last birthday or a festival. Where were you, who was there, and what was the best moment?",
+  "v": 2
+ },
+ {
+  "id": "x5-6-1",
+  "words": [
+   {
+    "w": "missed",
+    "m": "was too late for something",
+    "e": "I missed the last bus and walked home."
+   },
+   {
+    "w": "yesterday",
+    "m": "the day before today",
+    "e": "It rained all day yesterday, but today is sunny."
+   },
+   {
+    "w": "shouted",
+    "m": "spoke very loudly",
+    "e": "The coach shouted at the players from far away."
+   },
+   {
+    "w": "slipped",
+    "m": "fell on a smooth or wet surface",
+    "e": "He slipped on the wet floor."
+   },
+   {
+    "w": "arrived",
+    "m": "reached a place",
+    "e": "Our guests arrived at the station by train."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "She did not come to class yesterday.",
+    "bad": [
+     "She did not came to class yesterday.",
+     "She was not come to class yesterday."
+    ],
+    "why": "After 'did not', use the first form of the verb."
+   },
+   {
+    "ok": "We ate dinner at a small hotel.",
+    "bad": [
+     "We eated dinner at a small hotel.",
+     "We did ate dinner at a small hotel."
+    ],
+    "why": "The past of 'eat' is 'ate'."
+   },
+   {
+    "ok": "Where did you go last Sunday?",
+    "bad": [
+     "Where did you went last Sunday?",
+     "Where you went last Sunday?"
+    ],
+    "why": "Ask about the past with 'did' and the first form."
+   }
+  ],
+  "builds": [
+   "I lost my phone on the bus",
+   "My father bought a new scooter"
+  ],
+  "talk": {
+   "role": "Imran, a friend you meet after a holiday",
+   "scene": "Imran wants to know about your last holiday. Tell the story in the past tense.",
+   "lines": [
+    "Hey, you are back! Where did you go?",
+    "Nice! Who went with you?",
+    "What did you do there on the first day?",
+    "Did anything funny or strange happen?",
+    "What did you like the most?"
+   ]
+  },
+  "speak": "Tell the story of a day when everything went wrong. Say what happened first, next and at the end.",
+  "v": 2
+ },
+ {
+  "id": "x5-6-2",
+  "words": [
+   {
+    "w": "waited",
+    "m": "stayed until something happened",
+    "e": "We waited two hours for the doctor."
+   },
+   {
+    "w": "noticed",
+    "m": "saw something for the first time",
+    "e": "I noticed a small hole in my shirt."
+   },
+   {
+    "w": "decided",
+    "m": "made a choice",
+    "e": "After a long talk, they decided to sell the car."
+   },
+   {
+    "w": "returned",
+    "m": "came back",
+    "e": "My uncle returned from Dubai last month."
+   },
+   {
+    "w": "laughed",
+    "m": "made a happy sound",
+    "e": "Everyone laughed at his funny joke."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "They were waiting outside the school gate.",
+    "bad": [
+     "They was waiting outside the school gate.",
+     "They were wait outside the school gate."
+    ],
+    "why": "Use 'were' with 'they', and add 'ing' to the verb."
+   },
+   {
+    "ok": "He taught me how to swim.",
+    "bad": [
+     "He teached me how to swim.",
+     "He was taught me how to swim."
+    ],
+    "why": "The past of 'teach' is 'taught'."
+   },
+   {
+    "ok": "I saw her at the market.",
+    "bad": [
+     "I seen her at the market.",
+     "I did saw her at the market."
+    ],
+    "why": "The past of 'see' is 'saw'."
+   }
+  ],
+  "builds": [
+   "The dog followed me to my house",
+   "She found some money under the table"
+  ],
+  "talk": {
+   "role": "Dolly, your cousin on a phone call",
+   "scene": "Dolly could not come to a family wedding. Tell her what happened there.",
+   "lines": [
+    "I am so sad that I missed the wedding! How was it?",
+    "Who did you meet there?",
+    "What did you wear?",
+    "How was the food?",
+    "What was the funniest moment?"
+   ]
+  },
+  "speak": "Talk about your last birthday. Say who came, what you ate and how you felt.",
+  "v": 2
+ },
+ {
+  "id": "x5-6-3",
+  "words": [
+   {
+    "w": "stole",
+    "m": "took something that belongs to another person",
+    "e": "A monkey stole a banana from my bag."
+   },
+   {
+    "w": "fixed",
+    "m": "made something work again",
+    "e": "The plumber fixed our leaking tap."
+   },
+   {
+    "w": "climbed",
+    "m": "went up something high",
+    "e": "The boys climbed the hill before sunrise."
+   },
+   {
+    "w": "offered",
+    "m": "asked if someone wanted something",
+    "e": "The old man offered us tea and biscuits."
+   },
+   {
+    "w": "woke",
+    "m": "stopped sleeping",
+    "e": "I woke at four because of the loud thunder."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I was sleeping when you called me.",
+    "bad": [
+     "I was sleep when you called me.",
+     "I sleeping when you called me."
+    ],
+    "why": "Use 'was' with the 'ing' form for an action that was going on."
+   },
+   {
+    "ok": "We went to Udaipur by train.",
+    "bad": [
+     "We goed to Udaipur by train.",
+     "We did went to Udaipur by train."
+    ],
+    "why": "The past of 'go' is 'went'."
+   },
+   {
+    "ok": "Did she tell you the truth?",
+    "bad": [
+     "Did she told you the truth?",
+     "Did she tells you the truth?"
+    ],
+    "why": "After 'did', use the first form of the verb."
+   }
+  ],
+  "builds": [
+   "My brother forgot his wallet at home",
+   "We watched an old film last night"
+  ],
+  "talk": {
+   "role": "Mr. Solanki, a shopkeeper near your house",
+   "scene": "Yesterday there was a power cut in your area. Mr. Solanki asks what you did.",
+   "lines": [
+    "What a long power cut yesterday! Where were you at that time?",
+    "How long did you wait for the light?",
+    "What did you do in the dark?",
+    "Did you have any problem with food or water?",
+    "What did you do when the light came back?"
+   ]
+  },
+  "speak": "Describe something kind that a person did for you. Say when it happened and how you felt.",
+  "v": 2
+ },
+ {
+  "id": "x7-6-1",
+  "words": [
+   {
+    "w": "bought",
+    "m": "got something by paying",
+    "e": "I bought a new pen for five rupees."
+   },
+   {
+    "w": "caught",
+    "m": "got hold of something that was moving",
+    "e": "He caught the ball with one hand."
+   },
+   {
+    "w": "hurried",
+    "m": "moved very fast",
+    "e": "We hurried to the station because we were late."
+   },
+   {
+    "w": "knocked",
+    "m": "hit a door to call someone",
+    "e": "Somebody knocked on our door at night."
+   },
+   {
+    "w": "dropped",
+    "m": "let something fall",
+    "e": "She dropped the plate and it broke."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "It was raining when we left home.",
+    "bad": [
+     "It was rain when we left home.",
+     "It is raining when we left home."
+    ],
+    "why": "Use 'was raining' for a past action that was going on."
+   },
+   {
+    "ok": "My father drove us to the airport.",
+    "bad": [
+     "My father drived us to the airport.",
+     "My father was drove us to the airport."
+    ],
+    "why": "The past of 'drive' is 'drove'."
+   },
+   {
+    "ok": "I had no money in my pocket.",
+    "bad": [
+     "I have no money in my pocket yesterday.",
+     "I had not money in my pocket."
+    ],
+    "why": "The past of 'have' is 'had'."
+   }
+  ],
+  "builds": [
+   "The dog ate my lunch yesterday",
+   "We took a photo with the singer"
+  ],
+  "talk": {
+   "role": "Nurse Mary, a nurse at a hospital",
+   "scene": "You fell from your bicycle. Tell Nurse Mary what happened.",
+   "lines": [
+    "Oh, your knee is bleeding! What happened?",
+    "Where did you fall?",
+    "Was anyone with you?",
+    "What did you do after you fell?",
+    "Did you hurt any other part?"
+   ]
+  },
+  "speak": "Tell a story about the first time you travelled alone. How did you feel?",
+  "v": 2
+ },
+ {
+  "id": "x7-6-2",
+  "words": [
+   {
+    "w": "opened",
+    "m": "moved a door so that it was not shut",
+    "e": "I opened the window because it was hot."
+   },
+   {
+    "w": "found",
+    "m": "discovered something that was lost",
+    "e": "She found her ring under the bed."
+   },
+   {
+    "w": "helped",
+    "m": "made work easier for someone",
+    "e": "A stranger helped me to push the car."
+   },
+   {
+    "w": "stopped",
+    "m": "did not move any more",
+    "e": "The rain stopped after one hour."
+   },
+   {
+    "w": "cried",
+    "m": "had tears in the eyes",
+    "e": "The baby cried until his mother came."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "We were happy to see him again.",
+    "bad": [
+     "We was happy to see him again.",
+     "We were happy to saw him again."
+    ],
+    "why": "Use 'were' with 'we', and the plain verb after 'to'."
+   },
+   {
+    "ok": "He put the keys on the table.",
+    "bad": [
+     "He putted the keys on the table.",
+     "He was put the keys on the table."
+    ],
+    "why": "The past of 'put' is also 'put'."
+   },
+   {
+    "ok": "They left before the film ended.",
+    "bad": [
+     "They leaved before the film ended.",
+     "They did left before the film ended."
+    ],
+    "why": "The past of 'leave' is 'left'."
+   }
+  ],
+  "builds": [
+   "My friend waited outside for me",
+   "We heard a strange sound last night"
+  ],
+  "talk": {
+   "role": "Rinku, a friend who missed class",
+   "scene": "Rinku was ill yesterday. Tell Rinku everything about the class.",
+   "lines": [
+    "I was ill yesterday. What did you do in class?",
+    "What did the teacher say about the test?",
+    "Did anyone ask about me?",
+    "What was the most interesting part?",
+    "Did the teacher give any homework?"
+   ]
+  },
+  "speak": "Tell a story about a gift you received. Who gave it, when, and why was it special?",
+  "v": 2
+ },
+ {
+  "id": "x7-6-3",
+  "words": [
+   {
+    "w": "painted",
+    "m": "put colour on something",
+    "e": "We painted our house blue last summer."
+   },
+   {
+    "w": "invited",
+    "m": "asked someone to come",
+    "e": "They invited two hundred people to the party."
+   },
+   {
+    "w": "travelled",
+    "m": "went from one place to another",
+    "e": "My uncle travelled to Nepal by bus."
+   },
+   {
+    "w": "burnt",
+    "m": "damaged by fire or heat",
+    "e": "The roti was burnt, but I ate it."
+   },
+   {
+    "w": "won",
+    "m": "came first in a game",
+    "e": "Our school won the match by two goals."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Where were you at nine last night?",
+    "bad": [
+     "Where was you at nine last night?",
+     "Where you were at nine last night?"
+    ],
+    "why": "Use 'were' before 'you' in a past question."
+   },
+   {
+    "ok": "She made tea for all of us.",
+    "bad": [
+     "She maked tea for all of us.",
+     "She did made tea for all of us."
+    ],
+    "why": "The past of 'make' is 'made'."
+   },
+   {
+    "ok": "I was not at home on Monday.",
+    "bad": [
+     "I were not at home on Monday.",
+     "I did not at home on Monday."
+    ],
+    "why": "Use 'was not' with 'I'."
+   }
+  ],
+  "builds": [
+   "Our team lost the final match",
+   "The children slept in the car"
+  ],
+  "talk": {
+   "role": "Mr. Bakshi, a train ticket checker",
+   "scene": "You lost your ticket on the train. Explain what happened.",
+   "lines": [
+    "Ticket, please. You cannot find it? What happened?",
+    "When did you last see it?",
+    "Where did you buy it?",
+    "Did anyone sit next to you?",
+    "Do you have a message on your phone about the ticket?"
+   ]
+  },
+  "speak": "Tell the story of a day when you helped someone. What did you do and what happened after that?",
+  "v": 2
+ },
+ {
+  "id": "x7-6-4",
+  "words": [
+   {
+    "w": "chased",
+    "m": "ran after someone",
+    "e": "Two dogs chased the cat up a tree."
+   },
+   {
+    "w": "fainted",
+    "m": "fell down and did not know anything",
+    "e": "The boy fainted because of the strong sun."
+   },
+   {
+    "w": "wrote",
+    "m": "put words on paper",
+    "e": "I wrote a letter to my grandmother."
+   },
+   {
+    "w": "shared",
+    "m": "gave a part to others",
+    "e": "We shared one pizza between four people."
+   },
+   {
+    "w": "escaped",
+    "m": "got away from danger",
+    "e": "The parrot escaped from its cage."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "The police came after one hour.",
+    "bad": [
+     "The police comed after one hour.",
+     "The police was came after one hour."
+    ],
+    "why": "The past of 'come' is 'came'."
+   },
+   {
+    "ok": "I thought the shop was closed.",
+    "bad": [
+     "I thinked the shop was closed.",
+     "I thought the shop is close yesterday."
+    ],
+    "why": "The past of 'think' is 'thought'."
+   },
+   {
+    "ok": "Nobody told me about the change.",
+    "bad": [
+     "Nobody telled me about the change.",
+     "Nobody did told me about the change."
+    ],
+    "why": "The past of 'tell' is 'told'."
+   }
+  ],
+  "builds": [
+   "The lights went out during dinner",
+   "My sister cut her long hair yesterday"
+  ],
+  "talk": {
+   "role": "Sweety, a cousin who loves mystery stories",
+   "scene": "A strange thing happened at your home last night. Tell Sweety.",
+   "lines": [
+    "You sound excited! What happened last night?",
+    "What time was it?",
+    "Who else was awake?",
+    "What did you do then?",
+    "So what was it in the end?"
+   ]
+  },
+  "speak": "Describe your last school day. What did you do, say and feel?",
+  "v": 2
+ }
+]

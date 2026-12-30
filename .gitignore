@@ -1,0 +1,9 @@
+node_modules
+.next
+.env*
+!.env.example
+.voice-model
+data/voice
+speak-easy-backup-*.json
+*.tmp
+*.part

@@ -1,0 +1,732 @@
+[
+ {
+  "id": "my9q7q0y0",
+  "words": [
+   {
+    "w": "seldom",
+    "m": "not very often",
+    "e": "He seldom drinks tea late in the evening."
+   },
+   {
+    "w": "nap",
+    "m": "a short sleep during daytime",
+    "e": "Grandfather likes to take a brief afternoon nap."
+   },
+   {
+    "w": "prepare",
+    "m": "make something ready for use",
+    "e": "I prepare fresh breakfast for my family every morning."
+   },
+   {
+    "w": "relax",
+    "m": "rest and stop feeling tired",
+    "e": "They relax by listening to gentle music at night."
+   },
+   {
+    "w": "chores",
+    "m": "small everyday jobs at home",
+    "e": "My sister helps me complete the household chores."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "She wakes up at six o'clock every morning.",
+    "bad": [
+     "She wake up at six o'clock every morning.",
+     "She is wake up at six o'clock every morning."
+    ],
+    "why": "Use singular verbs ending in s with she."
+   },
+   {
+    "ok": "Do you brush your teeth before breakfast?",
+    "bad": [
+     "Are you brush your teeth before breakfast?",
+     "Does you brush your teeth before breakfast?"
+    ],
+    "why": "Use 'do' for questions with 'you'."
+   },
+   {
+    "ok": "My father reads the newspaper in the morning.",
+    "bad": [
+     "My father read the newspaper in the morning.",
+     "My father reading the newspaper in the morning."
+    ],
+    "why": "Present habits need a simple present tense verb."
+   }
+  ],
+  "builds": [
+   "I pack my lunchbox before leaving home",
+   "She leaves for her office on time"
+  ],
+  "talk": {
+   "role": "Priya, your friendly neighbour",
+   "scene": "Priya sees you in the building corridor and asks about your daily timetable.",
+   "lines": [
+    "Good morning! Do you leave for office very early?",
+    "That is good! How do you travel every day?",
+    "Do you get time to cook your meals?",
+    "What do you usually do in the evening?",
+    "What time do you turn off the lights?"
+   ]
+  },
+  "speak": "Talk about your morning habits. Mention your waking time, breakfast, and mode of travel.",
+  "v": 2
+ },
+ {
+  "id": "my9q7q0y1",
+  "words": [
+   {
+    "w": "alarm",
+    "m": "a device that makes a loud sound",
+    "e": "My alarm ringing at five am wakes me up."
+   },
+   {
+    "w": "tiffin",
+    "m": "a light meal packed for work",
+    "e": "Mother packs a healthy tiffin for my office lunch."
+   },
+   {
+    "w": "depart",
+    "m": "leave a place to go somewhere",
+    "e": "Buses depart from this station every ten minutes."
+   },
+   {
+    "w": "finish",
+    "m": "come to the end of a task",
+    "e": "I finish my remaining office tasks by six pm."
+   },
+   {
+    "w": "asleep",
+    "m": "in a state of rest sleeping",
+    "e": "The tired baby fell asleep during the car ride."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I clean my room on Sunday mornings.",
+    "bad": [
+     "I cleans my room on Sunday mornings.",
+     "I am clean my room on Sunday mornings."
+    ],
+    "why": "Do not add s to verbs after 'I'."
+   },
+   {
+    "ok": "He takes a shower right after exercise.",
+    "bad": [
+     "He take a shower right after exercise.",
+     "He taking a shower right after exercise."
+    ],
+    "why": "Third-person singular subjects take verbs with s."
+   },
+   {
+    "ok": "They do not drink coffee at night.",
+    "bad": [
+     "They does not drink coffee at night.",
+     "They not drink coffee at night."
+    ],
+    "why": "Use 'do not' for negative statements with 'they'."
+   }
+  ],
+  "builds": [
+   "He finishes his homework after dinner time",
+   "My mother drinks warm water every morning"
+  ],
+  "talk": {
+   "role": "Amit, your new office colleague",
+   "scene": "Amit sits next to you at lunch and asks about your work routine.",
+   "lines": [
+    "Hello! Do you start work early every day?",
+    "Where do you usually have your lunch?",
+    "Do you take any tea breaks during work?",
+    "At what hour do you stop working?",
+    "Do you go straight home after office hours?"
+   ]
+  },
+  "speak": "Describe your evening routine from the time you return home until bedtime.",
+  "v": 2
+ },
+ {
+  "id": "my9q7q0y2",
+  "words": [
+   {
+    "w": "dawn",
+    "m": "the first light of the morning",
+    "e": "Joggers like to run in the park at dawn."
+   },
+   {
+    "w": "bathe",
+    "m": "wash oneself with water",
+    "e": "Children bathe before putting on their clean clothes."
+   },
+   {
+    "w": "rarely",
+    "m": "not happening very often",
+    "e": "My uncle rarely eats fast food from outside."
+   },
+   {
+    "w": "shift",
+    "m": "a set period of work time",
+    "e": "Her night shift at the hospital ends at sunrise."
+   },
+   {
+    "w": "dinner",
+    "m": "the main evening meal",
+    "e": "Our family sits together for dinner at eight."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Does Ramesh drive to work every day?",
+    "bad": [
+     "Is Ramesh drive to work every day?",
+     "Do Ramesh drive to work every day?"
+    ],
+    "why": "Use 'does' to ask about a single person."
+   },
+   {
+    "ok": "I do not catch the bus at seven.",
+    "bad": [
+     "I does not catch the bus at seven.",
+     "I not catch the bus at seven."
+    ],
+    "why": "Use 'do not' for 'I'."
+   },
+   {
+    "ok": "She helps her mother in the kitchen.",
+    "bad": [
+     "She help her mother in the kitchen.",
+     "She is help her mother in the kitchen."
+    ],
+    "why": "Singular subject 'she' needs a verb with s."
+   }
+  ],
+  "builds": [
+   "She buys hot milk from the shop",
+   "We catch the morning train to college"
+  ],
+  "talk": {
+   "role": "Suresh, a gym trainer",
+   "scene": "Suresh is making a fitness plan for you and needs to know your daily schedule.",
+   "lines": [
+    "Welcome! What time do you wake up daily?",
+    "Do you eat breakfast before coming here?",
+    "How many hours do you sit at work?",
+    "When do you usually eat your dinner?",
+    "How many hours do you sleep every night?"
+   ]
+  },
+  "speak": "Explain what you do during your afternoon hours, including lunch and work or study.",
+  "v": 2
+ },
+ {
+  "id": "my9q7q0y3",
+  "words": [
+   {
+    "w": "sunrise",
+    "m": "the daily appearance of the sun",
+    "e": "The morning sky looks red during sunrise."
+   },
+   {
+    "w": "breakfast",
+    "m": "the first meal of the day",
+    "e": "We eat warm oats for breakfast every day."
+   },
+   {
+    "w": "stretch",
+    "m": "extend body parts to relax muscles",
+    "e": "I stretch my arms after waking up."
+   },
+   {
+    "w": "midnight",
+    "m": "twelve o'clock in the middle night",
+    "e": "The streets become very quiet after midnight."
+   },
+   {
+    "w": "unwind",
+    "m": "stop worrying and start relaxing",
+    "e": "A warm bath helps me unwind after work."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My parents go for a walk together.",
+    "bad": [
+     "My parents goes for a walk together.",
+     "My parents is go for a walk together."
+    ],
+    "why": "Plural nouns take plural verbs without s."
+   },
+   {
+    "ok": "She does not buy snacks from outside.",
+    "bad": [
+     "She do not buy snacks from outside.",
+     "She not buy snacks from outside."
+    ],
+    "why": "Use 'does not' for negative sentences with she."
+   },
+   {
+    "ok": "I study English for one hour daily.",
+    "bad": [
+     "I studies English for one hour daily.",
+     "I am study English for one hour daily."
+    ],
+    "why": "Use the plain verb form with 'I'."
+   }
+  ],
+  "builds": [
+   "I drink tea without sugar every morning",
+   "She walks her dog in the park"
+  ],
+  "talk": {
+   "role": "Anita, a college friend",
+   "scene": "Anita meets you at a cafe and asks how your daily life is going.",
+   "lines": [
+    "Hey! How is your new daily routine?",
+    "Do you find time to study every day?",
+    "What do you usually eat for lunch?",
+    "How do you spend your evening time?",
+    "Do you stay awake late at night?"
+   ]
+  },
+  "speak": "Describe your ideal daily routine if you have a full day of free time.",
+  "v": 2
+ },
+ {
+  "id": "my9q7q0y4",
+  "words": [
+   {
+    "w": "overnight",
+    "m": "during or throughout the night",
+    "e": "Do not leave your mobile phone charging overnight."
+   },
+   {
+    "w": "lunchtime",
+    "m": "the hour when middle meal eaten",
+    "e": "Colleagues gather in the canteen at lunchtime."
+   },
+   {
+    "w": "scrub",
+    "m": "rub hard to clean something",
+    "e": "I scrub dirty kitchen dishes after eating dinner."
+   },
+   {
+    "w": "sunset",
+    "m": "the time when sun disappears evening",
+    "e": "The sky changes color during the sunset."
+   },
+   {
+    "w": "always",
+    "m": "at all times without exception",
+    "e": "She always drinks water right after waking up."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "He speaks to his mother every evening.",
+    "bad": [
+     "He speak to his mother every evening.",
+     "He is speak to his mother every evening."
+    ],
+    "why": "Singular subject 'he' requires a verb ending in s."
+   },
+   {
+    "ok": "Do they live near your house?",
+    "bad": [
+     "Does they live near your house?",
+     "Are they live near your house?"
+    ],
+    "why": "Use 'do' with plural subject 'they'."
+   },
+   {
+    "ok": "I do not use my laptop at home.",
+    "bad": [
+     "I does not use my laptop at home.",
+     "I not use my laptop at home."
+    ],
+    "why": "Use 'do not' with the subject 'I'."
+   }
+  ],
+  "builds": [
+   "She brushes her teeth twice every day",
+   "We eat hot soup on cold evenings"
+  ],
+  "talk": {
+   "role": "Deepak, a doctor",
+   "scene": "Dr Deepak asks about your daily lifestyle during a routine check-up.",
+   "lines": [
+    "Good morning! What time do you wake up?",
+    "Do you have a healthy breakfast daily?",
+    "How many hours do you work continuously?",
+    "Do you get time for physical exercise?",
+    "What time do you usually fall asleep?"
+   ]
+  },
+  "speak": "Describe the things you do to prepare for sleep at the end of your day.",
+  "v": 2
+ },
+ {
+  "id": "my9vk3d30",
+  "words": [
+   {
+    "w": "stroll",
+    "m": "a slow and easy walk",
+    "e": "Grandfather takes an evening stroll in the garden."
+   },
+   {
+    "w": "errands",
+    "m": "short trips to do small jobs",
+    "e": "I run household errands every Saturday morning."
+   },
+   {
+    "w": "pack",
+    "m": "put items into a container",
+    "e": "Please pack two notebooks in your schoolbag."
+   },
+   {
+    "w": "commence",
+    "m": "start or begin an activity",
+    "e": "Our morning office meetings commence at ten sharp."
+   },
+   {
+    "w": "snack",
+    "m": "a small portion of food",
+    "e": "He eats a healthy snack between lessons."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "She drinks tea every morning before breakfast.",
+    "bad": [
+     "She drink tea every morning before breakfast.",
+     "She is drink tea every morning before breakfast."
+    ],
+    "why": "With she, use drinks in simple present."
+   },
+   {
+    "ok": "They catch the metro train at seven o'clock.",
+    "bad": [
+     "They catches the metro train at seven o'clock.",
+     "They are catch the metro train at seven o'clock."
+    ],
+    "why": "Use catch with they, not catches."
+   },
+   {
+    "ok": "I do not read the newspaper daily.",
+    "bad": [
+     "I does not read the newspaper daily.",
+     "I am not read the newspaper daily."
+    ],
+    "why": "Use do not with I."
+   }
+  ],
+  "builds": [
+   "My sister drinks warm water every morning",
+   "Father leaves for his office before eight"
+  ],
+  "talk": {
+   "role": "Meena, your elder aunt",
+   "scene": "Your aunt visits your home and asks about your daily schedule.",
+   "lines": [
+    "Beta, what time do you leave your bed?",
+    "Do you drink tea or coffee first?",
+    "How do you spend your afternoon hours?",
+    "At what time do you return home?",
+    "Do you read any books before bed?"
+   ]
+  },
+  "speak": "Describe your full morning routine from the moment you wake up until you leave home. Use first, then, and after that.",
+  "v": 2
+ },
+ {
+  "id": "my9vk3d31",
+  "words": [
+   {
+    "w": "brisk",
+    "m": "quick and energetic movement",
+    "e": "We go for a brisk walk around the park."
+   },
+   {
+    "w": "fetch",
+    "m": "go and bring something back",
+    "e": "Children fetch fresh water from the municipal tap."
+   },
+   {
+    "w": "grind",
+    "m": "crush things into tiny powder",
+    "e": "She will grind dried spices for the curry."
+   },
+   {
+    "w": "reheat",
+    "m": "make cold food warm again",
+    "e": "I reheat the leftover rice in a pan."
+   },
+   {
+    "w": "leave",
+    "m": "go away from a place",
+    "e": "Office workers leave their desks around six evening."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "He brushes his teeth twice every day.",
+    "bad": [
+     "He brush his teeth twice every day.",
+     "He is brush his teeth twice every day."
+    ],
+    "why": "Add es to brush with he."
+   },
+   {
+    "ok": "My mother prepares delicious lunch for everyone.",
+    "bad": [
+     "My mother prepare delicious lunch for everyone.",
+     "My mother is prepare delicious lunch for everyone."
+    ],
+    "why": "Use prepares with a singular subject."
+   },
+   {
+    "ok": "Do you exercise in the morning hours?",
+    "bad": [
+     "Does you exercise in the morning hours?",
+     "Are you exercise in the morning hours?"
+    ],
+    "why": "Use do when asking questions with you."
+   }
+  ],
+  "builds": [
+   "The children wash their hands before meals",
+   "Mother packs two stainless steel lunch boxes"
+  ],
+  "talk": {
+   "role": "Vikram, your new study partner",
+   "scene": "Your college partner wants to know your study and study habits.",
+   "lines": [
+    "Hello, what time do you reach the library?",
+    "How many hours do you read every afternoon?",
+    "Where do you sit during study breaks?",
+    "Do you revise your notes every single evening?",
+    "When do you shut your study books?"
+   ]
+  },
+  "speak": "Explain how you manage your study hours and breaks during an ordinary weekday.",
+  "v": 2
+ },
+ {
+  "id": "my9vk3d32",
+  "words": [
+   {
+    "w": "boil",
+    "m": "heat liquid until it bubbles",
+    "e": "She must boil the drinking water first."
+   },
+   {
+    "w": "rinse",
+    "m": "wash quickly using clean water",
+    "e": "Always rinse fresh apples before eating them."
+   },
+   {
+    "w": "sweep",
+    "m": "clean a floor with a broom",
+    "e": "They sweep the dusty yard every morning."
+   },
+   {
+    "w": "gather",
+    "m": "come together in one group",
+    "e": "Family members gather around the dining table."
+   },
+   {
+    "w": "lock",
+    "m": "close something firmly with a key",
+    "e": "Remember to lock the wooden front door."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "The peon rings the bell on time.",
+    "bad": [
+     "The peon ring the bell on time.",
+     "The peon is ring the bell on time."
+    ],
+    "why": "Add s to ring for singular nouns."
+   },
+   {
+    "ok": "We do not skip lunch on weekdays.",
+    "bad": [
+     "We does not skip lunch on weekdays.",
+     "We are not skip lunch on weekdays."
+    ],
+    "why": "Use do not with we."
+   },
+   {
+    "ok": "Does he travel by metro rail regularly?",
+    "bad": [
+     "Do he travel by metro rail regularly?",
+     "Is he travel by metro rail regularly?"
+    ],
+    "why": "Use does when asking questions about he."
+   }
+  ],
+  "builds": [
+   "Brother washes his white cotton shirt carefully",
+   "The security guard checks every visitor badge"
+  ],
+  "talk": {
+   "role": "Kavita, a library staff member",
+   "scene": "A librarian asks you about your visiting schedule and reading habits.",
+   "lines": [
+    "Welcome! What days do you visit our library?",
+    "How long do you sit and read here?",
+    "Do you borrow books to read at home?",
+    "What time do you usually pack your bag?",
+    "Do you attend our evening reading circle?"
+   ]
+  },
+  "speak": "Describe your evening routine from six o'clock until you switch off the lights to sleep.",
+  "v": 2
+ },
+ {
+  "id": "my9vk3d33",
+  "words": [
+   {
+    "w": "mop",
+    "m": "wash floors using a wet cloth",
+    "e": "Cleaners mop the hospital corridors every day."
+   },
+   {
+    "w": "serve",
+    "m": "give food to people",
+    "e": "Waiters serve hot rice in metal bowls."
+   },
+   {
+    "w": "chat",
+    "m": "talk in a friendly informal way",
+    "e": "Neighbours chat across the boundary wall daily."
+   },
+   {
+    "w": "dress",
+    "m": "put clothes on one body",
+    "e": "Children dress in clean blue school uniforms."
+   },
+   {
+    "w": "switch",
+    "m": "turn an electrical device on off",
+    "e": "Please switch off the ceiling fan now."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My brother irons his own clothes daily.",
+    "bad": [
+     "My brother iron his own clothes daily.",
+     "My brother is iron his own clothes daily."
+    ],
+    "why": "Use irons with singular nouns like brother."
+   },
+   {
+    "ok": "Do they take a bus every morning?",
+    "bad": [
+     "Does they take a bus every morning?",
+     "Are they take a bus every morning?"
+    ],
+    "why": "Use do when asking about they."
+   },
+   {
+    "ok": "She walks her pet dog around sunset.",
+    "bad": [
+     "She walk her pet dog around sunset.",
+     "She is walk her pet dog around sunset."
+    ],
+    "why": "Add s to walk with she."
+   }
+  ],
+  "builds": [
+   "Father reads two financial newspapers every morning",
+   "She carries a yellow water bottle daily"
+  ],
+  "talk": {
+   "role": "Sunil, an auto driver",
+   "scene": "Your regular auto driver asks about your daily pick-up timings.",
+   "lines": [
+    "Namaste! At what time must I come?",
+    "Which route do you take each morning?",
+    "Where do you go in the evening?",
+    "Do you work on Saturday mornings too?",
+    "Should I wait outside your office gate?"
+   ]
+  },
+  "speak": "Tell a friend about your daily afternoon routine. Explain what you do between noon and five o'clock.",
+  "v": 2
+ },
+ {
+  "id": "my9vk3d34",
+  "words": [
+   {
+    "w": "comb",
+    "m": "tidy your hair with teeth",
+    "e": "Girls comb their long black hair neatly."
+   },
+   {
+    "w": "dust",
+    "m": "remove tiny dry dirt particles",
+    "e": "Shopkeepers dust the glass shelves every morning."
+   },
+   {
+    "w": "chop",
+    "m": "cut into pieces using a knife",
+    "e": "Cooks chop raw onions on wooden boards."
+   },
+   {
+    "w": "step",
+    "m": "move by lifting one foot",
+    "e": "Students step out of the school gates."
+   },
+   {
+    "w": "review",
+    "m": "examine or check something again",
+    "e": "Supervisors review the daily register every night."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "He reaches the bus stop on time.",
+    "bad": [
+     "He reach the bus stop on time.",
+     "He is reach the bus stop on time."
+    ],
+    "why": "Add es to reach for he."
+   },
+   {
+    "ok": "Does she prepare her tiffin herself daily?",
+    "bad": [
+     "Do she prepare her tiffin herself daily?",
+     "Is she prepare her tiffin herself daily?"
+    ],
+    "why": "Use does with she in questions."
+   },
+   {
+    "ok": "They walk together towards the metro station.",
+    "bad": [
+     "They walks together towards the metro station.",
+     "They are walk together towards the metro station."
+    ],
+    "why": "Use walk with they, not walks."
+   }
+  ],
+  "builds": [
+   "The security guard opens the iron gate",
+   "She keeps her room clean and orderly"
+  ],
+  "talk": {
+   "role": "Pooja, your office receptionist",
+   "scene": "The office receptionist asks about your daily attendance and entry time.",
+   "lines": [
+    "Good morning! What time do you sign in?",
+    "Do you take the staff bus daily?",
+    "Where do you have your afternoon lunch?",
+    "At what time do you leave office?",
+    "Do you work extra hours on Fridays?"
+   ]
+  },
+  "speak": "Describe a typical Sunday at your home from morning till night. Use first, then, and after that.",
+  "v": 2
+ }
+]

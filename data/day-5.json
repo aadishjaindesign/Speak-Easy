@@ -1,0 +1,659 @@
+[
+ {
+  "id": "my9vq9xx0",
+  "words": [
+   {
+    "w": "detest",
+    "m": "to hate something very much",
+    "e": "I detest standing in long queues."
+   },
+   {
+    "w": "dull",
+    "m": "not exciting or interesting",
+    "e": "The lecture was dull and useless."
+   },
+   {
+    "w": "like",
+    "m": "to find something pleasant",
+    "e": "They like eating fresh fruits daily."
+   },
+   {
+    "w": "fun",
+    "m": "enjoyable and full of pleasure",
+    "e": "Solving puzzles is a fun activity."
+   },
+   {
+    "w": "why",
+    "m": "for what reason",
+    "e": "Tell me why you left early."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "She loves playing badminton with her brother.",
+    "bad": [
+     "She love playing badminton with her brother.",
+     "She is love playing badminton with her brother."
+    ],
+    "why": "Use 'loves' for singular subject 'she'."
+   },
+   {
+    "ok": "We hate waiting in traffic for hours.",
+    "bad": [
+     "We are hate waiting in traffic for hours.",
+     "We hates waiting in traffic for hours."
+    ],
+    "why": "Do not add 'are' before the main verb 'hate'."
+   },
+   {
+    "ok": "I find action films very exciting.",
+    "bad": [
+     "I am find action films very exciting.",
+     "I finds action films very exciting."
+    ],
+    "why": "Use 'find' with 'I', without adding 'am'."
+   }
+  ],
+  "builds": [
+   "I like reading books because they teach me",
+   "She loves spicy food so she orders biryani"
+  ],
+  "talk": {
+   "role": "Rohan, a colleague at work",
+   "scene": "Rohan is discussing lunch options with you in the office cafeteria.",
+   "lines": [
+    "What kind of food do you like for lunch?",
+    "Why do you like eating that so much?",
+    "Is there any dish you really hate having?",
+    "Why do you dislike that particular dish?",
+    "Should we order some green tea after lunch?"
+   ]
+  },
+  "speak": "Talk about your favorite type of food and one dish you dislike. Give reasons for both.",
+  "v": 2
+ },
+ {
+  "id": "my9vq9xx1",
+  "words": [
+   {
+    "w": "adore",
+    "m": "to like someone or something very much",
+    "e": "I adore painted clay pots."
+   },
+   {
+    "w": "awful",
+    "m": "very bad or unpleasant",
+    "e": "The soup has an awful taste."
+   },
+   {
+    "w": "since",
+    "m": "because of the fact that",
+    "e": "Since it rained we stayed inside."
+   },
+   {
+    "w": "great",
+    "m": "very good or impressive",
+    "e": "This news is really great."
+   },
+   {
+    "w": "useful",
+    "m": "helping you to do something",
+    "e": "A sharp knife is very useful."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "He dislikes cold water because it hurts.",
+    "bad": [
+     "He dislike cold water because it hurts.",
+     "He is dislike cold water because it hurts."
+    ],
+    "why": "Use 'dislikes' for a singular subject like 'he'."
+   },
+   {
+    "ok": "I dread exams because I get nervous.",
+    "bad": [
+     "I am dread exams because I get nervous.",
+     "I dreading exams because I get nervous."
+    ],
+    "why": "Use the simple present verb 'dread' directly after 'I'."
+   },
+   {
+    "ok": "Warm tea is preferable to chilled juice.",
+    "bad": [
+     "Warm tea is preferable than chilled juice.",
+     "Warm tea is preferable from chilled juice."
+    ],
+    "why": "'Preferable' always takes 'to' instead of 'than'."
+   }
+  ],
+  "builds": [
+   "I adore morning walks since they build stamina",
+   "She dreads public exams because they create fear"
+  ],
+  "talk": {
+   "role": "Priya, a gym partner",
+   "scene": "Priya is asking about your workout routines and fitness preferences.",
+   "lines": [
+    "Do you like doing yoga or weight training?",
+    "Why do you feel that way about it?",
+    "Which exercise do you detest doing the most?",
+    "What makes that exercise so difficult for you?",
+    "Do you prefer training early or late evening?"
+   ]
+  },
+  "speak": "Describe one exercise routine you enjoy and one you hate. Give clear reasons.",
+  "v": 2
+ },
+ {
+  "id": "my9vq9xx2",
+  "words": [
+   {
+    "w": "fond",
+    "m": "having a strong liking for something",
+    "e": "She is fond of classical music."
+   },
+   {
+    "w": "horrible",
+    "m": "causing horror or very bad",
+    "e": "The medicine had a horrible taste."
+   },
+   {
+    "w": "keen",
+    "m": "very interested or eager",
+    "e": "He is keen on learning pottery."
+   },
+   {
+    "w": "tiring",
+    "m": "making you feel in need of sleep",
+    "e": "Long travel is always tiring."
+   },
+   {
+    "w": "pleasant",
+    "m": "giving a sense of happy satisfaction",
+    "e": "We enjoyed the pleasant sea breeze."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "She is fond of painting floral designs.",
+    "bad": [
+     "She is fond to painting floral designs.",
+     "She fond of painting floral designs."
+    ],
+    "why": "'Fond' must be followed by 'of' and an '-ing' verb."
+   },
+   {
+    "ok": "He is keen on playing the guitar.",
+    "bad": [
+     "He is keen to playing the guitar.",
+     "He is keen for playing the guitar."
+    ],
+    "why": "Use 'keen on' when talking about hobbies."
+   },
+   {
+    "ok": "This dish is horrible because it is salty.",
+    "bad": [
+     "This dish is horrible so it is salty.",
+     "This dish is horrible why it is salty."
+    ],
+    "why": "Use 'because' to explain why the dish is horrible."
+   }
+  ],
+  "builds": [
+   "She is fond of cats because they sleep",
+   "He is keen on swimming so he practices"
+  ],
+  "talk": {
+   "role": "Neha, a neighbor",
+   "scene": "Neha is talking about evening leisure activities in your apartment complex.",
+   "lines": [
+    "Do you like spending time in the garden?",
+    "Why do you find the garden so pleasant?",
+    "Is there any activity in the park you dislike?",
+    "Why does that activity bother you so much?",
+    "Would you like to join our walking group?"
+   ]
+  },
+  "speak": "Talk about an outdoor place you love visiting and why you like it.",
+  "v": 2
+ },
+ {
+  "id": "my9vq9xx3",
+  "words": [
+   {
+    "w": "thrilling",
+    "m": "causing excitement and pleasure",
+    "e": "Roller coasters are very thrilling."
+   },
+   {
+    "w": "annoying",
+    "m": "causing slight anger or irritation",
+    "e": "Loud street noises are annoying."
+   },
+   {
+    "w": "easy",
+    "m": "achieved without much effort",
+    "e": "Simple cooking recipes are easy."
+   },
+   {
+    "w": "tough",
+    "m": "difficult to do or deal with",
+    "e": "Solving complex riddles is tough."
+   },
+   {
+    "w": "superb",
+    "m": "of the highest quality",
+    "e": "The actor gave a superb performance."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I find yoga calming because it relaxes my mind.",
+    "bad": [
+     "I am find yoga calming because it relaxes mind.",
+     "I find yoga calming why it relaxes mind."
+    ],
+    "why": "Do not add 'am' before the main action 'find'."
+   },
+   {
+    "ok": "Loud music is annoying so I leave.",
+    "bad": [
+     "Loud music is annoying because I leave.",
+     "Loud music is annoying why I leave."
+    ],
+    "why": "Use 'so' to express the result of the noise."
+   },
+   {
+    "ok": "He loves thrillers because they are exciting.",
+    "bad": [
+     "He love thrillers because they are exciting.",
+     "He is love thrillers because they are exciting."
+    ],
+    "why": "Use 'loves' for a third-person singular subject."
+   }
+  ],
+  "builds": [
+   "I love herbal tea because it is calming",
+   "Loud horns are annoying so I close windows"
+  ],
+  "talk": {
+   "role": "Anil, a movie buff",
+   "scene": "Anil is discussing entertainment options for a movie night.",
+   "lines": [
+    "What genre of movies do you like watching?",
+    "Why do you enjoy that genre so much?",
+    "What kind of movies do you find annoying?",
+    "Why do those movies irritate you so easily?",
+    "Shall we pick a comedy film for tonight?"
+   ]
+  },
+  "speak": "Explain what kind of films or shows you love and which ones you avoid.",
+  "v": 2
+ },
+ {
+  "id": "my9vq9xx4",
+  "words": [
+   {
+    "w": "useless",
+    "m": "not serving any helpful purpose",
+    "e": "Broken tools are completely useless."
+   },
+   {
+    "w": "cheap",
+    "m": "costing very little money",
+    "e": "Street food is often quite cheap."
+   },
+   {
+    "w": "costly",
+    "m": "costing a lot of money",
+    "e": "Designer leather shoes are costly."
+   },
+   {
+    "w": "simple",
+    "m": "easy to understand or do",
+    "e": "Using this mobile app is simple."
+   },
+   {
+    "w": "complex",
+    "m": "consisting of many different parts",
+    "e": "Tax calculations can be complex."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I prefer fresh juice to bottled drinks.",
+    "bad": [
+     "I prefer fresh juice than bottled drinks.",
+     "I am prefer fresh juice to bottled drinks."
+    ],
+    "why": "Use 'prefer... to' and avoid adding 'am'."
+   },
+   {
+    "ok": "This tool is useful so I bought it.",
+    "bad": [
+     "This tool is useful because I bought it.",
+     "This tool is useful why I bought it."
+    ],
+    "why": "Use 'so' to state the action resulting from usefulness."
+   },
+   {
+    "ok": "Stale food is bad because it causes sickness.",
+    "bad": [
+     "Stale food is bad why it causes sickness.",
+     "Stale food is bad so it causes sickness."
+    ],
+    "why": "Use 'because' to state the cause of illness."
+   }
+  ],
+  "builds": [
+   "I buy fresh apples because they are healthy",
+   "This car is costly so he drives carefully"
+  ],
+  "talk": {
+   "role": "Sanjay, a shopkeeper",
+   "scene": "Sanjay is asking about your shopping choices in his store.",
+   "lines": [
+    "Do you prefer buying fresh fruits or canned goods?",
+    "Why do you think fresh goods are better?",
+    "Is there any product here you dislike buying?",
+    "What is the main reason you avoid buying it?",
+    "Would you like to try our new organic juice?"
+   ]
+  },
+  "speak": "Talk about something useful you bought recently and why you chose it.",
+  "v": 2
+ },
+ {
+  "id": "x5-1",
+  "words": [
+   {
+    "w": "relaxing",
+    "m": "making you feel calm and rested",
+    "e": "A warm bath is relaxing after work."
+   },
+   {
+    "w": "crispy",
+    "m": "hard and nice to bite",
+    "e": "I love crispy samosas with green chutney."
+   },
+   {
+    "w": "dislike",
+    "m": "to not like something",
+    "e": "I dislike waiting in long queues."
+   },
+   {
+    "w": "hobby",
+    "m": "something you do for fun in free time",
+    "e": "Painting is my hobby on Sundays."
+   },
+   {
+    "w": "taste",
+    "m": "the flavour of food",
+    "e": "The taste of this mango is sweet."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I don't like cold coffee.",
+    "bad": [
+     "I doesn't like cold coffee.",
+     "I not like cold coffee."
+    ],
+    "why": "With I, use 'don't like'."
+   },
+   {
+    "ok": "She likes music because it relaxes her.",
+    "bad": [
+     "She likes music because of it relaxes her.",
+     "She like music because it relaxes her."
+    ],
+    "why": "'Because' is followed by a subject and verb."
+   },
+   {
+    "ok": "I would rather stay at home.",
+    "bad": [
+     "I would rather to stay at home.",
+     "I would rather staying at home."
+    ],
+    "why": "After 'would rather', use the plain verb."
+   }
+  ],
+  "builds": [
+   "I like winter because the food is better",
+   "My sister hates getting up early"
+  ],
+  "talk": {
+   "role": "Zoya, a cousin choosing a movie",
+   "scene": "Zoya wants to watch a movie with you tonight. Tell her what you like and why.",
+   "lines": [
+    "I am bored! What kind of movies do you like?",
+    "Interesting. Why do you like that kind?",
+    "I love scary movies. How do you feel about them?",
+    "Should we watch it at home or in a cinema hall?",
+    "Great choice. What snacks should we have, and why?"
+   ]
+  },
+  "speak": "Talk about your favourite season. Give three reasons, and say one thing you do not like about it.",
+  "v": 2
+ },
+ {
+  "id": "x5-2",
+  "words": [
+   {
+    "w": "spicy",
+    "m": "having a strong, hot flavour",
+    "e": "This curry is too spicy for my little brother."
+   },
+   {
+    "w": "fan",
+    "m": "a person who loves a team or star",
+    "e": "My uncle is a big fan of Kishore Kumar."
+   },
+   {
+    "w": "quiet",
+    "m": "with very little noise",
+    "e": "I like the library because it is quiet."
+   },
+   {
+    "w": "outdoor",
+    "m": "happening outside",
+    "e": "Cricket is a popular outdoor game."
+   },
+   {
+    "w": "choice",
+    "m": "the thing you pick",
+    "e": "Tea or coffee, the choice is yours."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I love playing cricket.",
+    "bad": [
+     "I love play cricket.",
+     "I am love playing cricket."
+    ],
+    "why": "After 'love', use the -ing form."
+   },
+   {
+    "ok": "My favourite food is dal baati.",
+    "bad": [
+     "My favourite food are dal baati.",
+     "My favourite food it is dal baati."
+    ],
+    "why": "One favourite food takes 'is'."
+   },
+   {
+    "ok": "I like both tea and coffee.",
+    "bad": [
+     "I like both tea or coffee.",
+     "I like the both tea and coffee."
+    ],
+    "why": "Use 'both ... and ...'."
+   }
+  ],
+  "builds": [
+   "I enjoy long walks in the park",
+   "He does not like very sweet tea"
+  ],
+  "talk": {
+   "role": "Imran, a new friend in your class",
+   "scene": "You are having lunch with Imran for the first time. Share your likes and dislikes.",
+   "lines": [
+    "This canteen is nice. What food do you like the most?",
+    "Oh, why is that your favourite?",
+    "I do not like tea at all. What about you?",
+    "What do you enjoy doing after class?",
+    "Is there anything about this city that you do not like?"
+   ]
+  },
+  "speak": "Which do you like more: city life or village life? Give two reasons and one example from your own life.",
+  "v": 2
+ },
+ {
+  "id": "x7-5-1",
+  "words": [
+   {
+    "w": "sour",
+    "m": "having a taste like lemon",
+    "e": "I do not like curd when it is too sour."
+   },
+   {
+    "w": "exciting",
+    "m": "making you feel happy and full of energy",
+    "e": "The last over of the match was very exciting."
+   },
+   {
+    "w": "sweets",
+    "m": "food with a lot of sugar",
+    "e": "I avoid sweets because they are bad for my teeth."
+   },
+   {
+    "w": "crowd",
+    "m": "many people in one place",
+    "e": "I stay at home on Diwali because I hate the crowd."
+   },
+   {
+    "w": "comfortable",
+    "m": "giving a nice, relaxed feeling",
+    "e": "I wear cotton because it is comfortable in summer."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I like tea more than coffee.",
+    "bad": [
+     "I like tea more then coffee.",
+     "I am like tea more than coffee."
+    ],
+    "why": "Use 'than' to compare two things."
+   },
+   {
+    "ok": "She does not like getting up early.",
+    "bad": [
+     "She do not like getting up early.",
+     "She does not likes getting up early."
+    ],
+    "why": "After 'does not', use the plain verb."
+   },
+   {
+    "ok": "What kind of music do you like?",
+    "bad": [
+     "What kind of music you like?",
+     "What kind of music are you like?"
+    ],
+    "why": "Ask with 'do you' and the plain verb."
+   }
+  ],
+  "builds": [
+   "I hate long queues at the bank",
+   "My sister loves old black and white films"
+  ],
+  "talk": {
+   "role": "Tashi, a friend choosing food for a party",
+   "scene": "Tashi wants to know what you like to eat. Give reasons.",
+   "lines": [
+    "I am ordering food for the party. What do you like?",
+    "Why do you like it?",
+    "Is there anything you do not eat?",
+    "Do you want ice cream or gulab jamun?",
+    "What should we drink?"
+   ]
+  },
+  "speak": "Do you like travelling by bus or by train? Give three reasons for your choice.",
+  "v": 2
+ },
+ {
+  "id": "x7-5-2",
+  "words": [
+   {
+    "w": "hate",
+    "m": "to dislike very much",
+    "e": "I hate loud horns because they hurt my ears."
+   },
+   {
+    "w": "season",
+    "m": "one part of the year, such as winter",
+    "e": "Winter is my best season because I love warm soup."
+   },
+   {
+    "w": "healthy",
+    "m": "good for your body",
+    "e": "I eat fruit because it is healthy."
+   },
+   {
+    "w": "cartoon",
+    "m": "a film with drawn pictures",
+    "e": "My little brother watches a cartoon after school."
+   },
+   {
+    "w": "peaceful",
+    "m": "calm, with no noise",
+    "e": "I like the garden because it is so peaceful."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I like him because he is honest.",
+    "bad": [
+     "I like him because of he is honest.",
+     "I like him because he honest."
+    ],
+    "why": "After 'because', use a full sentence with a verb."
+   },
+   {
+    "ok": "He is not interested in politics.",
+    "bad": [
+     "He is not interested for politics.",
+     "He is not interesting in politics."
+    ],
+    "why": "Say 'interested in'."
+   },
+   {
+    "ok": "We enjoyed the trip very much.",
+    "bad": [
+     "We enjoyed very much the trip it.",
+     "We enjoy the trip very much last week."
+    ],
+    "why": "Say what you enjoyed first, and then 'very much'."
+   }
+  ],
+  "builds": [
+   "I prefer walking because it is free",
+   "Nobody likes standing in the hot sun"
+  ],
+  "talk": {
+   "role": "Mr. Nath, a travel agent planning your holiday",
+   "scene": "Mr. Nath wants to know what you like, to plan a good trip.",
+   "lines": [
+    "Do you like mountains or the sea?",
+    "Why is that your choice?",
+    "Do you enjoy long journeys?",
+    "What do you not like in a hotel?",
+    "What do you want to do on the last day?"
+   ]
+  },
+  "speak": "Talk about a job you would love to do and a job you would never do. Give reasons.",
+  "v": 2
+ }
+]

@@ -1,0 +1,659 @@
+[
+ {
+  "id": "my9q47jm0",
+  "words": [
+   {
+    "w": "skill",
+    "m": "an ability to do something well",
+    "e": "My best skill is writing clean emails."
+   },
+   {
+    "w": "degree",
+    "m": "a qualification from a university",
+    "e": "She completed her degree in commerce."
+   },
+   {
+    "w": "freshman",
+    "m": "a person in their first year",
+    "e": "I joined the team as a freshman."
+   },
+   {
+    "w": "duty",
+    "m": "a task you must do at work",
+    "e": "Filing papers is my main duty."
+   },
+   {
+    "w": "task",
+    "m": "a piece of work to complete",
+    "e": "I finished every task on time."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I completed my B.Com in 2024.",
+    "bad": [
+     "I have completed my B.Com in 2024.",
+     "I did completed my B.Com in 2024."
+    ],
+    "why": "Use simple past when the year is given."
+   },
+   {
+    "ok": "I am good at typing.",
+    "bad": [
+     "I am good in typing.",
+     "I am good for typing."
+    ],
+    "why": "Use 'good at' before a skill or activity."
+   },
+   {
+    "ok": "I worked there for two years.",
+    "bad": [
+     "I worked there since two years.",
+     "I worked there from two years."
+    ],
+    "why": "Use 'for' to show a period of time."
+   }
+  ],
+  "builds": [
+   "I completed my degree in commerce last year",
+   "My main goal is to learn new skills"
+  ],
+  "talk": {
+   "role": "Mrs. Sharma, HR Manager",
+   "scene": "You are in a formal interview for a junior accountant post at a retail firm. Speak clearly.",
+   "lines": [
+    "Welcome to our office. Could you please introduce yourself briefly?",
+    "Which subjects did you enjoy most during your studies?",
+    "What daily work did you do in your last job?",
+    "Why are you interested in joining our company today?",
+    "When will you be ready to start working with us?"
+   ]
+  },
+  "speak": "Give your 60-second self-introduction. State your education, your main skill, and why you want this job.",
+  "v": 2
+ },
+ {
+  "id": "my9q47jm1",
+  "words": [
+   {
+    "w": "ability",
+    "m": "the power or skill to do something",
+    "e": "Her ability to solve computer problems helps the team."
+   },
+   {
+    "w": "project",
+    "m": "a planned piece of work over time",
+    "e": "I completed a college project on digital markets."
+   },
+   {
+    "w": "knowledge",
+    "m": "information and understanding you have gained",
+    "e": "His knowledge of accounts is very strong."
+   },
+   {
+    "w": "field",
+    "m": "a specific area of study or work",
+    "e": "I want a career in the finance field."
+   },
+   {
+    "w": "sector",
+    "m": "a specific part of the economy",
+    "e": "She works in the banking sector."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have two years of work experience.",
+    "bad": [
+     "I am having two years work experience.",
+     "I has two years work experience."
+    ],
+    "why": "Use 'have' to state your experience."
+   },
+   {
+    "ok": "I am looking for a job.",
+    "bad": [
+     "I am searching for a job since months.",
+     "I am looking job currently."
+    ],
+    "why": "Say 'looking for a job'."
+   },
+   {
+    "ok": "My strengths are patience and hard work.",
+    "bad": [
+     "My strengths is patience and hard work.",
+     "My strength are patience and hard work."
+    ],
+    "why": "Use plural 'are' with plural subjects."
+   }
+  ],
+  "builds": [
+   "I studied finance at a top college",
+   "I completed an important project on tax"
+  ],
+  "talk": {
+   "role": "Mr. Verma, Senior Recruiter",
+   "scene": "This is an online video interview for a data entry position. Answer his questions directly.",
+   "lines": [
+    "Hello. Can you tell me a little about your background?",
+    "What software programs do you use most frequently?",
+    "How do you check your work for small errors?",
+    "Why do you want to work in this sector?",
+    "Do you have any questions about this position?"
+   ]
+  },
+  "speak": "Introduce yourself in one minute. Mention your degree, one major project or topic you know well, and your career aim.",
+  "v": 2
+ },
+ {
+  "id": "x22-2",
+  "words": [
+   {
+    "w": "candidate",
+    "m": "a person who wants the job",
+    "e": "Each candidate must bring a photo and a resume."
+   },
+   {
+    "w": "certificate",
+    "m": "a paper that shows you passed",
+    "e": "I got a certificate after the typing test."
+   },
+   {
+    "w": "salary",
+    "m": "monthly pay for a job",
+    "e": "He gets a salary of twenty thousand rupees."
+   },
+   {
+    "w": "honest",
+    "m": "telling the truth",
+    "e": "Give an honest answer, even if it is no."
+   },
+   {
+    "w": "punctual",
+    "m": "always on time",
+    "e": "I am punctual, I never reach late."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I live with my parents.",
+    "bad": [
+     "I am live with my parents.",
+     "I lives with my parents."
+    ],
+    "why": "With I, use the plain verb 'live'."
+   },
+   {
+    "ok": "I am a quick learner.",
+    "bad": [
+     "I am quick learner.",
+     "I am a quickly learner."
+    ],
+    "why": "Use 'a' and an adjective before the noun."
+   },
+   {
+    "ok": "I know how to use Excel.",
+    "bad": [
+     "I know how use Excel.",
+     "I am knowing how to use Excel."
+    ],
+    "why": "Say 'know how to' + verb."
+   }
+  ],
+  "builds": [
+   "My typing speed improves every month",
+   "I handle bills and customer calls"
+  ],
+  "talk": {
+   "role": "Mr. Rao, a hospital manager",
+   "scene": "You are in an interview for a front desk job at a hospital.",
+   "lines": [
+    "Welcome. Can you introduce yourself in a few lines?",
+    "Which languages can you speak?",
+    "How will you talk to a worried patient?",
+    "What do you know about our hospital?",
+    "Can you work in the night shift?"
+   ]
+  },
+  "speak": "Introduce yourself for a job without using the words 'hard-working' or 'honest'. Show it with two small examples.",
+  "v": 2
+ },
+ {
+  "id": "x22-1",
+  "words": [
+   {
+    "w": "training",
+    "m": "lessons for learning a job skill",
+    "e": "I completed three months of computer training."
+   },
+   {
+    "w": "fresher",
+    "m": "a person looking for a first job",
+    "e": "I am a fresher, so this will be my first job."
+   },
+   {
+    "w": "graduate",
+    "m": "a person with a college degree",
+    "e": "She is a commerce graduate from Jaipur."
+   },
+   {
+    "w": "apply",
+    "m": "to ask for a job in writing",
+    "e": "You can apply for this post by email."
+   },
+   {
+    "w": "role",
+    "m": "the work a person does in a team",
+    "e": "My role is to answer customer calls."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have completed a Tally course.",
+    "bad": [
+     "I have complete a Tally course.",
+     "I has completed a Tally course."
+    ],
+    "why": "Use have + third form: completed."
+   },
+   {
+    "ok": "I am interested in this job.",
+    "bad": [
+     "I am interesting in this job.",
+     "I am interested for this job."
+    ],
+    "why": "Say 'interested in'."
+   },
+   {
+    "ok": "I can type forty words a minute.",
+    "bad": [
+     "I can types forty words a minute.",
+     "I can typing forty words a minute."
+    ],
+    "why": "After 'can', use the plain verb."
+   }
+  ],
+  "builds": [
+   "I worked in my uncle's shop",
+   "I want to grow with your company"
+  ],
+  "talk": {
+   "role": "Ms. Joshi, a school principal",
+   "scene": "You are in an interview for a computer lab assistant job.",
+   "lines": [
+    "Good morning. Could you tell me about yourself?",
+    "Which computer skills can you teach to children?",
+    "Have you ever worked with children?",
+    "Why do you want to work in a school?",
+    "When can you start, and which timings suit you?"
+   ]
+  },
+  "speak": "Answer 'Why did you choose this course or field?' Say what started your interest and where you want to go.",
+  "v": 2
+ },
+ {
+  "id": "x6-22-1",
+  "words": [
+   {
+    "w": "background",
+    "m": "your family, study and work life",
+    "e": "Tell me a little about your family background."
+   },
+   {
+    "w": "currently",
+    "m": "now, at this time",
+    "e": "I am currently learning Tally and Excel."
+   },
+   {
+    "w": "college",
+    "m": "a place to study after school",
+    "e": "I finished college in 2024."
+   },
+   {
+    "w": "language",
+    "m": "words people use to speak",
+    "e": "Hindi is my first language."
+   },
+   {
+    "w": "interest",
+    "m": "something you like to do",
+    "e": "My main interest is working with numbers."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am good at working with computers.",
+    "bad": [
+     "I am good in work with computers.",
+     "I good at working with computers."
+    ],
+    "why": "Say 'good at' with the 'ing' form."
+   },
+   {
+    "ok": "I belong to a small town near Ajmer.",
+    "bad": [
+     "I am belong to a small town near Ajmer.",
+     "I belongs to a small town near Ajmer."
+    ],
+    "why": "'Belong' is a verb, so do not use 'am' before it."
+   },
+   {
+    "ok": "I have worked in a shop for one year.",
+    "bad": [
+     "I have work in a shop for one year.",
+     "I am worked in a shop for one year."
+    ],
+    "why": "After 'have', use the third form."
+   }
+  ],
+  "builds": [
+   "I am the first graduate in my family",
+   "My typing speed is forty words per minute"
+  ],
+  "talk": {
+   "role": "Ms. Sodhi, a manager at an insurance office",
+   "scene": "You want a front desk job. Introduce yourself in a clear order.",
+   "lines": [
+    "Good morning. Could you tell me about yourself?",
+    "What did you study?",
+    "What have you learned in your computer course?",
+    "What do your friends say about you?",
+    "Why do you want to work at a front desk?"
+   ]
+  },
+  "speak": "Give your 60-second introduction for an office job: name, study, skills, one strength and your goal.",
+  "v": 2
+ },
+ {
+  "id": "x8-22-1",
+  "words": [
+   {
+    "w": "hometown",
+    "m": "the place where you grew up",
+    "e": "I studied in my hometown, Sikar, until class twelve."
+   },
+   {
+    "w": "marks",
+    "m": "points in an exam",
+    "e": "I got good marks in maths and accounts."
+   },
+   {
+    "w": "typing",
+    "m": "writing with a keyboard",
+    "e": "My typing is fast, forty words a minute."
+   },
+   {
+    "w": "goal",
+    "m": "what you want to reach",
+    "e": "My goal is to become an accountant."
+   },
+   {
+    "w": "school",
+    "m": "a place where children study",
+    "e": "I finished school in 2021."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have just completed a course in Tally.",
+    "bad": [
+     "I have just complete a course in Tally.",
+     "I am just completed a course in Tally."
+    ],
+    "why": "After 'have just', use the third form."
+   },
+   {
+    "ok": "I live here with my parents.",
+    "bad": [
+     "I am live here with my parents.",
+     "I lives here with my parents."
+    ],
+    "why": "Use the plain verb with 'I'."
+   },
+   {
+    "ok": "I enjoy solving problems with numbers.",
+    "bad": [
+     "I enjoy to solving problems with numbers.",
+     "I enjoy solve problems with numbers."
+    ],
+    "why": "After 'enjoy', use the 'ing' form."
+   }
+  ],
+  "builds": [
+   "I handle the accounts of my uncle's shop",
+   "This job is my first big step"
+  ],
+  "talk": {
+   "role": "Mr. Dixit, a car showroom manager",
+   "scene": "You want a sales job. Introduce yourself in about one minute.",
+   "lines": [
+    "Welcome! Could you tell me who you are?",
+    "What did you do after school?",
+    "Do you like meeting new people?",
+    "What do you know about cars?",
+    "Why do you want to work with us?"
+   ]
+  },
+  "speak": "Introduce yourself for a job at a computer shop. Finish with why you want that job.",
+  "v": 2
+ },
+ {
+  "id": "x8-22-2",
+  "words": [
+   {
+    "w": "family",
+    "m": "parents, brothers and sisters",
+    "e": "There are five people in my family."
+   },
+   {
+    "w": "software",
+    "m": "programs used on a computer",
+    "e": "I can use billing software such as Tally."
+   },
+   {
+    "w": "languages",
+    "m": "ways that people speak",
+    "e": "I speak three languages: Hindi, English and Punjabi."
+   },
+   {
+    "w": "hardworking",
+    "m": "putting in a lot of effort",
+    "e": "My teachers say that I am hardworking."
+   },
+   {
+    "w": "learn",
+    "m": "to get new knowledge",
+    "e": "I like to learn something new every day."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I was the captain of my school team.",
+    "bad": [
+     "I were the captain of my school team.",
+     "I was captain the of my school team."
+    ],
+    "why": "Use 'was' with 'I'."
+   },
+   {
+    "ok": "I want to work for a big company.",
+    "bad": [
+     "I want work for a big company.",
+     "I want to working for a big company."
+    ],
+    "why": "After 'want', use 'to' and the plain verb."
+   },
+   {
+    "ok": "Accounts was my favourite subject in school.",
+    "bad": [
+     "Accounts was my favourite subject at in school.",
+     "Accounts my favourite subject in school was it."
+    ],
+    "why": "Say 'was my favourite subject in school'."
+   }
+  ],
+  "builds": [
+   "I am twenty two years old",
+   "I helped my father after school"
+  ],
+  "talk": {
+   "role": "Mrs. Coelho, an office head at a law firm",
+   "scene": "You want an office assistant's job. Speak clearly about yourself.",
+   "lines": [
+    "Please take a seat. What is your name?",
+    "What have you studied so far?",
+    "Have you ever worked in an office?",
+    "What are three words that describe you?",
+    "What do you want to learn here?"
+   ]
+  },
+  "speak": "Talk about yourself in this order: present, past and future. Take one minute.",
+  "v": 2
+ },
+ {
+  "id": "x8-22-3",
+  "words": [
+   {
+    "w": "subject",
+    "m": "something you study",
+    "e": "Commerce was my main subject in college."
+   },
+   {
+    "w": "part",
+    "m": "a piece of something",
+    "e": "I took part in many school plays."
+   },
+   {
+    "w": "improve",
+    "m": "to become better",
+    "e": "I joined this course to improve my computer skills."
+   },
+   {
+    "w": "free",
+    "m": "not busy",
+    "e": "In my free time I read about new software."
+   },
+   {
+    "w": "born",
+    "m": "came into the world",
+    "e": "I was born in Alwar and studied in Jaipur."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am looking for my first job.",
+    "bad": [
+     "I am look for my first job.",
+     "I looking for my first job."
+    ],
+    "why": "Use 'am' with the 'ing' form."
+   },
+   {
+    "ok": "My friends call me a good listener.",
+    "bad": [
+     "My friends calls me a good listener.",
+     "My friends are call me a good listener."
+    ],
+    "why": "Use the plain verb with 'friends'."
+   },
+   {
+    "ok": "I have learned to use Excel well.",
+    "bad": [
+     "I have learn to use Excel well.",
+     "I has learned to use Excel well."
+    ],
+    "why": "After 'have', use the third form."
+   }
+  ],
+  "builds": [
+   "I am ready to start next week",
+   "My father drives an auto in Jaipur"
+  ],
+  "talk": {
+   "role": "Dr. Anand, the owner of an eye clinic",
+   "scene": "You want to work at the clinic's front desk.",
+   "lines": [
+    "Hello, thank you for coming. Who told you about this job?",
+    "Could you tell me something about yourself?",
+    "What have you done since you left school?",
+    "How do you talk to old patients?",
+    "What do you do when you make a mistake?"
+   ]
+  },
+  "speak": "Imagine you meet a company owner in a lift. Introduce yourself in twenty seconds.",
+  "v": 2
+ },
+ {
+  "id": "x8-22-4",
+  "words": [
+   {
+    "w": "place",
+    "m": "a town, city or area",
+    "e": "I come from a small place near Bikaner."
+   },
+   {
+    "w": "manager",
+    "m": "a person who leads a team",
+    "e": "One day I want to become a manager."
+   },
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "I am polite and I listen before I speak."
+   },
+   {
+    "w": "course",
+    "m": "a set of lessons",
+    "e": "I am doing a six month course in accounts."
+   },
+   {
+    "w": "office",
+    "m": "a place where people work",
+    "e": "I helped in my cousin's office last summer."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I passed all my exams last year.",
+    "bad": [
+     "I pass all my exams last year.",
+     "I was passed all my exams last year."
+    ],
+    "why": "Use the past form with 'last year'."
+   },
+   {
+    "ok": "What I like most is helping people.",
+    "bad": [
+     "What I like most is help people.",
+     "What I likes most is helping people."
+    ],
+    "why": "Use the 'ing' form after 'is' here."
+   },
+   {
+    "ok": "I can speak and write in English.",
+    "bad": [
+     "I can speaks and write in English.",
+     "I can to speak and write in English."
+    ],
+    "why": "After 'can', use the plain verb."
+   }
+  ],
+  "builds": [
+   "I have a certificate in computer basics",
+   "My hobby is making short videos"
+  ],
+  "talk": {
+   "role": "Mr. Tamang, a tour company owner",
+   "scene": "You want to work in Mr. Tamang's office. Make your introduction interesting.",
+   "lines": [
+    "Good morning! So, what is your story?",
+    "Why did you choose this field?",
+    "What is one thing that is not on your resume?",
+    "How do you spend a normal day?",
+    "What will you do for us in the first month?"
+   ]
+  },
+  "speak": "Give your introduction in two ways: one for a school job and one for a sales job.",
+  "v": 2
+ }
+]

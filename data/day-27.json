@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x27-1",
+  "words": [
+   {
+    "w": "stress",
+    "m": "worry from too much work",
+    "e": "Yoga helps me when I feel stress."
+   },
+   {
+    "w": "criticism",
+    "m": "words about what is wrong",
+    "e": "I listen to criticism and try to do better."
+   },
+   {
+    "w": "mistake",
+    "m": "something done wrong",
+    "e": "I told my boss about my mistake at once."
+   },
+   {
+    "w": "rude",
+    "m": "having bad manners",
+    "e": "The customer was rude, but I stayed polite."
+   },
+   {
+    "w": "solve",
+    "m": "to find an answer",
+    "e": "We must solve this before the client calls."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I had never faced that before.",
+    "bad": [
+     "I had never face that before.",
+     "I have never faced that before was."
+    ],
+    "why": "Use had + third form: faced."
+   },
+   {
+    "ok": "I would ask my senior for help.",
+    "bad": [
+     "I would asked my senior for help.",
+     "I would ask to my senior for help."
+    ],
+    "why": "After 'would', use the plain verb."
+   },
+   {
+    "ok": "I learned to stay calm.",
+    "bad": [
+     "I learned to staying calm.",
+     "I learn stay to calm."
+    ],
+    "why": "Say 'learned to' + plain verb."
+   }
+  ],
+  "builds": [
+   "I took a short break and started again",
+   "My manager was happy with my honesty"
+  ],
+  "talk": {
+   "role": "Colonel Singh, a tough security company interviewer",
+   "scene": "He asks hard questions to test you. Stay calm.",
+   "lines": [
+    "You look nervous. Are you?",
+    "Why did you leave your last job or course?",
+    "What if your team does not listen to you?",
+    "Tell me about a time you failed. What happened?",
+    "Why should I believe you?"
+   ]
+  },
+  "speak": "A customer shouts at you for something you did not do. Explain step by step what you will say and do.",
+  "v": 2
+ },
+ {
+  "id": "x27-2",
+  "words": [
+   {
+    "w": "conflict",
+    "m": "a serious disagreement",
+    "e": "There was a conflict between two workers about holidays."
+   },
+   {
+    "w": "failure",
+    "m": "not getting success",
+    "e": "I learned more from failure than from winning."
+   },
+   {
+    "w": "blame",
+    "m": "to say someone did wrong",
+    "e": "I do not blame others for my errors."
+   },
+   {
+    "w": "deadline",
+    "m": "the last date to finish something",
+    "e": "We worked on Sunday because the deadline was Monday."
+   },
+   {
+    "w": "decision",
+    "m": "a choice you make",
+    "e": "It was a hard decision, but it was right."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I made a mistake and fixed it.",
+    "bad": [
+     "I did a mistake and fix it.",
+     "I maked a mistake and fixed it."
+    ],
+    "why": "We say 'make a mistake'; the past is 'made'."
+   },
+   {
+    "ok": "It depends on the situation.",
+    "bad": [
+     "It is depend on the situation.",
+     "It depends of the situation."
+    ],
+    "why": "Say 'depends on'."
+   },
+   {
+    "ok": "I would rather tell the truth.",
+    "bad": [
+     "I would rather to tell the truth.",
+     "I would rather telling the truth."
+    ],
+    "why": "After 'would rather', use the plain verb."
+   }
+  ],
+  "builds": [
+   "I finish the most important work first",
+   "He asked me to explain the delay"
+  ],
+  "talk": {
+   "role": "Ms. Ahuja, an airline interviewer",
+   "scene": "You want a job at the airport. She gives you difficult situations.",
+   "lines": [
+    "A flight is cancelled and people are angry. What do you do?",
+    "One passenger is crying. What will you say?",
+    "Your shift is over but the line is long. Will you go home?",
+    "What makes you angry at work?",
+    "How do you relax after a bad day?"
+   ]
+  },
+  "speak": "Answer this question: 'What is the biggest mistake you ever made?' Say what happened, what you did next, and what changed.",
+  "v": 2
+ },
+ {
+  "id": "x6-27-1",
+  "words": [
+   {
+    "w": "silence",
+    "m": "when nobody speaks",
+    "e": "A few seconds of silence is fine while you think."
+   },
+   {
+    "w": "breath",
+    "m": "air you take in",
+    "e": "Take a deep breath before you answer."
+   },
+   {
+    "w": "reason",
+    "m": "why something happened",
+    "e": "Tell them the real reason for the gap in your studies."
+   },
+   {
+    "w": "angry",
+    "m": "feeling mad",
+    "e": "He asked rude questions, but I did not get angry."
+   },
+   {
+    "w": "admit",
+    "m": "to say that something is true",
+    "e": "It is better to admit that you do not know."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I do not know, but I can learn.",
+    "bad": [
+     "I not know, but I can learn.",
+     "I do not know, but I can learning."
+    ],
+    "why": "Use 'do not', and the plain verb after 'can'."
+   },
+   {
+    "ok": "That is a difficult question to answer.",
+    "bad": [
+     "That is difficult question to answer.",
+     "That is a difficult question to answering."
+    ],
+    "why": "Use 'a' before 'difficult question'."
+   },
+   {
+    "ok": "I left because the shop closed down.",
+    "bad": [
+     "I leave because the shop closed down.",
+     "I was left because the shop closed down."
+    ],
+    "why": "Use the past form 'left' for the past."
+   }
+  ],
+  "builds": [
+   "I failed once but I tried again",
+   "Please give me an example of that"
+  ],
+  "talk": {
+   "role": "Mr. Bhatt, a sales company interviewer",
+   "scene": "Mr. Bhatt asks hard questions on purpose. Stay calm.",
+   "lines": [
+    "You look very young. Can you do serious work?",
+    "There is a gap of one year after school. Why?",
+    "What will you do if a customer insults you?",
+    "What if we do not select you?",
+    "Why should I believe you?"
+   ]
+  },
+  "speak": "Answer this: 'Tell me about a time you failed.' Say what happened, what you learned and what you do now.",
+  "v": 2
+ },
+ {
+  "id": "x6-27-2",
+  "words": [
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "Stay polite even if the question feels unfair."
+   },
+   {
+    "w": "nervous",
+    "m": "a little afraid",
+    "e": "Everyone is nervous before a big interview."
+   },
+   {
+    "w": "true",
+    "m": "correct and real",
+    "e": "Give a true answer, not a perfect one."
+   },
+   {
+    "w": "boss",
+    "m": "the person you work for",
+    "e": "My boss and I did not agree on the new timing."
+   },
+   {
+    "w": "improve",
+    "m": "to become better",
+    "e": "I took a class to improve my weak subject."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I would talk to him in private.",
+    "bad": [
+     "I would talking to him in private.",
+     "I would to talk to him in private."
+    ],
+    "why": "After 'would', use the plain verb."
+   },
+   {
+    "ok": "I have never been late for work.",
+    "bad": [
+     "I have never being late for work.",
+     "I have never be late for work."
+    ],
+    "why": "After 'have never', use the third form 'been'."
+   },
+   {
+    "ok": "Could you explain the question again?",
+    "bad": [
+     "Could you explaining the question again?",
+     "Could you explained the question again?"
+    ],
+    "why": "After 'could you', use the plain verb."
+   }
+  ],
+  "builds": [
+   "I would tell my manager the truth",
+   "My marks were low that year"
+  ],
+  "talk": {
+   "role": "Ms. Rebello, a bank interviewer",
+   "scene": "Ms. Rebello wants to see how you think in difficult moments.",
+   "lines": [
+    "Your marks are low. What happened?",
+    "You see a friend steal money at work. What will you do?",
+    "Two managers give you different orders. Whom do you follow?",
+    "What makes you angry?",
+    "Do you want to change any of your answers?"
+   ]
+  },
+  "speak": "Answer: 'Why were your marks low?' Be honest, do not blame others and show what has changed.",
+  "v": 2
+ },
+ {
+  "id": "x6-27-3",
+  "words": [
+   {
+    "w": "difficult",
+    "m": "not easy",
+    "e": "That was a difficult choice for my family."
+   },
+   {
+    "w": "later",
+    "m": "after some time",
+    "e": "I will find the answer and tell you later."
+   },
+   {
+    "w": "team",
+    "m": "people who work together",
+    "e": "Two people in my team had a fight."
+   },
+   {
+    "w": "proof",
+    "m": "something that shows a thing is true",
+    "e": "My certificate is proof that I finished the course."
+   },
+   {
+    "w": "choice",
+    "m": "the act of picking one thing",
+    "e": "I had no choice, so I asked for help."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "What would you do in my place?",
+    "bad": [
+     "What you would do in my place?",
+     "What would you doing in my place?"
+    ],
+    "why": "In a question, 'would' comes before 'you'."
+   },
+   {
+    "ok": "I learned more from work than from books.",
+    "bad": [
+     "I learned more from work then from books.",
+     "I learn more better from work than from books."
+    ],
+    "why": "Use 'than' to compare two things."
+   },
+   {
+    "ok": "The customer was right, so I said sorry.",
+    "bad": [
+     "The customer were right, so I said sorry.",
+     "The customer was right, so I sayed sorry."
+    ],
+    "why": "Use 'was' with one person; the past of 'say' is 'said'."
+   }
+  ],
+  "builds": [
+   "I need a few seconds to think",
+   "He did not listen to my side"
+  ],
+  "talk": {
+   "role": "Mr. Ghosh, the owner of a security firm",
+   "scene": "Mr. Ghosh wants to know if you can handle hard situations.",
+   "lines": [
+    "You must work on Diwali night. Will you come?",
+    "Your family needs you, but so does work. What do you do?",
+    "What is the hardest thing you have ever done?",
+    "Has anyone ever complained about you?",
+    "Tell me honestly, will you leave us in six months?"
+   ]
+  },
+  "speak": "Answer: 'What will you do if your boss is wrong?' Give a calm answer with an example.",
+  "v": 2
+ },
+ {
+  "id": "x9-27-1",
+  "words": [
+   {
+    "w": "gap",
+    "m": "a time with no work or study",
+    "e": "There is a gap of one year because my father was ill."
+   },
+   {
+    "w": "regret",
+    "m": "to feel sorry about something you did",
+    "e": "I do not regret that choice; it taught me a lot."
+   },
+   {
+    "w": "firmly",
+    "m": "in a strong and clear way",
+    "e": "I said no firmly, but I did not shout."
+   },
+   {
+    "w": "moment",
+    "m": "a very short time",
+    "e": "May I take a moment to think about that?"
+   },
+   {
+    "w": "serious",
+    "m": "very bad or important",
+    "e": "It was a serious problem, so I called my manager."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I had to choose between two good options.",
+    "bad": [
+     "I had to chose between two good options.",
+     "I had choose between two good options."
+    ],
+    "why": "After 'had to', use the plain verb 'choose'."
+   },
+   {
+    "ok": "It was my mistake and I accepted it.",
+    "bad": [
+     "It was my mistake and I accept it that day.",
+     "It were my mistake and I accepted it."
+    ],
+    "why": "Keep both verbs in the past."
+   },
+   {
+    "ok": "What would you change about yourself?",
+    "bad": [
+     "What you would change about yourself?",
+     "What would you changed about yourself?"
+    ],
+    "why": "In a question, 'would' comes before 'you'."
+   }
+  ],
+  "builds": [
+   "I spoke to him after he calmed down",
+   "I am still learning how to say no"
+  ],
+  "talk": {
+   "role": "Ms. Kohli, a factory manager",
+   "scene": "Ms. Kohli wants to see if you stay calm. Think, then answer.",
+   "lines": [
+    "Why did you leave your studies in the middle?",
+    "Who is to blame for that?",
+    "If a machine breaks and the boss is not here, what will you do?",
+    "Can you work with a person you do not like?",
+    "What is one question you hoped I would not ask?"
+   ]
+  },
+  "speak": "Answer: 'What is your biggest regret?' Be honest and finish with what you learned.",
+  "v": 2
+ },
+ {
+  "id": "x9-27-2",
+  "words": [
+   {
+    "w": "quit",
+    "m": "to leave a job",
+    "e": "Why did you quit your last job?"
+   },
+   {
+    "w": "upset",
+    "m": "sad or angry",
+    "e": "The client was upset, so I let him talk first."
+   },
+   {
+    "w": "option",
+    "m": "something you can choose",
+    "e": "The only option was to start again."
+   },
+   {
+    "w": "fair",
+    "m": "right and equal",
+    "e": "I think that is a fair question."
+   },
+   {
+    "w": "panic",
+    "m": "to become very scared and not think",
+    "e": "Do not panic if you forget a word."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I asked my team what went wrong.",
+    "bad": [
+     "I asked my team what did went wrong.",
+     "I ask my team what went wrong that day."
+    ],
+    "why": "Say 'what went wrong', without 'did'."
+   },
+   {
+    "ok": "I would rather tell you the truth.",
+    "bad": [
+     "I would rather to tell you the truth.",
+     "I would rather telling you the truth."
+    ],
+    "why": "After 'would rather', use the plain verb."
+   },
+   {
+    "ok": "I have not faced that situation yet.",
+    "bad": [
+     "I have not face that situation yet.",
+     "I am not faced that situation yet."
+    ],
+    "why": "After 'have not', use the third form."
+   }
+  ],
+  "builds": [
+   "The other person did not agree with me",
+   "I took the blame and fixed the problem"
+  ],
+  "talk": {
+   "role": "Mr. Xavier, a hotel owner",
+   "scene": "A hotel job has many surprises. Answer Mr. Xavier's hard questions.",
+   "lines": [
+    "A guest says his watch was stolen. What will you do first?",
+    "The guest starts shouting at you. What now?",
+    "Your friend on the staff is the thief. Will you tell me?",
+    "Have you ever told a lie at work or school?",
+    "How do I know that you are telling the truth now?"
+   ]
+  },
+  "speak": "Answer: 'Tell me about a time you had a fight with a friend.' Say how it ended.",
+  "v": 2
+ },
+ {
+  "id": "x9-27-3",
+  "words": [
+   {
+    "w": "rest",
+    "m": "a break from work",
+    "e": "How do you rest after a hard day?"
+   },
+   {
+    "w": "wrong",
+    "m": "not correct",
+    "e": "I was wrong, and I told my boss the same day."
+   },
+   {
+    "w": "hours",
+    "m": "periods of sixty minutes",
+    "e": "Can you work twelve hours in the busy season?"
+   },
+   {
+    "w": "lie",
+    "m": "to say something that is not true",
+    "e": "I will not lie to a customer to make a sale."
+   },
+   {
+    "w": "quickly",
+    "m": "in a short time",
+    "e": "I had to decide quickly because the train was leaving."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Nobody is perfect, and I am still learning.",
+    "bad": [
+     "Nobody are perfect, and I am still learning.",
+     "Nobody is perfect, and I still learning."
+    ],
+    "why": "Use 'is' with 'nobody', and 'am' with the 'ing' form."
+   },
+   {
+    "ok": "What if you do not like the work?",
+    "bad": [
+     "What if you not like the work?",
+     "What if you will not like the work?"
+    ],
+    "why": "After 'what if', use the simple present."
+   },
+   {
+    "ok": "He listened to me and changed his mind.",
+    "bad": [
+     "He listened me and changed his mind.",
+     "He listened to me and change his mind."
+    ],
+    "why": "Say 'listen to', and keep both verbs in the past."
+   }
+  ],
+  "builds": [
+   "I made a plan and followed it",
+   "My first answer was not very good"
+  ],
+  "talk": {
+   "role": "Mrs. Agnihotri, a government office interviewer",
+   "scene": "Three officers are looking at you. Mrs. Agnihotri asks the questions.",
+   "lines": [
+    "You did not answer the last question well. Do you want to try again?",
+    "A man offers you money to move his file up. What do you do?",
+    "Your senior asks you to sign a wrong paper. Will you?",
+    "What do you do when you have too much work?",
+    "Do you think this interview went well?"
+   ]
+  },
+  "speak": "Answer: 'How do you handle too much work in one day?' Give your steps and one real example.",
+  "v": 2
+ },
+ {
+  "id": "x9-27-4",
+  "words": [
+   {
+    "w": "hesitate",
+    "m": "to stop because you are not sure",
+    "e": "Do not hesitate to ask if a question is not clear."
+   },
+   {
+    "w": "rejected",
+    "m": "not chosen",
+    "e": "I was rejected twice before I got this job."
+   },
+   {
+    "w": "manager",
+    "m": "a person who leads a team",
+    "e": "What did you do when your manager was unfair?"
+   },
+   {
+    "w": "lesson",
+    "m": "something you learn from what happened",
+    "e": "That bad day gave me an important lesson."
+   },
+   {
+    "w": "weak",
+    "m": "not strong",
+    "e": "I was weak in English, so I joined a class."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I should have asked for help earlier.",
+    "bad": [
+     "I should have ask for help earlier.",
+     "I should has asked for help earlier."
+    ],
+    "why": "After 'should have', use the third form."
+   },
+   {
+    "ok": "Why do you think you can do this?",
+    "bad": [
+     "Why you think you can do this?",
+     "Why do you think can you do this?"
+    ],
+    "why": "Ask with 'do you', and then say 'you can'."
+   },
+   {
+    "ok": "The best thing was to stay silent.",
+    "bad": [
+     "The best thing were to stay silent.",
+     "The best thing was to staying silent."
+    ],
+    "why": "Use 'was' with one thing, and the plain verb after 'to'."
+   }
+  ],
+  "builds": [
+   "I lost the match but not my hope",
+   "Let me explain what I did next"
+  ],
+  "talk": {
+   "role": "Mr. Dorji, a travel company interviewer",
+   "scene": "Mr. Dorji gives you a difficult situation with tourists.",
+   "lines": [
+    "Your bus breaks down on a hill at night. What do you do?",
+    "Twenty tourists are angry. What will you say to them?",
+    "One of them is ill. Who will you call?",
+    "Your phone has no signal. What now?",
+    "Have you ever been in real trouble? What happened?"
+   ]
+  },
+  "speak": "Answer: 'What will you do if you do not get this job?' Stay positive.",
+  "v": 2
+ }
+]

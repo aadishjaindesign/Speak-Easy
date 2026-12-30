@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x29-1",
+  "words": [
+   {
+    "w": "interviewer",
+    "m": "the person who asks the questions",
+    "e": "The interviewer smiled and offered me a chair."
+   },
+   {
+    "w": "impress",
+    "m": "to make someone admire you",
+    "e": "He wore a new suit to impress them."
+   },
+   {
+    "w": "prepare",
+    "m": "to get ready",
+    "e": "I will prepare my answers tonight."
+   },
+   {
+    "w": "company",
+    "m": "a business",
+    "e": "This company makes shoes and bags."
+   },
+   {
+    "w": "hire",
+    "m": "to give someone a job",
+    "e": "They will hire only two people today."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have read about your company.",
+    "bad": [
+     "I have reading about your company.",
+     "I has read about your company."
+    ],
+    "why": "Use have + third form: read."
+   },
+   {
+    "ok": "I enjoy meeting new people.",
+    "bad": [
+     "I enjoy to meet new people.",
+     "I am enjoy meeting new people."
+    ],
+    "why": "After 'enjoy', use the -ing form."
+   },
+   {
+    "ok": "When will I hear from you?",
+    "bad": [
+     "When I will hear from you?",
+     "When will I heard from you?"
+    ],
+    "why": "In questions, 'will' comes before the subject."
+   }
+  ],
+  "builds": [
+   "I would be happy to join you",
+   "I am ready to answer your questions"
+  ],
+  "talk": {
+   "role": "Ms. Kapadia, head of a design company",
+   "scene": "This is a full interview for a junior designer job.",
+   "lines": [
+    "Good morning. How would you describe yourself?",
+    "Which work are you most proud of?",
+    "How do you deal with changes at the last minute?",
+    "Where do you want to be in three years?",
+    "What would you like to ask me?"
+   ]
+  },
+  "speak": "Give complete answers to these two questions in one go: 'Why this company?' and 'Why now?'",
+  "v": 2
+ },
+ {
+  "id": "x29-2",
+  "words": [
+   {
+    "w": "punctuality",
+    "m": "always being on time",
+    "e": "Punctuality matters here, the gate closes at nine."
+   },
+   {
+    "w": "vacancy",
+    "m": "a job that is open",
+    "e": "There is one vacancy for a driver."
+   },
+   {
+    "w": "document",
+    "m": "an official paper",
+    "e": "Which document proves your age?"
+   },
+   {
+    "w": "selected",
+    "m": "chosen",
+    "e": "Only three people were selected from fifty."
+   },
+   {
+    "w": "promotion",
+    "m": "a move to a higher job",
+    "e": "After two years, she got a promotion to team leader."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have applied for two jobs.",
+    "bad": [
+     "I have apply for two jobs.",
+     "I has applied for two job."
+    ],
+    "why": "Use have + third form: applied."
+   },
+   {
+    "ok": "I left because the office was far.",
+    "bad": [
+     "I left because of the office was far.",
+     "I leaved because the office was far."
+    ],
+    "why": "'Because' is followed by a subject and verb."
+   },
+   {
+    "ok": "I am free to join from Monday.",
+    "bad": [
+     "I am free for join from Monday.",
+     "I free to join from Monday."
+    ],
+    "why": "Say 'free to' + verb."
+   }
+  ],
+  "builds": [
+   "I always reach the office early",
+   "My last job taught me patience"
+  ],
+  "talk": {
+   "role": "Mr. Bhatia, a supermarket manager",
+   "scene": "This is the full interview for a cashier job.",
+   "lines": [
+    "Hello, please sit. What have you done till now?",
+    "Are you good with numbers, and how do you know that?",
+    "What will you do if the cash is short at night?",
+    "How will you treat a slow, old customer?",
+    "Do you have any question about the work?"
+   ]
+  },
+  "speak": "Record your best interview answer: greet the panel, introduce yourself, give one strong example, and thank them.",
+  "v": 2
+ },
+ {
+  "id": "x6-29-1",
+  "words": [
+   {
+    "w": "resume",
+    "m": "a paper about your study and work",
+    "e": "Bring two copies of your resume to the interview."
+   },
+   {
+    "w": "panel",
+    "m": "a group of people who interview you",
+    "e": "Three people were sitting on the panel."
+   },
+   {
+    "w": "experience",
+    "m": "what you learn from doing work",
+    "e": "I have six months of experience in a shop."
+   },
+   {
+    "w": "future",
+    "m": "the time that will come",
+    "e": "In the future, I want to open my own office."
+   },
+   {
+    "w": "answer",
+    "m": "to reply to a question",
+    "e": "Think first, and then answer in a clear voice."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "May I come in, sir?",
+    "bad": [
+     "May I coming in, sir?",
+     "May I to come in, sir?"
+    ],
+    "why": "After 'may I', use the plain verb."
+   },
+   {
+    "ok": "I heard about this job from a friend.",
+    "bad": [
+     "I hear about this job from a friend yesterday.",
+     "I was heard about this job from a friend."
+    ],
+    "why": "Use the past form 'heard'."
+   },
+   {
+    "ok": "I am available from next Monday.",
+    "bad": [
+     "I available from next Monday.",
+     "I am availables from next Monday."
+    ],
+    "why": "Use the verb 'am' before 'available'."
+   }
+  ],
+  "builds": [
+   "I have brought all my papers",
+   "This job is close to my home"
+  ],
+  "talk": {
+   "role": "Mr. Shekhawat, a cooperative bank manager",
+   "scene": "This is a full interview for a clerk's job. Answer without stopping.",
+   "lines": [
+    "Good morning, please sit down. Could you introduce yourself?",
+    "Why do you want this job?",
+    "What are your strengths and your weakness?",
+    "Where do you see yourself after five years?",
+    "Do you want to ask us anything?"
+   ]
+  },
+  "speak": "Do a full mock interview alone: introduce yourself, give two strengths, one weakness and your five-year goal.",
+  "v": 2
+ },
+ {
+  "id": "x6-29-2",
+  "words": [
+   {
+    "w": "shake",
+    "m": "to hold and move a hand to greet",
+    "e": "Do not shake hands until the other person offers."
+   },
+   {
+    "w": "folder",
+    "m": "a cover that holds papers",
+    "e": "Keep your certificates in a neat folder."
+   },
+   {
+    "w": "smart",
+    "m": "clean and well dressed",
+    "e": "A smart look helps on the interview day."
+   },
+   {
+    "w": "skills",
+    "m": "things you can do well",
+    "e": "My computer skills include Excel, Word and Tally."
+   },
+   {
+    "w": "contact",
+    "m": "to call or write to someone",
+    "e": "We will contact you by phone within a week."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I prepared well for this interview.",
+    "bad": [
+     "I prepare well for this interview last week.",
+     "I was prepared well this interview for."
+    ],
+    "why": "Use the past form for finished work."
+   },
+   {
+    "ok": "Which work did you enjoy the most?",
+    "bad": [
+     "Which work did you enjoyed the most?",
+     "Which work you enjoyed did the most?"
+    ],
+    "why": "After 'did', use the first form."
+   },
+   {
+    "ok": "I want to learn from senior people.",
+    "bad": [
+     "I want learn from senior people.",
+     "I want to learning from senior people."
+    ],
+    "why": "After 'want', use 'to' and the plain verb."
+   }
+  ],
+  "builds": [
+   "Thank you for giving me this chance",
+   "I can use Excel without any help"
+  ],
+  "talk": {
+   "role": "Ms. Irani, head of a travel office",
+   "scene": "This is a complete interview for an office assistant.",
+   "lines": [
+    "Welcome! Did you find our office easily?",
+    "Tell me, what have you studied so far?",
+    "What do you know about our company?",
+    "How will you help a guest who missed a flight?",
+    "When can you join us if we select you?"
+   ]
+  },
+  "speak": "Answer three questions in a row: Why this job? Why this company? Why you?",
+  "v": 2
+ },
+ {
+  "id": "x6-29-3",
+  "words": [
+   {
+    "w": "final",
+    "m": "the last one",
+    "e": "This is the final round, so give your best."
+   },
+   {
+    "w": "marks",
+    "m": "the points you get in an exam",
+    "e": "My marks in accounts were the highest in class."
+   },
+   {
+    "w": "clearly",
+    "m": "in a way that is easy to understand",
+    "e": "Speak clearly and look at the person."
+   },
+   {
+    "w": "dream",
+    "m": "something you want very much",
+    "e": "My dream is to become a bank manager."
+   },
+   {
+    "w": "smile",
+    "m": "a happy look on the face",
+    "e": "Enter the room with a small smile."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have been preparing since last month.",
+    "bad": [
+     "I am preparing since last month.",
+     "I have been prepare since last month."
+    ],
+    "why": "With 'since', use 'have been' and the 'ing' form."
+   },
+   {
+    "ok": "My family supports my decision fully.",
+    "bad": [
+     "My family support my decision full.",
+     "My family is supports my decision fully."
+    ],
+    "why": "Use 'supports' and 'fully'."
+   },
+   {
+    "ok": "I like this work because it helps people.",
+    "bad": [
+     "I like this work because it help people.",
+     "I am like this work because it helps people."
+    ],
+    "why": "Use 'like' without 'am', and 'helps' with 'it'."
+   }
+  ],
+  "builds": [
+   "I want to become a senior accountant",
+   "Please tell me about the next step"
+  ],
+  "talk": {
+   "role": "Mr. Rizvi, a college placement officer",
+   "scene": "This is your practice interview before the real one tomorrow.",
+   "lines": [
+    "Let us begin. Who are you and what do you do?",
+    "Describe a problem you solved. What did you do?",
+    "How do you spend your free time?",
+    "What salary do you expect?",
+    "How do you feel about tomorrow?"
+   ]
+  },
+  "speak": "Pretend you just finished an interview. Say your closing lines: thank them, repeat your interest and ask one question.",
+  "v": 2
+ },
+ {
+  "id": "x9-29-1",
+  "words": [
+   {
+    "w": "greet",
+    "m": "to say hello to someone",
+    "e": "Always greet the guard and the receptionist too."
+   },
+   {
+    "w": "question",
+    "m": "something you ask",
+    "e": "My last question is about your free time."
+   },
+   {
+    "w": "seat",
+    "m": "a place to sit",
+    "e": "Please take a seat, we will begin in a minute."
+   },
+   {
+    "w": "success",
+    "m": "getting what you worked for",
+    "e": "My biggest success was passing the Tally exam."
+   },
+   {
+    "w": "reach",
+    "m": "to get to a place",
+    "e": "I started early to reach on time."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have worked hard to reach here.",
+    "bad": [
+     "I have work hard to reach here.",
+     "I am worked hard to reach here."
+    ],
+    "why": "After 'have', use the third form 'worked'."
+   },
+   {
+    "ok": "Is there anything you want to ask?",
+    "bad": [
+     "Is there anything do you want to ask?",
+     "Are there anything you want to ask?"
+    ],
+    "why": "After 'anything', say 'you want'."
+   },
+   {
+    "ok": "I saw your advertisement in the newspaper.",
+    "bad": [
+     "I seen your advertisement in the newspaper.",
+     "I was saw your advertisement in the newspaper."
+    ],
+    "why": "The past of 'see' is 'saw'."
+   }
+  ],
+  "builds": [
+   "I can bring my certificates tomorrow",
+   "Your office is very neat and quiet"
+  ],
+  "talk": {
+   "role": "Mr. Dalvi, an electricity company officer",
+   "scene": "This is a full interview for a data entry job.",
+   "lines": [
+    "Good morning. May I see your papers?",
+    "Who are you, and what have you studied?",
+    "How fast and how correctly can you type?",
+    "What will you do if you find a mistake in the data?",
+    "Why do you want to work with us and not somewhere else?"
+   ]
+  },
+  "speak": "Do a mock interview for a receptionist's job: greeting, introduction, two strengths and one question.",
+  "v": 2
+ },
+ {
+  "id": "x9-29-2",
+  "words": [
+   {
+    "w": "wish",
+    "m": "to want something to happen",
+    "e": "I wish to work here for many years."
+   },
+   {
+    "w": "round",
+    "m": "one part of an interview",
+    "e": "I cleared the first round of the interview yesterday."
+   },
+   {
+    "w": "details",
+    "m": "small pieces of information",
+    "e": "Tell me the details of your last job."
+   },
+   {
+    "w": "present",
+    "m": "to show or explain to others",
+    "e": "Can you present your project in two minutes?"
+   },
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "She gave a polite answer to a rude question."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I was working in a shop until May.",
+    "bad": [
+     "I was work in a shop until May.",
+     "I am working in a shop until last May."
+    ],
+    "why": "Use 'was' with the 'ing' form."
+   },
+   {
+    "ok": "I think my skills will help you.",
+    "bad": [
+     "I thinking my skills will help you.",
+     "I think my skills will helps you."
+    ],
+    "why": "After 'will', use the plain verb."
+   },
+   {
+    "ok": "What did you learn from your last job?",
+    "bad": [
+     "What you learned from your last job?",
+     "What did you learned from your last job?"
+    ],
+    "why": "After 'did', use the first form."
+   }
+  ],
+  "builds": [
+   "I want to give you a short example",
+   "I read about your company last night"
+  ],
+  "talk": {
+   "role": "Ms. Frances, a school interviewer",
+   "scene": "This is a complete interview for a computer teacher's job.",
+   "lines": [
+    "Hello! Could you please introduce yourself?",
+    "Why do you want to teach?",
+    "How will you teach a child who is afraid of computers?",
+    "What is your weak point as a teacher?",
+    "Where do you want to be in five years?"
+   ]
+  },
+  "speak": "Do a mock interview for a shop job: introduction, why this job, one difficult customer and your closing line.",
+  "v": 2
+ },
+ {
+  "id": "x9-29-3",
+  "words": [
+   {
+    "w": "trial",
+    "m": "a short time to test someone",
+    "e": "We will take you on a trial for one month."
+   },
+   {
+    "w": "timing",
+    "m": "the hours of work",
+    "e": "Is the timing of nine to six fine with you?"
+   },
+   {
+    "w": "learnt",
+    "m": "got new knowledge",
+    "e": "I have learnt a lot from my mistakes."
+   },
+   {
+    "w": "calmly",
+    "m": "without worry or anger",
+    "e": "Answer calmly, even if you do not know."
+   },
+   {
+    "w": "select",
+    "m": "to choose",
+    "e": "We will select two people out of twenty."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Tell us why you want this job.",
+    "bad": [
+     "Tell us why do you want this job.",
+     "Tell to us why you want this job."
+    ],
+    "why": "Inside a sentence, say 'why you want'."
+   },
+   {
+    "ok": "I would like to work in accounts.",
+    "bad": [
+     "I would like work in accounts.",
+     "I am like to work in accounts."
+    ],
+    "why": "After 'would like', use 'to' and the plain verb."
+   },
+   {
+    "ok": "We will call you by this evening.",
+    "bad": [
+     "We will calling you by this evening.",
+     "We will called you by this evening."
+    ],
+    "why": "After 'will', use the plain verb."
+   }
+  ],
+  "builds": [
+   "Please keep your phone on silent",
+   "I am sure about my choice"
+  ],
+  "talk": {
+   "role": "Mr. Noronha, a courier company manager",
+   "scene": "A full interview for an office job. Give complete answers.",
+   "lines": [
+    "Thank you for waiting. How are you feeling?",
+    "What should I know about you?",
+    "What was the biggest problem you ever solved?",
+    "Can you work under pressure in the festival season?",
+    "If I say yes today, what will be your first step?"
+   ]
+  },
+  "speak": "Ask yourself the five hardest questions you know and answer each one in two sentences.",
+  "v": 2
+ },
+ {
+  "id": "x9-29-4",
+  "words": [
+   {
+    "w": "strengths",
+    "m": "the things you are good at",
+    "e": "What are your three main strengths?"
+   },
+   {
+    "w": "email",
+    "m": "a letter sent by computer",
+    "e": "We will send the result to your email."
+   },
+   {
+    "w": "nervously",
+    "m": "in a worried way",
+    "e": "He nervously dropped his papers on the floor."
+   },
+   {
+    "w": "believe",
+    "m": "to think that something is true",
+    "e": "I believe that hard work brings good results."
+   },
+   {
+    "w": "closing",
+    "m": "the last part",
+    "e": "Your closing words should be a thank you."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I came here by bus this morning.",
+    "bad": [
+     "I come here by bus this morning at nine.",
+     "I was came here by bus this morning."
+    ],
+    "why": "The past of 'come' is 'came'."
+   },
+   {
+    "ok": "How soon will I know the result?",
+    "bad": [
+     "How soon I will know the result?",
+     "How soon will I knowing the result?"
+    ],
+    "why": "In a question, 'will' comes before 'I'."
+   },
+   {
+    "ok": "It was a pleasure talking to you.",
+    "bad": [
+     "It was a pleasure talk to you.",
+     "It were a pleasure talking to you."
+    ],
+    "why": "Say 'a pleasure' with the 'ing' form."
+   }
+  ],
+  "builds": [
+   "I have answered all the questions honestly",
+   "I will wait for your phone call"
+  ],
+  "talk": {
+   "role": "Mrs. Lyngdoh, head of a tourist office",
+   "scene": "The last mock interview of your course. Do your best!",
+   "lines": [
+    "Welcome! Tell me, who are you in three sentences?",
+    "Why did you choose the tourism field?",
+    "A tourist lost a passport. How will you help?",
+    "What are you still trying to improve?",
+    "What is the last thing you want to tell me?"
+   ]
+  },
+  "speak": "Do a mock interview for your dream job. Say the questions and give your answers too.",
+  "v": 2
+ }
+]

@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x25-1",
+  "words": [
+   {
+    "w": "database",
+    "m": "information kept in order on a computer",
+    "e": "We store all customer names in a database."
+   },
+   {
+    "w": "team",
+    "m": "a group working together",
+    "e": "There were four people in our project team."
+   },
+   {
+    "w": "problem",
+    "m": "something difficult that needs an answer",
+    "e": "The problem was that bills had mistakes."
+   },
+   {
+    "w": "sheet",
+    "m": "one page in a file or book",
+    "e": "I made an Excel sheet for daily sales."
+   },
+   {
+    "w": "finish",
+    "m": "to complete something",
+    "e": "We worked late to finish before Monday."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "We tested it for a week.",
+    "bad": [
+     "We test it for a week ago.",
+     "We was tested it for a week."
+    ],
+    "why": "Use the simple past for finished work."
+   },
+   {
+    "ok": "It saved us two hours a day.",
+    "bad": [
+     "It save us two hours a day.",
+     "It saved to us two hours a day."
+    ],
+    "why": "Say 'saved us', without 'to'."
+   },
+   {
+    "ok": "My part was to make the poster.",
+    "bad": [
+     "My part was to making the poster.",
+     "My part were to make the poster."
+    ],
+    "why": "After 'was to', use the plain verb."
+   }
+  ],
+  "builds": [
+   "I made a website for a bakery",
+   "We collected the numbers from ten shops"
+  ],
+  "talk": {
+   "role": "Sneha, a senior designer",
+   "scene": "She wants to hear about a poster, video or file you made.",
+   "lines": [
+    "I would love to see your work. What did you make?",
+    "Who was it for?",
+    "How did you begin?",
+    "What was the most difficult part?",
+    "What would you do better next time?"
+   ]
+  },
+  "speak": "Talk about a time when you helped someone with your computer skills. What was wrong, what did you do, and what changed?",
+  "v": 2
+ },
+ {
+  "id": "x25-2",
+  "words": [
+   {
+    "w": "method",
+    "m": "a way of doing something",
+    "e": "This new method is faster than the old one."
+   },
+   {
+    "w": "error",
+    "m": "a mistake",
+    "e": "One small error changed the total."
+   },
+   {
+    "w": "record",
+    "m": "information written down to keep",
+    "e": "We keep a record of every payment."
+   },
+   {
+    "w": "improvement",
+    "m": "a change that makes something better",
+    "e": "The new design is a big improvement on the old one."
+   },
+   {
+    "w": "client",
+    "m": "a person who pays for your work",
+    "e": "The client liked our design and paid at once."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I used Excel to make the list.",
+    "bad": [
+     "I used Excel for make the list.",
+     "I use Excel to made the list."
+    ],
+    "why": "Use 'to' + plain verb to show purpose."
+   },
+   {
+    "ok": "We worked as a team.",
+    "bad": [
+     "We worked like as team.",
+     "We was worked as a team."
+    ],
+    "why": "Say 'work as a team'."
+   },
+   {
+    "ok": "It took three days to finish.",
+    "bad": [
+     "It took three days for finish.",
+     "It taked three days to finish."
+    ],
+    "why": "The past of 'take' is 'took'."
+   }
+  ],
+  "builds": [
+   "Our teacher checked the final file",
+   "I changed the colours after the feedback"
+  ],
+  "talk": {
+   "role": "Mr. Iqbal, an accounts manager",
+   "scene": "He wants to know how you used Tally or Excel in practice.",
+   "lines": [
+    "So, have you used Tally or Excel for real work?",
+    "What kind of entries did you make?",
+    "How did you check for mistakes?",
+    "What did you do when the totals did not match?",
+    "How would you train a new person?"
+   ]
+  },
+  "speak": "Explain a project you would like to do in the future. What problem will it solve, who will use it, and what do you need?",
+  "v": 2
+ },
+ {
+  "id": "x6-25-1",
+  "words": [
+   {
+    "w": "plan",
+    "m": "to think about what you will do",
+    "e": "We had to plan every step before we started."
+   },
+   {
+    "w": "report",
+    "m": "a document with information",
+    "e": "The final report had twenty pages."
+   },
+   {
+    "w": "save",
+    "m": "to keep something from being lost",
+    "e": "The new system helped us to save two hours daily."
+   },
+   {
+    "w": "chart",
+    "m": "a picture that shows numbers",
+    "e": "I made a chart to compare the sales of two years."
+   },
+   {
+    "w": "tested",
+    "m": "checked if something works",
+    "e": "We tested the program with ten bills."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I made this project in Excel.",
+    "bad": [
+     "I maked this project in Excel.",
+     "I was made this project in Excel."
+    ],
+    "why": "The past of 'make' is 'made'."
+   },
+   {
+    "ok": "The biggest problem was the wrong data.",
+    "bad": [
+     "The biggest problem were the wrong data entry.",
+     "The most biggest problem was the wrong data."
+    ],
+    "why": "Use 'was' with one problem, and do not add 'most' to 'biggest'."
+   },
+   {
+    "ok": "It took us two weeks to finish.",
+    "bad": [
+     "It taked us two weeks to finish.",
+     "It took us two weeks to finishing."
+    ],
+    "why": "The past of 'take' is 'took'."
+   }
+  ],
+  "builds": [
+   "I collected the data from three shops",
+   "Our teacher checked the work every week"
+  ],
+  "talk": {
+   "role": "Mr. Venkat, an examiner at your institute",
+   "scene": "You made a billing sheet as your final project. Explain it.",
+   "lines": [
+    "What is your project about?",
+    "Why did you choose this topic?",
+    "What was the most difficult part?",
+    "How did you solve that problem?",
+    "What will you add if you get one more week?"
+   ]
+  },
+  "speak": "Talk about a class project. Say the problem, what you did and the result in one minute.",
+  "v": 2
+ },
+ {
+  "id": "x6-25-2",
+  "words": [
+   {
+    "w": "stock",
+    "m": "goods kept in a shop",
+    "e": "The software shows how much stock is left."
+   },
+   {
+    "w": "formula",
+    "m": "a rule that makes Excel count",
+    "e": "I used a formula to add all the amounts."
+   },
+   {
+    "w": "member",
+    "m": "one person of a group",
+    "e": "Each member of the group had one task."
+   },
+   {
+    "w": "mistake",
+    "m": "something done wrong",
+    "e": "We found a mistake in the last column."
+   },
+   {
+    "w": "useful",
+    "m": "helpful for doing something",
+    "e": "The shop owner said the new list was very useful."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My job was to enter the bills.",
+    "bad": [
+     "My job was to entering the bills.",
+     "My job were to enter the bills."
+    ],
+    "why": "After 'to', use the plain verb."
+   },
+   {
+    "ok": "We divided the work into four parts.",
+    "bad": [
+     "We divide the work into four parts yesterday.",
+     "We were divided the work into four part."
+    ],
+    "why": "Use the past form for finished work."
+   },
+   {
+    "ok": "Now the owner can see everything quickly.",
+    "bad": [
+     "Now the owner can sees everything quickly.",
+     "Now the owner can to see everything quickly."
+    ],
+    "why": "After 'can', use the plain verb."
+   }
+  ],
+  "builds": [
+   "The old method was slow and costly",
+   "I learned to work with a team"
+  ],
+  "talk": {
+   "role": "Ms. Rosy, a small bakery owner",
+   "scene": "Ms. Rosy wants a record system like the one you made. Explain it.",
+   "lines": [
+    "I heard you made something for a medical shop. What was it?",
+    "How did it help them?",
+    "Can it work for my bakery too?",
+    "What do you need from me to start?",
+    "How many days will it take?"
+   ]
+  },
+  "speak": "Explain how you would make a simple attendance system for your class. Use problem, action and result.",
+  "v": 2
+ },
+ {
+  "id": "x6-25-3",
+  "words": [
+   {
+    "w": "topic",
+    "m": "the subject of your work",
+    "e": "The topic of our project was school fees."
+   },
+   {
+    "w": "customer",
+    "m": "a person who buys things",
+    "e": "Every customer now gets a printed bill."
+   },
+   {
+    "w": "faster",
+    "m": "with more speed",
+    "e": "Billing is much faster now than before."
+   },
+   {
+    "w": "research",
+    "m": "careful study to find facts",
+    "e": "We did research by talking to twenty students."
+   },
+   {
+    "w": "complete",
+    "m": "to finish",
+    "e": "I worked at night to complete the last part."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I learned a lot from this project.",
+    "bad": [
+     "I learned lot from this project.",
+     "I am learned a lot from this project."
+    ],
+    "why": "Say 'a lot', and do not use 'am' before 'learned'."
+   },
+   {
+    "ok": "The program shows the total at the end.",
+    "bad": [
+     "The program show the total at the end.",
+     "The program is shows the total at the end."
+    ],
+    "why": "'The program' is one thing, so use 'shows'."
+   },
+   {
+    "ok": "We were working on it for a month.",
+    "bad": [
+     "We was working on it for a month.",
+     "We were work on it for a month."
+    ],
+    "why": "Use 'were' with 'we' and then the 'ing' form."
+   }
+  ],
+  "builds": [
+   "My partner designed the first page",
+   "The owner still uses our sheet today"
+  ],
+  "talk": {
+   "role": "Mr. Hegde, an interviewer at a software company",
+   "scene": "Mr. Hegde wants to know what you did yourself in your project.",
+   "lines": [
+    "Tell me about your best project. What was it?",
+    "How many people were in your team?",
+    "What was your own part in it?",
+    "What went wrong, and what did you do?",
+    "What did you learn from it?"
+   ]
+  },
+  "speak": "Talk about something you organised, such as a party or trip, like a project: problem, action, result.",
+  "v": 2
+ },
+ {
+  "id": "x9-25-1",
+  "words": [
+   {
+    "w": "survey",
+    "m": "asking many people the same questions",
+    "e": "We did a survey of fifty shop owners."
+   },
+   {
+    "w": "idea",
+    "m": "a thought or plan",
+    "e": "The idea came from my father's shop."
+   },
+   {
+    "w": "simple",
+    "m": "easy to use",
+    "e": "We kept the screen simple for older people."
+   },
+   {
+    "w": "weeks",
+    "m": "periods of seven days",
+    "e": "The project took three weeks from start to finish."
+   },
+   {
+    "w": "print",
+    "m": "to put on paper with a machine",
+    "e": "Now they can print a bill in ten seconds."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "The old system was full of errors.",
+    "bad": [
+     "The old system were full of errors.",
+     "The old system was full from errors."
+    ],
+    "why": "Say 'full of', and use 'was' with one system."
+   },
+   {
+    "ok": "I had to learn a new formula.",
+    "bad": [
+     "I had to learned a new formula.",
+     "I had learn a new formula."
+    ],
+    "why": "After 'had to', use the plain verb."
+   },
+   {
+    "ok": "Each of us had a clear role.",
+    "bad": [
+     "Each of us have had a clear role each.",
+     "Each of us was had a clear role."
+    ],
+    "why": "Say 'each of us had'."
+   }
+  ],
+  "builds": [
+   "We lost our file two days before",
+   "The teacher gave us full marks for it"
+  ],
+  "talk": {
+   "role": "Ms. Shalu, a class coordinator",
+   "scene": "Ms. Shalu writes about the best projects of the year.",
+   "lines": [
+    "Your project won a prize! What is it called?",
+    "Who will use it?",
+    "What was your happiest moment during the work?",
+    "What was your worst day?",
+    "What will you do with the project now?"
+   ]
+  },
+  "speak": "Talk about a school project you remember. What was the aim, what did you do and what was the result?",
+  "v": 2
+ },
+ {
+  "id": "x9-25-2",
+  "words": [
+   {
+    "w": "goal",
+    "m": "something you want to reach",
+    "e": "Our goal was to stop mistakes in the fee list."
+   },
+   {
+    "w": "data",
+    "m": "facts and numbers",
+    "e": "We put the data of two hundred students in one sheet."
+   },
+   {
+    "w": "draw",
+    "m": "to make a picture with a pencil",
+    "e": "I had to draw the front page by hand."
+   },
+   {
+    "w": "helped",
+    "m": "made it easier for someone",
+    "e": "My sister helped me to check the numbers."
+   },
+   {
+    "w": "quicker",
+    "m": "taking less time",
+    "e": "The new way is quicker than writing by hand."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "The project was finished on time.",
+    "bad": [
+     "The project was finish on time.",
+     "The project finished it on time."
+    ],
+    "why": "Say 'was finished' for work that people did."
+   },
+   {
+    "ok": "We tested it again and again.",
+    "bad": [
+     "We test it again and again last month.",
+     "We were tested it again and again."
+    ],
+    "why": "Use the past form 'tested' for finished work."
+   },
+   {
+    "ok": "How did you divide the work?",
+    "bad": [
+     "How you divided the work?",
+     "How did you divided the work?"
+    ],
+    "why": "After 'did', use the first form."
+   }
+  ],
+  "builds": [
+   "I wrote the names in a table first",
+   "Two members left in the first week"
+  ],
+  "talk": {
+   "role": "Mr. Suri, a tax office owner",
+   "scene": "You made a GST billing sheet. Mr. Suri wants to understand it.",
+   "lines": [
+    "What does your sheet do?",
+    "Which problem does it solve?",
+    "How do you know that the numbers are right?",
+    "What was your own idea in this work?",
+    "Can you make one for my office?"
+   ]
+  },
+  "speak": "Explain a small problem at your home or shop and how you solved it. Use problem, action and result.",
+  "v": 2
+ },
+ {
+  "id": "x9-25-3",
+  "words": [
+   {
+    "w": "search",
+    "m": "to look for something",
+    "e": "You can search a student by name or number."
+   },
+   {
+    "w": "staff",
+    "m": "people who work in a place",
+    "e": "The staff learned the new system in one day."
+   },
+   {
+    "w": "target",
+    "m": "a number you want to reach",
+    "e": "Our target was to finish ten pages every day."
+   },
+   {
+    "w": "saved",
+    "m": "kept from being wasted",
+    "e": "The new list saved the shop five hundred rupees a week."
+   },
+   {
+    "w": "partner",
+    "m": "a person who works with you",
+    "e": "My partner took the photos and I wrote the text."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Nobody had tried this idea before.",
+    "bad": [
+     "Nobody had try this idea before.",
+     "Nobody have tried this idea before."
+    ],
+    "why": "After 'had', use the third form 'tried'."
+   },
+   {
+    "ok": "I checked every number by hand.",
+    "bad": [
+     "I check every number by hand yesterday.",
+     "I was checked every number by hand."
+    ],
+    "why": "Use the past form 'checked' for finished work."
+   },
+   {
+    "ok": "Now it takes only five minutes.",
+    "bad": [
+     "Now it take only five minutes.",
+     "Now it is takes only five minutes."
+    ],
+    "why": "Use 'takes' with 'it'."
+   }
+  ],
+  "builds": [
+   "We used three colours in the chart",
+   "The customer asked for two small changes"
+  ],
+  "talk": {
+   "role": "Ms. Diana, a website company manager",
+   "scene": "You made a small website in class. Explain it to Ms. Diana.",
+   "lines": [
+    "What kind of website did you make?",
+    "How many pages does it have?",
+    "What did you find difficult?",
+    "How did you choose the colours and photos?",
+    "If I give you a real client, are you ready?"
+   ]
+  },
+  "speak": "Talk about a project that went wrong. What happened, and what will you do differently next time?",
+  "v": 2
+ },
+ {
+  "id": "x9-25-4",
+  "words": [
+   {
+    "w": "aim",
+    "m": "what you want to do",
+    "e": "The aim of the project was to help small shops."
+   },
+   {
+    "w": "slide",
+    "m": "one page of a presentation",
+    "e": "I made one slide for each month of sales."
+   },
+   {
+    "w": "teacher",
+    "m": "a person who teaches",
+    "e": "Our teacher wanted a report every Friday."
+   },
+   {
+    "w": "expenses",
+    "m": "money that you spend",
+    "e": "The app shows your daily expenses in a chart."
+   },
+   {
+    "w": "improved",
+    "m": "became better",
+    "e": "Sales improved after we changed the price list."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "What I enjoyed most was the design.",
+    "bad": [
+     "What I enjoy most was the design work it.",
+     "What did I enjoyed most was the design."
+    ],
+    "why": "Say 'what I enjoyed most was'."
+   },
+   {
+    "ok": "We could not have done it alone.",
+    "bad": [
+     "We could not have did it alone.",
+     "We could not has done it alone."
+    ],
+    "why": "After 'could not have', use the third form 'done'."
+   },
+   {
+    "ok": "The report must be ready by Friday.",
+    "bad": [
+     "The report must ready by Friday.",
+     "The report must being ready by Friday."
+    ],
+    "why": "Use 'be' after 'must'."
+   }
+  ],
+  "builds": [
+   "I kept a list of all the errors",
+   "Our customer still calls to thank us"
+  ],
+  "talk": {
+   "role": "Mr. Rego, a bank interviewer",
+   "scene": "Mr. Rego asks you to explain your course project in simple words.",
+   "lines": [
+    "Can you explain your project to a person who knows no computers?",
+    "Why was it needed?",
+    "Which part did you do yourself?",
+    "What result can you show me in numbers?",
+    "What did this project teach you about yourself?"
+   ]
+  },
+  "speak": "Explain your dream project. What problem will it solve, how will you do it and who will use it?",
+  "v": 2
+ }
+]

@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x18-1",
+  "words": [
+   {
+    "w": "discuss",
+    "m": "to talk about something with others",
+    "e": "Let us discuss the plan before we vote."
+   },
+   {
+    "w": "example",
+    "m": "one thing that shows what you mean",
+    "e": "Give an example so that we can understand."
+   },
+   {
+    "w": "majority",
+    "m": "more than half of the people",
+    "e": "The majority voted yes, only two said no."
+   },
+   {
+    "w": "leader",
+    "m": "a person who guides a group",
+    "e": "A good leader lets everyone speak."
+   },
+   {
+    "w": "topic",
+    "m": "the subject people talk about",
+    "e": "The topic of today's talk is clean water."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I agree with what she said.",
+    "bad": [
+     "I am agree with what she said.",
+     "I agree to what she say."
+    ],
+    "why": "'Agree' is a verb and goes with 'with'."
+   },
+   {
+    "ok": "Everyone has a right to speak.",
+    "bad": [
+     "Everyone have a right to speak.",
+     "Everyone are having right to speak."
+    ],
+    "why": "'Everyone' takes a singular verb."
+   },
+   {
+    "ok": "May I say something here?",
+    "bad": [
+     "May I saying something here?",
+     "I may say something here is?"
+    ],
+    "why": "After 'may I', use the plain verb."
+   }
+  ],
+  "builds": [
+   "We have only five minutes left",
+   "Nobody has talked about the cost yet"
+  ],
+  "talk": {
+   "role": "Anil, a group discussion leader",
+   "scene": "Topic: 'Should plastic bags be banned?' Anil is leading the group.",
+   "lines": [
+    "Our topic is plastic bags. Who would like to start?",
+    "Some shopkeepers say paper bags are costly. What do you think?",
+    "Can you give an example from your own area?",
+    "One member does not agree with you. How will you answer?",
+    "Time is almost over. Can you sum up in two lines?"
+   ]
+  },
+  "speak": "Topic: 'Is it better to work alone or in a team?' Open the discussion, give two points, and end with your decision.",
+  "v": 2
+ },
+ {
+  "id": "x18-2",
+  "words": [
+   {
+    "w": "argument",
+    "m": "a reason you give for your view",
+    "e": "Her strongest argument was about safety."
+   },
+   {
+    "w": "invite",
+    "m": "to ask someone to join",
+    "e": "I would like to invite Rohit to share his view."
+   },
+   {
+    "w": "unity",
+    "m": "being together as one",
+    "e": "Our team won because of its unity."
+   },
+   {
+    "w": "solution",
+    "m": "an answer to a problem",
+    "e": "We talked about the problem, now we need a solution."
+   },
+   {
+    "w": "silence",
+    "m": "when there is no sound",
+    "e": "After her speech, there was silence in the room."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Let me give you an example.",
+    "bad": [
+     "Let me to give you an example.",
+     "Let me giving you an example."
+    ],
+    "why": "After 'let me', use the plain verb."
+   },
+   {
+    "ok": "There are two sides to this.",
+    "bad": [
+     "There is two sides to this.",
+     "There are two side to this."
+    ],
+    "why": "Use 'there are' and a plural noun."
+   },
+   {
+    "ok": "In short, we need more buses.",
+    "bad": [
+     "In shortly, we need more buses.",
+     "In the short, we needs more buses."
+    ],
+    "why": "'In short' starts a quick summary."
+   }
+  ],
+  "builds": [
+   "Each person should speak for one minute",
+   "Her idea can save us money"
+  ],
+  "talk": {
+   "role": "Shalini, an HR trainer",
+   "scene": "Topic: 'Should exams be open book?' You are in a practice group discussion.",
+   "lines": [
+    "Let us begin. What is your first thought on open book exams?",
+    "Will students still study at home?",
+    "Do you know anyone who has tried this?",
+    "What would teachers say about it?",
+    "How would you end this discussion?"
+   ]
+  },
+  "speak": "Topic: 'Should every student do a part-time job?' Give two good points, one problem and a clear ending.",
+  "v": 2
+ },
+ {
+  "id": "x6-18-1",
+  "words": [
+   {
+    "w": "speaker",
+    "m": "a person who is talking",
+    "e": "Please do not stop the speaker in the middle."
+   },
+   {
+    "w": "group",
+    "m": "a number of people together",
+    "e": "Our group has eight members today."
+   },
+   {
+    "w": "share",
+    "m": "to tell others",
+    "e": "I want to share one fact about water."
+   },
+   {
+    "w": "quiet",
+    "m": "making little or no noise",
+    "e": "The hall became quiet when she began to talk."
+   },
+   {
+    "w": "firstly",
+    "m": "used before the first point",
+    "e": "Firstly, we need more buses in the city."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I agree with what Neha said.",
+    "bad": [
+     "I am agree with what Neha said.",
+     "I agree what Neha said."
+    ],
+    "why": "Say 'agree with', without 'am'."
+   },
+   {
+    "ok": "Can we hear from someone else now?",
+    "bad": [
+     "Can we hearing from someone else now?",
+     "Can we to hear from someone else now?"
+    ],
+    "why": "After 'can we', use the plain verb."
+   },
+   {
+    "ok": "There are three main reasons for this.",
+    "bad": [
+     "There is three main reasons for this.",
+     "There are three main reason for this."
+    ],
+    "why": "Use 'there are' and a plural word with 'three'."
+   }
+  ],
+  "builds": [
+   "We have only two minutes left",
+   "Everyone should get a chance to speak"
+  ],
+  "talk": {
+   "role": "Nadia, a student in your discussion group",
+   "scene": "The topic is 'Online shopping or local shops'. Discuss it with Nadia.",
+   "lines": [
+    "I think online shopping is better. Do you agree?",
+    "But it is cheaper. What do you say about that?",
+    "What will happen to small shops?",
+    "Can you give an example from your area?",
+    "So how can we end this discussion?"
+   ]
+  },
+  "speak": "Topic: 'Should plastic bags be banned?' Start the discussion, give two points and end it well.",
+  "v": 2
+ },
+ {
+  "id": "x6-18-2",
+  "words": [
+   {
+    "w": "point",
+    "m": "one idea in a talk",
+    "e": "My second point is about the cost."
+   },
+   {
+    "w": "fact",
+    "m": "something that is true",
+    "e": "It is a fact that smoking harms the lungs."
+   },
+   {
+    "w": "turn",
+    "m": "the time for you to do something",
+    "e": "Please wait, it is her turn to speak."
+   },
+   {
+    "w": "interrupt",
+    "m": "to stop someone who is speaking",
+    "e": "Sorry to interrupt, but we are losing time."
+   },
+   {
+    "w": "problem",
+    "m": "something bad that needs an answer",
+    "e": "Traffic is a big problem in our city."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Let us move to the next point.",
+    "bad": [
+     "Let us moving to the next point.",
+     "Let us to move to the next point."
+    ],
+    "why": "After 'let us', use the plain verb."
+   },
+   {
+    "ok": "Most people in the group agree with this.",
+    "bad": [
+     "Most people in the group agrees with this.",
+     "Most people in the group is agree with this."
+    ],
+    "why": "'Most people' is plural, so use 'agree'."
+   },
+   {
+    "ok": "She has not spoken even once.",
+    "bad": [
+     "She has not speak even once.",
+     "She have not spoken even once."
+    ],
+    "why": "Use 'has' with 'she' and the third form."
+   }
+  ],
+  "builds": [
+   "Your example explains the problem well",
+   "We should also think about poor families"
+  ],
+  "talk": {
+   "role": "Mr. Deshmukh, a college selector",
+   "scene": "Mr. Deshmukh asks you questions after your group discussion.",
+   "lines": [
+    "Good discussion. How did you feel about it?",
+    "Why did you speak only after two minutes?",
+    "One student was silent. What did you do to help?",
+    "Which point from another student did you like?",
+    "What will you do better next time?"
+   ]
+  },
+  "speak": "Topic: 'Work from home or work from office?' Give your view and add to a friend's point.",
+  "v": 2
+ },
+ {
+  "id": "x6-18-3",
+  "words": [
+   {
+    "w": "begin",
+    "m": "to start",
+    "e": "Shall we begin with the first question?"
+   },
+   {
+    "w": "disagree",
+    "m": "to have another opinion",
+    "e": "I respect you, but I disagree on this point."
+   },
+   {
+    "w": "together",
+    "m": "with each other",
+    "e": "If we work together, we can finish today."
+   },
+   {
+    "w": "briefly",
+    "m": "using few words",
+    "e": "Please explain your idea briefly, in two lines."
+   },
+   {
+    "w": "listen",
+    "m": "to pay attention to a voice",
+    "e": "Let us listen to Ajay before we decide."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "What do others think about this?",
+    "bad": [
+     "What does others think about this?",
+     "What others think about this do?"
+    ],
+    "why": "'Others' is plural, so use 'do'."
+   },
+   {
+    "ok": "The government should build more schools.",
+    "bad": [
+     "The government should builds more schools.",
+     "The government should to build more schools."
+    ],
+    "why": "After 'should', use the plain verb."
+   },
+   {
+    "ok": "I would like to add one example.",
+    "bad": [
+     "I would like add one example.",
+     "I would like to adding one example."
+    ],
+    "why": "After 'would like', use 'to' and the plain verb."
+   }
+  ],
+  "builds": [
+   "Let me begin with a simple question",
+   "Both ideas can work at the same time"
+  ],
+  "talk": {
+   "role": "Zoya, a teammate who talks too much",
+   "scene": "Zoya keeps speaking in your group. Give others a chance politely.",
+   "lines": [
+    "I have five more points! Can I say them all now?",
+    "But my points are important. Why should I stop?",
+    "Who should speak next?",
+    "What do you think of my first point?",
+    "Will you give the conclusion or shall I?"
+   ]
+  },
+  "speak": "Topic: 'Is social media good for students?' Open the discussion and invite others to speak.",
+  "v": 2
+ },
+ {
+  "id": "x8-18-1",
+  "words": [
+   {
+    "w": "allow",
+    "m": "to let someone do something",
+    "e": "Please allow me to complete my point."
+   },
+   {
+    "w": "member",
+    "m": "a person in a group",
+    "e": "Each member must speak at least once."
+   },
+   {
+    "w": "time",
+    "m": "minutes and hours",
+    "e": "We are running out of time, so let us finish."
+   },
+   {
+    "w": "increase",
+    "m": "to become more",
+    "e": "If we plant trees, the rain will increase."
+   },
+   {
+    "w": "law",
+    "m": "a rule made by the government",
+    "e": "We need a strong law against child labour."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I think we should hear both sides.",
+    "bad": [
+     "I think we should hearing both sides.",
+     "I am think we should hear both sides."
+    ],
+    "why": "After 'should', use the plain verb."
+   },
+   {
+    "ok": "Many people do not have clean water.",
+    "bad": [
+     "Many people does not have clean water.",
+     "Many people not have clean water."
+    ],
+    "why": "Use 'do not' with 'many people'."
+   },
+   {
+    "ok": "Can I say something about this?",
+    "bad": [
+     "Can I saying something about this?",
+     "Can I to say something about this?"
+    ],
+    "why": "After 'can I', use the plain verb."
+   }
+  ],
+  "builds": [
+   "Education can change a whole village",
+   "We have not talked about the cost"
+  ],
+  "talk": {
+   "role": "Ishaan, a student who speaks very little",
+   "scene": "Ishaan is silent in the group. Help Ishaan to join in.",
+   "lines": [
+    "I am not good at speaking. What should I say?",
+    "The topic is mobile phones in school. Is it good or bad?",
+    "What if people laugh at my English?",
+    "Do you want to hear my example?",
+    "Did I speak well?"
+   ]
+  },
+  "speak": "Topic: 'Should students do part-time jobs?' Open the discussion, give two points and end it.",
+  "v": 2
+ },
+ {
+  "id": "x8-18-2",
+  "words": [
+   {
+    "w": "youth",
+    "m": "young people",
+    "e": "The youth of today want good jobs."
+   },
+   {
+    "w": "villages",
+    "m": "small places outside cities",
+    "e": "Most villages still have no good doctor."
+   },
+   {
+    "w": "harm",
+    "m": "to hurt or damage",
+    "e": "Junk food can harm small children."
+   },
+   {
+    "w": "view",
+    "m": "what you think about something",
+    "e": "In my view, both parents should work."
+   },
+   {
+    "w": "stop",
+    "m": "to end something",
+    "e": "How can we stop people from wasting food?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have a different view on this.",
+    "bad": [
+     "I am having a different view on this.",
+     "I has a different view on this."
+    ],
+    "why": "Use 'have' for opinions, not 'am having'."
+   },
+   {
+    "ok": "One of my friends lost his job.",
+    "bad": [
+     "One of my friend lost his job.",
+     "One of my friends losed his job."
+    ],
+    "why": "Say 'one of my friends', and the past 'lost'."
+   },
+   {
+    "ok": "Nobody has talked about the farmers yet.",
+    "bad": [
+     "Nobody have talked about the farmers yet.",
+     "Nobody has talk about the farmers yet."
+    ],
+    "why": "Use 'has' with 'nobody' and then the third form."
+   }
+  ],
+  "builds": [
+   "Let him finish and then you speak",
+   "Good roads bring business to small towns"
+  ],
+  "talk": {
+   "role": "Ms. Reshma, a teacher who checks your group",
+   "scene": "Ms. Reshma asks you to discuss 'Fast food'.",
+   "lines": [
+    "Your topic is fast food. Who wants to begin?",
+    "Why do young people like it so much?",
+    "What harm does it do?",
+    "Can you ask your friend for an opinion?",
+    "What is the final answer of your group?"
+   ]
+  },
+  "speak": "Topic: 'Is it better to live alone or with family?' Give your view and invite another person to speak.",
+  "v": 2
+ },
+ {
+  "id": "x8-18-3",
+  "words": [
+   {
+    "w": "society",
+    "m": "all the people living together",
+    "e": "Our society must respect old people."
+   },
+   {
+    "w": "equal",
+    "m": "the same for all",
+    "e": "Girls and boys should get equal chances."
+   },
+   {
+    "w": "waste",
+    "m": "to use without need",
+    "e": "We waste too much water every day."
+   },
+   {
+    "w": "main",
+    "m": "most important",
+    "e": "The main problem is the lack of jobs."
+   },
+   {
+    "w": "rather",
+    "m": "more willingly",
+    "e": "I would rather walk than take a car."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Boys and girls should study together.",
+    "bad": [
+     "Boys and girls should studies together.",
+     "Boys and girls should to study together."
+    ],
+    "why": "After 'should', use the plain verb."
+   },
+   {
+    "ok": "The number of cars is growing fast.",
+    "bad": [
+     "The number of cars are growing fast.",
+     "The number of cars is grow fast."
+    ],
+    "why": "'The number' is one thing, so use 'is'."
+   },
+   {
+    "ok": "I want to go back to your point.",
+    "bad": [
+     "I want go back to your point.",
+     "I want to going back to your point."
+    ],
+    "why": "After 'want', use 'to' and the plain verb."
+   }
+  ],
+  "builds": [
+   "Your idea will help poor students most",
+   "We can save water in many ways"
+  ],
+  "talk": {
+   "role": "Mr. Sastry, a company selector",
+   "scene": "Mr. Sastry gives your group a problem to solve.",
+   "lines": [
+    "Your office must save money. What will you cut first?",
+    "Your friend does not agree with you. What will you say?",
+    "Who will tell the staff about it?",
+    "What can go wrong with this plan?",
+    "Can you tell me the plan in two lines?"
+   ]
+  },
+  "speak": "Topic: 'Should old people live in old-age homes?' Speak with care and give both sides.",
+  "v": 2
+ },
+ {
+  "id": "x8-18-4",
+  "words": [
+   {
+    "w": "nation",
+    "m": "a country and its people",
+    "e": "A nation grows when its women study."
+   },
+   {
+    "w": "effect",
+    "m": "a change caused by something",
+    "e": "Late nights have a bad effect on health."
+   },
+   {
+    "w": "survey",
+    "m": "asking many people the same questions",
+    "e": "A survey says that most students sleep late."
+   },
+   {
+    "w": "finish",
+    "m": "to come to the end",
+    "e": "Let me finish, then I will listen to you."
+   },
+   {
+    "w": "chance",
+    "m": "a time when you can do something",
+    "e": "Give Riya a chance, she has something to say."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "What you said is partly true.",
+    "bad": [
+     "What you say it is partly true.",
+     "What did you said is partly true."
+    ],
+    "why": "Say 'what you said is'."
+   },
+   {
+    "ok": "If prices rise, people will buy less.",
+    "bad": [
+     "If prices will rise, people will buy less.",
+     "If prices rises, people will buy less."
+    ],
+    "why": "After 'if', use the simple present."
+   },
+   {
+    "ok": "They have built a new school there.",
+    "bad": [
+     "They have build a new school there.",
+     "They has built a new school there."
+    ],
+    "why": "After 'have', use the third form 'built'."
+   }
+  ],
+  "builds": [
+   "Every student should learn to cook",
+   "I will speak after you finish"
+  ],
+  "talk": {
+   "role": "Lina, a student from another college",
+   "scene": "Discuss 'Mobile games are bad for children' with Lina.",
+   "lines": [
+    "I say mobile games are very bad. What do you think?",
+    "But some games teach maths. Is that not good?",
+    "How many hours are okay for a child?",
+    "Who should control it, parents or schools?",
+    "Shall we both agree on one final point?"
+   ]
+  },
+  "speak": "Topic: 'Is English necessary for success in India?' Give two points, one example and an ending.",
+  "v": 2
+ }
+]

@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x11-1",
+  "words": [
+   {
+    "w": "complaint",
+    "m": "words saying you are not happy",
+    "e": "I want to make a complaint about this fan."
+   },
+   {
+    "w": "exchange",
+    "m": "to give back and get another",
+    "e": "Can I exchange this shirt for a bigger size?"
+   },
+   {
+    "w": "warranty",
+    "m": "a promise to repair for free",
+    "e": "The mixer has a two-year warranty."
+   },
+   {
+    "w": "delay",
+    "m": "when something is late",
+    "e": "Sorry for the delay, your food is coming soon."
+   },
+   {
+    "w": "manager",
+    "m": "the person who runs a shop or team",
+    "e": "I would like to speak to the manager."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "The soup is cold.",
+    "bad": [
+     "The soup is colding.",
+     "The soup are cold."
+    ],
+    "why": "Soup is one thing, so use 'is'."
+   },
+   {
+    "ok": "I ordered this ten days ago.",
+    "bad": [
+     "I have ordered this before ten days.",
+     "I ordered this before ten days ago."
+    ],
+    "why": "For time in the past, say 'ten days ago'."
+   },
+   {
+    "ok": "This is not what I ordered.",
+    "bad": [
+     "This is not that I ordered.",
+     "This not what I ordered."
+    ],
+    "why": "Use 'what' to mean 'the thing that'."
+   }
+  ],
+  "builds": [
+   "I have been waiting for thirty minutes",
+   "The screen has a small crack"
+  ],
+  "talk": {
+   "role": "Rakesh, a restaurant manager",
+   "scene": "Your food came late and it was the wrong dish. Complain politely.",
+   "lines": [
+    "Good evening. Is everything all right with your meal?",
+    "I am very sorry. What did you order?",
+    "How long did you wait for the food?",
+    "Would you like a new dish or your money back?",
+    "Can I offer you a free dessert?"
+   ]
+  },
+  "speak": "The internet in your building stops every evening. Make a polite complaint to the company and ask for a clear date for repair.",
+  "v": 2
+ },
+ {
+  "id": "x11-2",
+  "words": [
+   {
+    "w": "faulty",
+    "m": "not working properly",
+    "e": "The switch is faulty and gives no light."
+   },
+   {
+    "w": "apologise",
+    "m": "to say sorry",
+    "e": "The driver did not apologise for his mistake."
+   },
+   {
+    "w": "scratch",
+    "m": "a thin line on a surface",
+    "e": "There is a long scratch on the new table."
+   },
+   {
+    "w": "service",
+    "m": "the help customers get",
+    "e": "The food was good, but the service was slow."
+   },
+   {
+    "w": "bill",
+    "m": "a paper showing what you must pay",
+    "e": "Please check the bill, the total is wrong."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Could you look into this matter?",
+    "bad": [
+     "Could you looking into this matter?",
+     "Could you look in to this matter does?"
+    ],
+    "why": "After 'could you', use the plain verb."
+   },
+   {
+    "ok": "The size does not fit me.",
+    "bad": [
+     "The size do not fit me.",
+     "The size is not fit me."
+    ],
+    "why": "With 'the size', use 'does not'."
+   },
+   {
+    "ok": "I was charged twice.",
+    "bad": [
+     "I was charge twice.",
+     "I am charged two time."
+    ],
+    "why": "Use was + third form: charged."
+   }
+  ],
+  "builds": [
+   "I would like to return this kettle",
+   "The new chair broke after two days"
+  ],
+  "talk": {
+   "role": "Mr. Pillai, a hotel front desk officer",
+   "scene": "The AC in your hotel room does not work and the room is noisy.",
+   "lines": [
+    "Good evening. How is your stay with us?",
+    "Oh, I am sorry. Since when is it not working?",
+    "Is there any other problem in the room?",
+    "Would you like to change your room?",
+    "Is there anything I can send to your room now?"
+   ]
+  },
+  "speak": "A shop gave you old bread. Tell the shopkeeper about the problem in a calm way, and say what you want them to do.",
+  "v": 2
+ },
+ {
+  "id": "x5-11-1",
+  "words": [
+   {
+    "w": "broken",
+    "m": "damaged and not working",
+    "e": "The chair has a broken leg."
+   },
+   {
+    "w": "wrong",
+    "m": "not correct",
+    "e": "You sent me the wrong colour."
+   },
+   {
+    "w": "missing",
+    "m": "not there when it should be",
+    "e": "Two buttons are missing from this shirt."
+   },
+   {
+    "w": "quickly",
+    "m": "in a short time",
+    "e": "The team solved my problem quickly."
+   },
+   {
+    "w": "guarantee",
+    "m": "a promise to repair or replace",
+    "e": "This watch comes with a one year guarantee."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I ordered this shirt last week.",
+    "bad": [
+     "I have ordered this shirt last week.",
+     "I was ordered this shirt last week."
+    ],
+    "why": "With 'last week', use the simple past."
+   },
+   {
+    "ok": "The fan is making a loud noise.",
+    "bad": [
+     "The fan is make a loud noise.",
+     "The fan making a loud noise."
+    ],
+    "why": "Use 'is' with the 'ing' form."
+   },
+   {
+    "ok": "I would like to speak to someone senior.",
+    "bad": [
+     "I would like speak to someone senior.",
+     "I would like to speaking to someone senior."
+    ],
+    "why": "After 'would like', use 'to' and the plain verb."
+   }
+  ],
+  "builds": [
+   "The food was cold when it came",
+   "I have been waiting for an hour"
+  ],
+  "talk": {
+   "role": "Geeta, a courier company agent",
+   "scene": "Your parcel is five days late. Explain the problem politely.",
+   "lines": [
+    "Thank you for calling. What is the problem?",
+    "May I have your parcel number?",
+    "When did you order it?",
+    "What was inside the parcel?",
+    "We can deliver it tomorrow. Is that all right for you?"
+   ]
+  },
+  "speak": "The new shoes you bought broke in one week. Tell the shopkeeper what happened and what you want.",
+  "v": 2
+ },
+ {
+  "id": "x5-11-2",
+  "words": [
+   {
+    "w": "leaking",
+    "m": "letting water come out",
+    "e": "The pipe is leaking and the floor is wet."
+   },
+   {
+    "w": "dirty",
+    "m": "not clean",
+    "e": "The bedsheet in my room is dirty."
+   },
+   {
+    "w": "extra",
+    "m": "more than the correct amount",
+    "e": "The waiter added an extra fifty rupees by mistake."
+   },
+   {
+    "w": "return",
+    "m": "to give something back",
+    "e": "I want to return this dress because it is too small."
+   },
+   {
+    "w": "solution",
+    "m": "an answer to a problem",
+    "e": "We talked for ten minutes and found a solution."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My room has not been cleaned today.",
+    "bad": [
+     "My room has not cleaned today.",
+     "My room have not been cleaned today."
+    ],
+    "why": "The room does not clean itself, so say 'has not been cleaned'."
+   },
+   {
+    "ok": "These are not the shoes I chose.",
+    "bad": [
+     "These are not the shoes I choosed.",
+     "These not the shoes I chose."
+    ],
+    "why": "Use 'are not', and the past of 'choose' is 'chose'."
+   },
+   {
+    "ok": "Could you please check it again?",
+    "bad": [
+     "Could you please checking it again?",
+     "Could you please to check it again?"
+    ],
+    "why": "After 'could you please', use the plain verb."
+   }
+  ],
+  "builds": [
+   "The internet stops working every evening",
+   "Please send someone to repair it"
+  ],
+  "talk": {
+   "role": "Mr. Baig, a building manager",
+   "scene": "There has been no water in your flat since morning. Tell Mr. Baig.",
+   "lines": [
+    "Good morning. You look worried. What happened?",
+    "Since when is there no water?",
+    "Do your neighbours have the same problem?",
+    "Did you check the main tap?",
+    "The plumber can come at four. Will you be at home?"
+   ]
+  },
+  "speak": "Your neighbour plays loud music every night. Practise how you will talk to them politely.",
+  "v": 2
+ },
+ {
+  "id": "x5-11-3",
+  "words": [
+   {
+    "w": "late",
+    "m": "after the correct time",
+    "e": "The train was two hours late because of fog."
+   },
+   {
+    "w": "torn",
+    "m": "with a rip in it",
+    "e": "The cover of this book is torn."
+   },
+   {
+    "w": "expired",
+    "m": "too old to use safely",
+    "e": "The date shows that this milk has expired."
+   },
+   {
+    "w": "honest",
+    "m": "telling the truth",
+    "e": "Thank you for your honest answer about the mistake."
+   },
+   {
+    "w": "receipt",
+    "m": "a paper that proves you paid",
+    "e": "Without the receipt, we cannot give your money back."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Nobody has answered my email yet.",
+    "bad": [
+     "Nobody have answered my email yet.",
+     "Nobody has answer my email yet."
+    ],
+    "why": "Use 'has' with 'nobody' and then the third form."
+   },
+   {
+    "ok": "The taste is different from last time.",
+    "bad": [
+     "The taste is different of last time.",
+     "The taste different from last time."
+    ],
+    "why": "Say 'different from'."
+   },
+   {
+    "ok": "I paid the bill but it shows unpaid.",
+    "bad": [
+     "I pay the bill but it showing unpaid.",
+     "I paid the bill but it show unpaid."
+    ],
+    "why": "Use the past for the payment and 'shows' for now."
+   }
+  ],
+  "builds": [
+   "The waiter forgot to bring my juice",
+   "This is the second time it happened"
+  ],
+  "talk": {
+   "role": "Ms. Lobo, a clothes shop manager",
+   "scene": "You washed a new shirt once and the colour came off.",
+   "lines": [
+    "Welcome back! How can I help you today?",
+    "Oh dear. When did you buy it?",
+    "How did you wash it?",
+    "Do you have the bill with you?",
+    "Would you like a new shirt or your money back?"
+   ]
+  },
+  "speak": "You got the wrong food from an online app. Explain it to the support person in a calm voice.",
+  "v": 2
+ },
+ {
+  "id": "x7-11-1",
+  "words": [
+   {
+    "w": "stain",
+    "m": "a dirty mark",
+    "e": "There is a tea stain on my new shirt."
+   },
+   {
+    "w": "crack",
+    "m": "a thin broken line",
+    "e": "The phone screen has a crack in one corner."
+   },
+   {
+    "w": "cancel",
+    "m": "to stop an order or plan",
+    "e": "Please cancel my order because it is too late."
+   },
+   {
+    "w": "charged",
+    "m": "asked someone to pay",
+    "e": "You charged me twice for one coffee."
+   },
+   {
+    "w": "rude",
+    "m": "not polite",
+    "e": "The guard was rude and pushed the old man."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "The lift has stopped working again.",
+    "bad": [
+     "The lift has stop working again.",
+     "The lift have stopped working again."
+    ],
+    "why": "After 'has', use the third form 'stopped'."
+   },
+   {
+    "ok": "I asked for tea, not for coffee.",
+    "bad": [
+     "I ask for tea, not for coffee before.",
+     "I was asked for tea, not coffee, from him."
+    ],
+    "why": "Use the past form 'asked' for a finished action."
+   },
+   {
+    "ok": "When will my phone be ready?",
+    "bad": [
+     "When my phone will be ready?",
+     "When will my phone ready?"
+    ],
+    "why": "In a question, 'will' comes before the subject, with 'be'."
+   }
+  ],
+  "builds": [
+   "The soup has a hair in it",
+   "You promised to call me back yesterday"
+  ],
+  "talk": {
+   "role": "Ms. Zaidi, a bus company officer",
+   "scene": "Your bus left early and you missed it. Complain politely.",
+   "lines": [
+    "Hello, how may I help you?",
+    "What time did the bus leave?",
+    "What time was written on your ticket?",
+    "How did you travel after that?",
+    "Do you want your money back or a new ticket?"
+   ]
+  },
+  "speak": "Your new mobile phone gets very hot. Explain the problem at the shop and ask for a clear answer.",
+  "v": 2
+ },
+ {
+  "id": "x7-11-2",
+  "words": [
+   {
+    "w": "noisy",
+    "m": "making too much sound",
+    "e": "The room next to mine is noisy after midnight."
+   },
+   {
+    "w": "smell",
+    "m": "what your nose notices",
+    "e": "There is a bad smell coming from the kitchen."
+   },
+   {
+    "w": "empty",
+    "m": "with nothing inside",
+    "e": "I opened the packet and it was empty."
+   },
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "Being polite helps more than shouting."
+   },
+   {
+    "w": "wait",
+    "m": "to stay until something happens",
+    "e": "I cannot wait any longer, I have a train."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "This is not the size I asked for.",
+    "bad": [
+     "This is not the size I ask for it.",
+     "This not the size I asked for."
+    ],
+    "why": "Use 'is not', and do not add 'it' at the end."
+   },
+   {
+    "ok": "Your men did not finish the work.",
+    "bad": [
+     "Your men did not finished the work.",
+     "Your men not finish the work."
+    ],
+    "why": "After 'did not', use the first form."
+   },
+   {
+    "ok": "Can you give me a new one instead?",
+    "bad": [
+     "Can you giving me a new one instead?",
+     "Can you gave me a new one instead?"
+    ],
+    "why": "After 'can you', use the plain verb."
+   }
+  ],
+  "builds": [
+   "The water in the shower is cold",
+   "I am not happy with this haircut"
+  ],
+  "talk": {
+   "role": "Mr. Wilson, a school bus manager",
+   "scene": "The school bus is late every day. Talk about your younger brother's problem.",
+   "lines": [
+    "Good morning. Is there a problem with the bus?",
+    "How late does it come?",
+    "Since when has this been happening?",
+    "Did you talk to the driver?",
+    "What would you like us to do?"
+   ]
+  },
+  "speak": "The street light near your home has been off for a month. Complain to the city office.",
+  "v": 2
+ },
+ {
+  "id": "x7-11-3",
+  "words": [
+   {
+    "w": "heavy",
+    "m": "having a lot of weight",
+    "e": "The bag broke because it was too heavy."
+   },
+   {
+    "w": "spoiled",
+    "m": "gone bad and not safe to eat",
+    "e": "The milk is spoiled; it smells terrible."
+   },
+   {
+    "w": "number",
+    "m": "digits used to find something",
+    "e": "My complaint number is four five two."
+   },
+   {
+    "w": "unfair",
+    "m": "not right or equal",
+    "e": "It is unfair to charge me for your mistake."
+   },
+   {
+    "w": "promise",
+    "m": "words that say you will do it",
+    "e": "You made a promise to send a man today."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have already paid for this.",
+    "bad": [
+     "I have already pay for this.",
+     "I am already paid for this."
+    ],
+    "why": "After 'have already', use the third form 'paid'."
+   },
+   {
+    "ok": "The washing machine makes a strange sound.",
+    "bad": [
+     "The washing machine make a strange sound.",
+     "The washing machine is makes a strange sound."
+    ],
+    "why": "Use 'makes' with one machine."
+   },
+   {
+    "ok": "I do not want to argue with you.",
+    "bad": [
+     "I not want to argue with you.",
+     "I do not want argue with you."
+    ],
+    "why": "Use 'do not want to' and the plain verb."
+   }
+  ],
+  "builds": [
+   "Nobody came to repair our water tap",
+   "The colour is not like the photo"
+  ],
+  "talk": {
+   "role": "Ms. Pavithra, a phone company worker",
+   "scene": "Your balance was cut without any reason. Explain and ask for help.",
+   "lines": [
+    "Welcome to City Mobile. What is your problem today?",
+    "How much money was cut?",
+    "Did you start any new service?",
+    "When did you see it first?",
+    "I will return the money in two days. Is that fine?"
+   ]
+  },
+  "speak": "A tailor made your dress too tight. Tell the tailor politely what to change and by when.",
+  "v": 2
+ },
+ {
+  "id": "x7-11-4",
+  "words": [
+   {
+    "w": "insect",
+    "m": "a very small animal with six legs",
+    "e": "I found an insect in my salad."
+   },
+   {
+    "w": "electrician",
+    "m": "a person who repairs lights and wires",
+    "e": "The electrician came, but the fan still does not work."
+   },
+   {
+    "w": "calm",
+    "m": "not angry",
+    "e": "I stayed calm and told him the problem again."
+   },
+   {
+    "w": "different",
+    "m": "not the same",
+    "e": "The bag you sent is different from the picture."
+   },
+   {
+    "w": "repair",
+    "m": "to make something work again",
+    "e": "How much will it cost to repair this cooler?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "How many times must I call you?",
+    "bad": [
+     "How many times I must call you?",
+     "How many time must I call you?"
+    ],
+    "why": "In a question, 'must' comes before 'I'; use 'times'."
+   },
+   {
+    "ok": "It worked for only three days.",
+    "bad": [
+     "It work for only three days.",
+     "It was work for only three days."
+    ],
+    "why": "Use the past form 'worked'."
+   },
+   {
+    "ok": "I would be happy with an exchange.",
+    "bad": [
+     "I would happy with an exchange.",
+     "I would being happy with an exchange."
+    ],
+    "why": "Use 'be' after 'would'."
+   }
+  ],
+  "builds": [
+   "The driver took a much longer road",
+   "Please write my complaint in your register"
+  ],
+  "talk": {
+   "role": "Mr. Rana, a gas agency manager",
+   "scene": "Your gas cylinder is leaking. Speak clearly and quickly.",
+   "lines": [
+    "Hello, what is the problem?",
+    "Is the smell strong?",
+    "Did you close the cylinder and open the windows?",
+    "Who is at home now?",
+    "What is your exact address?"
+   ]
+  },
+  "speak": "You booked a window seat but got a middle one. Explain it to the staff without getting angry.",
+  "v": 2
+ }
+]

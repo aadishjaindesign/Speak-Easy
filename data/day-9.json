@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x9-1",
+  "words": [
+   {
+    "w": "withdraw",
+    "m": "to take money out of a bank",
+    "e": "I want to withdraw two thousand rupees."
+   },
+   {
+    "w": "queue",
+    "m": "a line of waiting people",
+    "e": "Please stand in the queue behind that man."
+   },
+   {
+    "w": "balance",
+    "m": "the money left in an account",
+    "e": "My account balance is very low this month."
+   },
+   {
+    "w": "stamp",
+    "m": "an official mark put on paper",
+    "e": "The clerk put a round stamp on my letter."
+   },
+   {
+    "w": "photocopy",
+    "m": "a copy of a page made by a machine",
+    "e": "Bring one photocopy of your Aadhaar card."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Where do I sign?",
+    "bad": [
+     "Where I do sign?",
+     "Where do I signing?"
+    ],
+    "why": "In questions, 'do' comes before the subject."
+   },
+   {
+    "ok": "I have lost my passbook.",
+    "bad": [
+     "I have lose my passbook.",
+     "I has lost my passbook."
+    ],
+    "why": "Use have + third form: lost."
+   },
+   {
+    "ok": "Can I pay by card?",
+    "bad": [
+     "Can I pay with by card?",
+     "Can I paying by card?"
+    ],
+    "why": "We say 'pay by card'."
+   }
+  ],
+  "builds": [
+   "Which counter should I go to",
+   "I need a new cheque book today"
+  ],
+  "talk": {
+   "role": "Ms. D'Souza, a post office clerk",
+   "scene": "You want to send a parcel to your brother in Pune.",
+   "lines": [
+    "Next, please. How can I help you?",
+    "What is inside the parcel?",
+    "Do you want fast delivery or normal delivery?",
+    "Have you written the full address with the PIN code?",
+    "It will be ninety rupees. How would you like to pay?"
+   ]
+  },
+  "speak": "You are helping an older person open a bank account. Explain what to bring and what to do at each counter.",
+  "v": 2
+ },
+ {
+  "id": "x9-2",
+  "words": [
+   {
+    "w": "loan",
+    "m": "money you borrow and pay back",
+    "e": "He took a loan to buy a tractor."
+   },
+   {
+    "w": "form",
+    "m": "a paper with blanks to fill",
+    "e": "Write your name at the top of the form."
+   },
+   {
+    "w": "cash",
+    "m": "notes and coins",
+    "e": "The shop takes only cash, no cards."
+   },
+   {
+    "w": "branch",
+    "m": "one local office of a bank",
+    "e": "Our nearest branch is on Station Road."
+   },
+   {
+    "w": "token",
+    "m": "a small slip with a waiting number",
+    "e": "My token number is forty, so I must wait."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I need to update my address.",
+    "bad": [
+     "I need update to my address.",
+     "I need to updating my address."
+    ],
+    "why": "After 'need to', use the plain verb."
+   },
+   {
+    "ok": "The bank opens at ten.",
+    "bad": [
+     "The bank open at ten.",
+     "The bank is opens at ten."
+    ],
+    "why": "One bank is singular, so add s."
+   },
+   {
+    "ok": "Please check these papers.",
+    "bad": [
+     "Please check this papers.",
+     "Please to check these papers."
+    ],
+    "why": "Use 'these' for more than one thing."
+   }
+  ],
+  "builds": [
+   "Please write the amount in words",
+   "My new card has not arrived yet"
+  ],
+  "talk": {
+   "role": "Mr. Saxena, an electricity office worker",
+   "scene": "Your electricity bill is too high this month. Ask him to check it.",
+   "lines": [
+    "Yes, what can I do for you?",
+    "Let me see the bill. How much do you usually pay?",
+    "Did you use any new machine this month?",
+    "Can you show me a photo of the meter?",
+    "I will send someone. Which day is good for you?"
+   ]
+  },
+  "speak": "Explain how to pay a bill or buy a ticket online. Give clear steps, as if you are helping your parents.",
+  "v": 2
+ },
+ {
+  "id": "x5-9-1",
+  "words": [
+   {
+    "w": "cheque",
+    "m": "a paper that tells the bank to pay",
+    "e": "He paid the rent with a cheque."
+   },
+   {
+    "w": "counter",
+    "m": "the desk where staff serve people",
+    "e": "Please go to counter number four."
+   },
+   {
+    "w": "passbook",
+    "m": "a small book with your bank record",
+    "e": "The clerk printed my new entries in the passbook."
+   },
+   {
+    "w": "interest",
+    "m": "extra money the bank pays you",
+    "e": "This savings account gives four percent interest."
+   },
+   {
+    "w": "transfer",
+    "m": "to send money to another account",
+    "e": "I want to transfer money to my brother."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Where do I have to sign?",
+    "bad": [
+     "Where I have to sign?",
+     "Where do I has to sign?"
+    ],
+    "why": "Use 'do' before 'I' in a question."
+   },
+   {
+    "ok": "I have lost my debit card.",
+    "bad": [
+     "I have lose my debit card.",
+     "I has lost my debit card."
+    ],
+    "why": "Use 'have' and the third form 'lost'."
+   },
+   {
+    "ok": "How long will it take, please?",
+    "bad": [
+     "How long it will take, please?",
+     "How long will it takes, please?"
+    ],
+    "why": "In a question, 'will' comes before 'it'."
+   }
+  ],
+  "builds": [
+   "Please check my account balance once",
+   "I need a new cheque book"
+  ],
+  "talk": {
+   "role": "Mr. Dhillon, a passport office clerk",
+   "scene": "You are at the passport office with your papers. Answer clearly.",
+   "lines": [
+    "Next, please. What do you need today?",
+    "Do you have your old passport with you?",
+    "What is your date of birth?",
+    "Is this your present address?",
+    "Your photo is too small. Can you bring a new one tomorrow?"
+   ]
+  },
+  "speak": "You lost your bank card. Explain to the bank officer when you lost it and what help you need.",
+  "v": 2
+ },
+ {
+  "id": "x5-9-2",
+  "words": [
+   {
+    "w": "coin",
+    "m": "round metal money",
+    "e": "The machine only takes a five rupee coin."
+   },
+   {
+    "w": "identity",
+    "m": "who a person is",
+    "e": "Bring any identity proof, such as your voter card."
+   },
+   {
+    "w": "pension",
+    "m": "money paid to retired people",
+    "e": "My grandfather gets his pension every month."
+   },
+   {
+    "w": "change",
+    "m": "small money that you get back",
+    "e": "I gave five hundred rupees and got sixty back as change."
+   },
+   {
+    "w": "closed",
+    "m": "not open",
+    "e": "The office is closed on the second Saturday."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Could you help me with this form?",
+    "bad": [
+     "Could you helping me with this form?",
+     "Could you helped me with this form?"
+    ],
+    "why": "After 'could you', use the plain verb."
+   },
+   {
+    "ok": "I want to withdraw two thousand rupees.",
+    "bad": [
+     "I want withdraw two thousand rupees.",
+     "I want to withdrawing two thousand rupees."
+    ],
+    "why": "After 'want', use 'to' and the plain verb."
+   },
+   {
+    "ok": "There is a mistake in my name.",
+    "bad": [
+     "There a mistake in my name.",
+     "There are a mistake in my name."
+    ],
+    "why": "Use 'there is' with one thing."
+   }
+  ],
+  "builds": [
+   "My name is wrong on this paper",
+   "What time does the bank close today"
+  ],
+  "talk": {
+   "role": "Ms. Pinto, a railway ticket clerk",
+   "scene": "You want to book two train tickets at the counter.",
+   "lines": [
+    "Good afternoon. Where do you want to go?",
+    "On which date will you travel?",
+    "How many people are travelling?",
+    "Do you want a sleeper or an AC coach?",
+    "Will you pay by cash or card?"
+   ]
+  },
+  "speak": "You want to open your first bank account. Say which papers you have and ask two questions.",
+  "v": 2
+ },
+ {
+  "id": "x5-9-3",
+  "words": [
+   {
+    "w": "envelope",
+    "m": "a paper cover for a letter",
+    "e": "Write the address on the front of the envelope."
+   },
+   {
+    "w": "parcel",
+    "m": "a packed thing sent by post",
+    "e": "I want to send this parcel to Mumbai."
+   },
+   {
+    "w": "copy",
+    "m": "a paper made from another paper",
+    "e": "Attach one copy of your Aadhaar card."
+   },
+   {
+    "w": "officer",
+    "m": "a person with an important office job",
+    "e": "The officer checked my papers and smiled."
+   },
+   {
+    "w": "fill",
+    "m": "to write in the empty spaces",
+    "e": "Please fill both sides of this paper."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "This form is not complete yet.",
+    "bad": [
+     "This form not complete yet.",
+     "This form is not completed it yet."
+    ],
+    "why": "A sentence needs the verb 'is'."
+   },
+   {
+    "ok": "Do I need to bring a photo?",
+    "bad": [
+     "Do I need bring a photo?",
+     "I am need to bring a photo?"
+    ],
+    "why": "After 'need', use 'to' and the plain verb."
+   },
+   {
+    "ok": "The money has not come yet.",
+    "bad": [
+     "The money have not come yet.",
+     "The money has not came yet."
+    ],
+    "why": "Use 'has' with 'money', and the third form 'come'."
+   }
+  ],
+  "builds": [
+   "My father wants to close his account",
+   "This counter is only for senior citizens"
+  ],
+  "talk": {
+   "role": "Mr. Thapa, a mobile shop agent",
+   "scene": "You want a new SIM card. Give your details at the counter.",
+   "lines": [
+    "Hello! Do you want a new number or your old one?",
+    "Can you show me an identity card?",
+    "Is this address correct?",
+    "Which plan do you want, monthly or yearly?",
+    "Your SIM will start in two hours. Do you have any question?"
+   ]
+  },
+  "speak": "The electricity bill is too high this month. Explain the problem at the counter and ask for help.",
+  "v": 2
+ },
+ {
+  "id": "x7-9-1",
+  "words": [
+   {
+    "w": "locker",
+    "m": "a small safe box in a bank",
+    "e": "She keeps her gold in a bank locker."
+   },
+   {
+    "w": "slip",
+    "m": "a small piece of paper",
+    "e": "Fill this pink slip to put money in your account."
+   },
+   {
+    "w": "nominee",
+    "m": "a person who gets the money if you die",
+    "e": "I wrote my wife's name as the nominee."
+   },
+   {
+    "w": "window",
+    "m": "the place where the clerk sits",
+    "e": "Stamps are sold at window number two."
+   },
+   {
+    "w": "renew",
+    "m": "to make valid for more time",
+    "e": "I have to renew my licence before March."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Which counter should I go to?",
+    "bad": [
+     "Which counter I should go to?",
+     "Which counter should I going to?"
+    ],
+    "why": "In a question, 'should' comes before 'I'."
+   },
+   {
+    "ok": "My card is not working in the machine.",
+    "bad": [
+     "My card not working in the machine.",
+     "My card is not work in the machine."
+    ],
+    "why": "Use 'is not' with the 'ing' form."
+   },
+   {
+    "ok": "I was standing here before you.",
+    "bad": [
+     "I was stand here before you.",
+     "I were standing here before you."
+    ],
+    "why": "Use 'was' with 'I' and the 'ing' form."
+   }
+  ],
+  "builds": [
+   "The clerk asked for my father's name",
+   "I put the money in my account"
+  ],
+  "talk": {
+   "role": "Mr. Kurian, a gas company office worker",
+   "scene": "You want a new gas connection. Answer Mr. Kurian.",
+   "lines": [
+    "Good morning. Is this for a new connection?",
+    "How many people are there in your family?",
+    "Do you live in your own house or a rented one?",
+    "Did you bring your address proof?",
+    "When can our man visit your home?"
+   ]
+  },
+  "speak": "Explain to your grandmother how to take money out of an ATM. Give simple steps.",
+  "v": 2
+ },
+ {
+  "id": "x7-9-2",
+  "words": [
+   {
+    "w": "password",
+    "m": "a secret word for your account",
+    "e": "Never tell your bank password to a caller."
+   },
+   {
+    "w": "rupees",
+    "m": "the money of India",
+    "e": "The form costs twenty rupees."
+   },
+   {
+    "w": "urgent",
+    "m": "needing action at once",
+    "e": "It is urgent; the last date is today."
+   },
+   {
+    "w": "correct",
+    "m": "to make right",
+    "e": "Please correct the spelling of my name."
+   },
+   {
+    "w": "minimum",
+    "m": "the smallest amount allowed",
+    "e": "You must keep a minimum of one thousand in the account."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Can I get a receipt for this?",
+    "bad": [
+     "Can I getting a receipt for this?",
+     "Can I to get a receipt for this?"
+    ],
+    "why": "After 'can I', use the plain verb."
+   },
+   {
+    "ok": "You have not signed the last page.",
+    "bad": [
+     "You have not sign the last page.",
+     "You has not signed the last page."
+    ],
+    "why": "After 'have not', use the third form."
+   },
+   {
+    "ok": "The office opens at ten o'clock.",
+    "bad": [
+     "The office open at ten o'clock.",
+     "The office is opens at ten o'clock."
+    ],
+    "why": "Use 'opens' with one office."
+   }
+  ],
+  "builds": [
+   "Someone took money from my account",
+   "I need change for five hundred rupees"
+  ],
+  "talk": {
+   "role": "Ms. Jacob, a hospital counter clerk",
+   "scene": "You bring your mother to the hospital. Give the details.",
+   "lines": [
+    "Hello. Who is the patient?",
+    "How old is she?",
+    "What problem does she have?",
+    "Has she come here before?",
+    "Which doctor do you want to see?"
+   ]
+  },
+  "speak": "A clerk is busy on the phone while you wait. Say how you will ask for help politely.",
+  "v": 2
+ },
+ {
+  "id": "x7-9-3",
+  "words": [
+   {
+    "w": "savings",
+    "m": "money that you keep for later",
+    "e": "He put his savings in the post office."
+   },
+   {
+    "w": "ticket",
+    "m": "a paper that lets you travel",
+    "e": "I bought a ticket to Kota for ninety rupees."
+   },
+   {
+    "w": "submit",
+    "m": "to give a form to an office",
+    "e": "You must submit this form before the third of June."
+   },
+   {
+    "w": "fine",
+    "m": "money you pay for breaking a rule",
+    "e": "I paid a fine because my bill was late."
+   },
+   {
+    "w": "translate",
+    "m": "to change into another language",
+    "e": "Can you translate this Hindi letter for the officer?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "How much is the fee for this?",
+    "bad": [
+     "How much the fee is for this?",
+     "How much are the fee for this?"
+    ],
+    "why": "In a question, 'is' comes before 'the fee'."
+   },
+   {
+    "ok": "I came here two days ago.",
+    "bad": [
+     "I come here two days ago.",
+     "I have came here two days ago."
+    ],
+    "why": "With 'ago', use the simple past."
+   },
+   {
+    "ok": "Do these papers need a stamp?",
+    "bad": [
+     "Does these papers need a stamp?",
+     "Do these papers needs a stamp?"
+    ],
+    "why": "Use 'do' with more than one paper."
+   }
+  ],
+  "builds": [
+   "Write the date in this small box",
+   "The line is moving very slowly today"
+  ],
+  "talk": {
+   "role": "Mr. Hussain, a cinema ticket seller",
+   "scene": "You want tickets for a film with your family.",
+   "lines": [
+    "Next, please. Which film do you want to watch?",
+    "Which show, six or nine o'clock?",
+    "How many tickets do you need?",
+    "Do you want seats in front or at the back?",
+    "How will you pay?"
+   ]
+  },
+  "speak": "You need a copy of your birth certificate. Explain this at the office and answer possible questions.",
+  "v": 2
+ },
+ {
+  "id": "x7-9-4",
+  "words": [
+   {
+    "w": "clerk",
+    "m": "a person who works in an office",
+    "e": "The clerk told me to come after lunch."
+   },
+   {
+    "w": "account",
+    "m": "a place in the bank for your money",
+    "e": "My salary goes into my bank account."
+   },
+   {
+    "w": "original",
+    "m": "the first and real one, not a copy",
+    "e": "Show the original certificate, not a photocopy."
+   },
+   {
+    "w": "lunch",
+    "m": "the meal in the middle of the day",
+    "e": "The staff eat lunch from one to two."
+   },
+   {
+    "w": "owner",
+    "m": "the person who has something",
+    "e": "The owner of the house must sign here."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Is there any charge for this service?",
+    "bad": [
+     "Is there have any charge for this service?",
+     "Are there any charge for this service?"
+    ],
+    "why": "Use 'is there' with one charge."
+   },
+   {
+    "ok": "I would like to change my address.",
+    "bad": [
+     "I would like to changing my address.",
+     "I would like change my address."
+    ],
+    "why": "After 'would like', use 'to' and the plain verb."
+   },
+   {
+    "ok": "Nobody told me about this rule.",
+    "bad": [
+     "Nobody telled me about this rule.",
+     "Nobody tell me about this rule yesterday."
+    ],
+    "why": "The past of 'tell' is 'told'."
+   }
+  ],
+  "builds": [
+   "I have to pay the water bill",
+   "Your photo must be in colour"
+  ],
+  "talk": {
+   "role": "Ms. Rozario, an airport counter worker",
+   "scene": "You are flying for the first time. Answer at the counter.",
+   "lines": [
+    "Good morning. Where are you flying today?",
+    "May I see your ticket and identity card?",
+    "How many bags do you have?",
+    "Would you like a window seat?",
+    "Is there anything sharp in your bag?"
+   ]
+  },
+  "speak": "Your money did not come out of the ATM, but your account shows less. Explain it at the bank.",
+  "v": 2
+ }
+]

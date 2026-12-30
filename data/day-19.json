@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x19-1",
+  "words": [
+   {
+    "w": "ghost",
+    "m": "the spirit of a dead person",
+    "e": "We thought the white shape was a ghost."
+   },
+   {
+    "w": "strange",
+    "m": "unusual and surprising",
+    "e": "I heard a strange noise from the kitchen."
+   },
+   {
+    "w": "escape",
+    "m": "to get away",
+    "e": "The bird found an open window to escape."
+   },
+   {
+    "w": "brave",
+    "m": "not afraid of danger",
+    "e": "The brave girl jumped in and saved the child."
+   },
+   {
+    "w": "ending",
+    "m": "the last part of a story",
+    "e": "The film was sad, but the ending was happy."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "One day, a stranger came to our door.",
+    "bad": [
+     "One day, a stranger was come to our door.",
+     "One day, stranger come to our door."
+    ],
+    "why": "Use the simple past to tell a story."
+   },
+   {
+    "ok": "We heard a loud sound.",
+    "bad": [
+     "We heared a loud sound.",
+     "We hear a loud sound was."
+    ],
+    "why": "The past of 'hear' is 'heard'."
+   },
+   {
+    "ok": "I was so tired that I fell asleep.",
+    "bad": [
+     "I was so tired that I fall asleep.",
+     "I was so much tired that I felled asleep."
+    ],
+    "why": "The past of 'fall' is 'fell'."
+   }
+  ],
+  "builds": [
+   "The old man smiled and opened the box",
+   "Nobody believed the boy at first"
+  ],
+  "talk": {
+   "role": "Dadu, a grandfather who loves stories",
+   "scene": "Dadu wants you to tell him a story tonight.",
+   "lines": [
+    "I told you a story yesterday. Will you tell me one today?",
+    "Good! Where does the story happen?",
+    "Who is the main person in it?",
+    "Oh no, what happened next?",
+    "What does this story teach us?"
+   ]
+  },
+  "speak": "Tell a funny story about you, a friend or an animal. Say where it began, what went wrong, and how it ended.",
+  "v": 2
+ },
+ {
+  "id": "x19-2",
+  "words": [
+   {
+    "w": "forest",
+    "m": "a place full of trees",
+    "e": "They walked through the dark forest all night."
+   },
+   {
+    "w": "rescue",
+    "m": "to save from danger",
+    "e": "Firemen came to rescue the family from the fire."
+   },
+   {
+    "w": "clever",
+    "m": "quick to understand and learn",
+    "e": "The clever crow dropped stones into the pot."
+   },
+   {
+    "w": "wallet",
+    "m": "a small case for money",
+    "e": "I found a brown wallet full of notes."
+   },
+   {
+    "w": "decided",
+    "m": "made a choice",
+    "e": "We were lost, so we decided to ask a farmer."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "He ran as fast as he could.",
+    "bad": [
+     "He runned as fast as he could.",
+     "He ran as fast as he can could."
+    ],
+    "why": "The past of 'run' is 'ran'."
+   },
+   {
+    "ok": "Nobody knew the answer.",
+    "bad": [
+     "Nobody knowed the answer.",
+     "Nobody was knew the answer."
+    ],
+    "why": "The past of 'know' is 'knew'."
+   },
+   {
+    "ok": "At first, I did not believe him.",
+    "bad": [
+     "At first, I did not believed him.",
+     "At firstly, I not believe him."
+    ],
+    "why": "After 'did not', use the first form of the verb."
+   }
+  ],
+  "builds": [
+   "The dog followed me to the station",
+   "My friend forgot his own wedding date"
+  ],
+  "talk": {
+   "role": "Rehan, a video maker",
+   "scene": "Rehan makes short videos about lucky moments. He wants your story.",
+   "lines": [
+    "Tell me about a lucky day. When was it?",
+    "Where were you, and who was with you?",
+    "What did you think at that moment?",
+    "How did it end?",
+    "Would you change anything about that day?"
+   ]
+  },
+  "speak": "Finish this story: 'I opened the door and there was a small box on the floor.' Tell what happened next and how it ended.",
+  "v": 2
+ },
+ {
+  "id": "x6-19-1",
+  "words": [
+   {
+    "w": "hidden",
+    "m": "kept where nobody can see",
+    "e": "The old key was hidden under a stone."
+   },
+   {
+    "w": "storm",
+    "m": "very bad weather with strong wind",
+    "e": "The storm broke many trees in our village."
+   },
+   {
+    "w": "village",
+    "m": "a small place outside a city",
+    "e": "There was only one well in the whole village."
+   },
+   {
+    "w": "whisper",
+    "m": "to speak in a very low voice",
+    "e": "Do not whisper, tell the story loudly!"
+   },
+   {
+    "w": "truth",
+    "m": "what really happened",
+    "e": "In the end, the boy told his mother the truth."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Once there was a poor farmer.",
+    "bad": [
+     "Once there is a poor farmer.",
+     "Once there were a poor farmer."
+    ],
+    "why": "Begin a story in the past with 'there was'."
+   },
+   {
+    "ok": "They ran as fast as they could.",
+    "bad": [
+     "They ran as fast as they can could.",
+     "They run as fast as they could yesterday."
+    ],
+    "why": "Keep the whole sentence in the past."
+   },
+   {
+    "ok": "Nobody knew where the sound came from.",
+    "bad": [
+     "Nobody know where the sound came from.",
+     "Nobody did knew where the sound came from."
+    ],
+    "why": "Use the past form 'knew' in a story."
+   }
+  ],
+  "builds": [
+   "The old man opened the door slowly",
+   "She never forgot that rainy night"
+  ],
+  "talk": {
+   "role": "Pihu, a child who wants a bedtime story",
+   "scene": "Tell Pihu a story. Make it simple and exciting.",
+   "lines": [
+    "I cannot sleep. Will you tell me a story?",
+    "Who is the hero of the story?",
+    "Oh no! What happened then?",
+    "Was he afraid?",
+    "How did it end, and what did he learn?"
+   ]
+  },
+  "speak": "Tell a story that begins with: 'I opened the bag, and it was not mine.' Give it a good ending.",
+  "v": 2
+ },
+ {
+  "id": "x6-19-2",
+  "words": [
+   {
+    "w": "thief",
+    "m": "a person who steals",
+    "e": "The thief ran away with my bicycle."
+   },
+   {
+    "w": "search",
+    "m": "to look for something",
+    "e": "The whole family went out to search for the lost child."
+   },
+   {
+    "w": "secret",
+    "m": "something others do not know",
+    "e": "She told me a secret about the old house."
+   },
+   {
+    "w": "promise",
+    "m": "words that say you will do it",
+    "e": "He kept his promise and came back in one year."
+   },
+   {
+    "w": "surprised",
+    "m": "feeling that you did not expect it",
+    "e": "I was surprised to find my name on the list."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Then I heard a knock on the door.",
+    "bad": [
+     "Then I hear a knocked on the door.",
+     "Then I was heard a knock on the door."
+    ],
+    "why": "The past of 'hear' is 'heard'."
+   },
+   {
+    "ok": "He had never seen the sea before.",
+    "bad": [
+     "He had never saw the sea before.",
+     "He had never see the sea before."
+    ],
+    "why": "After 'had never', use the third form 'seen'."
+   },
+   {
+    "ok": "The king gave her a gold coin.",
+    "bad": [
+     "The king gived her a gold coin.",
+     "The king was gave her a gold coin."
+    ],
+    "why": "The past of 'give' is 'gave'."
+   }
+  ],
+  "builds": [
+   "The bus stopped in the dark jungle",
+   "A small bird saved the old king"
+  ],
+  "talk": {
+   "role": "Mr. Chacko, a newspaper reporter",
+   "scene": "Mr. Chacko heard that you helped a lost child. Tell him the story.",
+   "lines": [
+    "I heard that you are a hero! Where did it happen?",
+    "How did you find the child?",
+    "What did you do first?",
+    "How did the parents feel?",
+    "What do you want to tell our readers?"
+   ]
+  },
+  "speak": "Tell a story your grandparents told you. Say who was in it, what the problem was and how it ended.",
+  "v": 2
+ },
+ {
+  "id": "x6-19-3",
+  "words": [
+   {
+    "w": "island",
+    "m": "land with water on all sides",
+    "e": "Their boat stopped near a small green island."
+   },
+   {
+    "w": "hungry",
+    "m": "wanting to eat",
+    "e": "The hungry dog ate all the bread."
+   },
+   {
+    "w": "follow",
+    "m": "to go behind someone",
+    "e": "The children began to follow the man with the flute."
+   },
+   {
+    "w": "footsteps",
+    "m": "the sound of someone walking",
+    "e": "I heard footsteps behind me, but nobody was there."
+   },
+   {
+    "w": "finally",
+    "m": "at the end",
+    "e": "We searched for days and finally found the ring."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "While she was cooking, the lights went out.",
+    "bad": [
+     "While she was cook, the lights went out.",
+     "While she cooking, the lights went out."
+    ],
+    "why": "Use 'was' with the 'ing' form after 'while'."
+   },
+   {
+    "ok": "The two friends never fought again.",
+    "bad": [
+     "The two friends never fighted again.",
+     "The two friends never was fought again."
+    ],
+    "why": "The past of 'fight' is 'fought'."
+   },
+   {
+    "ok": "I did not believe him at first.",
+    "bad": [
+     "I did not believed him at first.",
+     "I not believe him at first."
+    ],
+    "why": "After 'did not', use the first form."
+   }
+  ],
+  "builds": [
+   "The train left without my little brother",
+   "We saw a light inside the empty house"
+  ],
+  "talk": {
+   "role": "Tenzin, a friend at a camp fire",
+   "scene": "Everyone is telling a story. Now it is your turn.",
+   "lines": [
+    "It is your turn! Is your story funny or scary?",
+    "Where does it take place?",
+    "Wait, why did they go there at night?",
+    "Then what did they see?",
+    "Is this a true story?"
+   ]
+  },
+  "speak": "Tell a funny story about a mistake you made. Give it a beginning, a surprise and a lesson.",
+  "v": 2
+ },
+ {
+  "id": "x8-19-1",
+  "words": [
+   {
+    "w": "curious",
+    "m": "wanting to know more",
+    "e": "The curious boy looked inside the dark well."
+   },
+   {
+    "w": "snake",
+    "m": "a long animal with no legs",
+    "e": "A black snake was sleeping near the door."
+   },
+   {
+    "w": "magic",
+    "m": "a power that does strange things",
+    "e": "The old lamp had a magic power."
+   },
+   {
+    "w": "lost",
+    "m": "not able to find the way",
+    "e": "We were lost, and night was coming."
+   },
+   {
+    "w": "morning",
+    "m": "the early part of the day",
+    "e": "In the morning, the bird was gone."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Suddenly the ground began to shake.",
+    "bad": [
+     "Suddenly the ground begin to shake.",
+     "Suddenly the ground began to shook."
+    ],
+    "why": "The past of 'begin' is 'began'."
+   },
+   {
+    "ok": "She kept the letter for twenty years.",
+    "bad": [
+     "She keeped the letter for twenty years.",
+     "She was kept the letter for twenty years."
+    ],
+    "why": "The past of 'keep' is 'kept'."
+   },
+   {
+    "ok": "It was the best day of my life.",
+    "bad": [
+     "It was the better day of my life.",
+     "It was the most best day of my life."
+    ],
+    "why": "Use 'the best' for one above all others."
+   }
+  ],
+  "builds": [
+   "The door was open but nobody was home",
+   "He sold his cow to buy books"
+  ],
+  "talk": {
+   "role": "Mrs. Wadia, a school librarian",
+   "scene": "Mrs. Wadia asks children to tell her the story of a book or film.",
+   "lines": [
+    "Hello! Which story will you tell me today?",
+    "Who is the main person in it?",
+    "What does that person want?",
+    "What problem comes in the way?",
+    "Do you like how it ends? Why?"
+   ]
+  },
+  "speak": "Tell a story with these three things: an old key, a dog and a rainy night.",
+  "v": 2
+ },
+ {
+  "id": "x8-19-2",
+  "words": [
+   {
+    "w": "hill",
+    "m": "a small mountain",
+    "e": "A tiny house stood on top of the hill."
+   },
+   {
+    "w": "poor",
+    "m": "having little money",
+    "e": "The poor woman shared her last piece of bread."
+   },
+   {
+    "w": "brother",
+    "m": "a boy with the same parents",
+    "e": "The younger brother was clever and kind."
+   },
+   {
+    "w": "fire",
+    "m": "flames that burn",
+    "e": "They lit a fire to keep the wolves away."
+   },
+   {
+    "w": "reward",
+    "m": "something you get for doing good",
+    "e": "The king promised a reward of ten gold coins."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "He woke up and looked around.",
+    "bad": [
+     "He waked up and look around.",
+     "He woke up and looks around."
+    ],
+    "why": "Keep both verbs in the past."
+   },
+   {
+    "ok": "The fox was smarter than the lion.",
+    "bad": [
+     "The fox was more smarter than the lion.",
+     "The fox was smart than the lion."
+    ],
+    "why": "Use 'smarter than', without 'more'."
+   },
+   {
+    "ok": "What did the old woman say next?",
+    "bad": [
+     "What did the old woman said next?",
+     "What the old woman did say next?"
+    ],
+    "why": "After 'did', use the first form."
+   }
+  ],
+  "builds": [
+   "The boy climbed down without a sound",
+   "They lived happily in the little house"
+  ],
+  "talk": {
+   "role": "Jojo, a cartoon maker",
+   "scene": "Jojo needs a story for a new cartoon. Give your idea.",
+   "lines": [
+    "I need a new cartoon hero. Who should it be?",
+    "What special power does the hero have?",
+    "Who is the bad person in the story?",
+    "How does the hero win?",
+    "What will children learn from it?"
+   ]
+  },
+  "speak": "Tell the story of the hare and the tortoise in your own words, with a new ending.",
+  "v": 2
+ },
+ {
+  "id": "x8-19-3",
+  "words": [
+   {
+    "w": "boat",
+    "m": "a small thing that moves on water",
+    "e": "Their boat had a hole in the bottom."
+   },
+   {
+    "w": "map",
+    "m": "a drawing that shows places",
+    "e": "The map showed a cross under the big tree."
+   },
+   {
+    "w": "afraid",
+    "m": "feeling fear",
+    "e": "I was afraid, but I did not run."
+   },
+   {
+    "w": "neighbour",
+    "m": "a person living next door",
+    "e": "Our neighbour heard the noise and came running."
+   },
+   {
+    "w": "gift",
+    "m": "something you give to a person",
+    "e": "Inside the box was a gift from my late father."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "We had walked for hours before we stopped.",
+    "bad": [
+     "We had walk for hours before we stopped.",
+     "We have walked for hours before we stopped."
+    ],
+    "why": "After 'had', use the third form 'walked'."
+   },
+   {
+    "ok": "A man in black was following me.",
+    "bad": [
+     "A man in black was follow me.",
+     "A man in black were following me."
+    ],
+    "why": "Use 'was' with the 'ing' form."
+   },
+   {
+    "ok": "I felt that someone was there.",
+    "bad": [
+     "I feeled that someone was there.",
+     "I was felt that someone was there."
+    ],
+    "why": "The past of 'feel' is 'felt'."
+   }
+  ],
+  "builds": [
+   "The phone rang but nobody spoke",
+   "My heart was beating very fast"
+  ],
+  "talk": {
+   "role": "Inspector Dutt, a police inspector",
+   "scene": "You saw a thief in your street. Tell Inspector Dutt the full story.",
+   "lines": [
+    "Please sit. What did you see last night?",
+    "What time was it, and where were you?",
+    "What did the man look like?",
+    "What did he do when he saw you?",
+    "Is there anything else you remember?"
+   ]
+  },
+  "speak": "Tell the story of a power cut that turned into a fun evening.",
+  "v": 2
+ },
+ {
+  "id": "x8-19-4",
+  "words": [
+   {
+    "w": "king",
+    "m": "a man who rules a country",
+    "e": "The king had three sons but no daughter."
+   },
+   {
+    "w": "dream",
+    "m": "pictures in your mind in sleep",
+    "e": "It was only a dream, and I was in my bed."
+   },
+   {
+    "w": "bridge",
+    "m": "a road over a river",
+    "e": "The old bridge broke as soon as we crossed."
+   },
+   {
+    "w": "angry",
+    "m": "feeling mad",
+    "e": "The angry crowd stood outside the shop."
+   },
+   {
+    "w": "luck",
+    "m": "good things that happen by chance",
+    "e": "By luck, a truck stopped to help us."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "The more he ran, the more he laughed.",
+    "bad": [
+     "The more he run, the more he laugh.",
+     "More he ran, more he was laugh."
+    ],
+    "why": "Say 'the more ... the more' in the past."
+   },
+   {
+    "ok": "Nobody could open the heavy box.",
+    "bad": [
+     "Nobody could opened the heavy box.",
+     "Nobody can opened the heavy box."
+    ],
+    "why": "After 'could', use the plain verb."
+   },
+   {
+    "ok": "At last they found their way home.",
+    "bad": [
+     "At last they finded their way home.",
+     "At last they were found way their home."
+    ],
+    "why": "The past of 'find' is 'found'."
+   }
+  ],
+  "builds": [
+   "A white horse came out of the trees",
+   "She smiled because she knew the answer"
+  ],
+  "talk": {
+   "role": "Nani, a grandmother who forgets her glasses",
+   "scene": "Nani cannot read today, so you tell her a story.",
+   "lines": [
+    "Come, sit near me. Is it an old story or a new one?",
+    "Where did these people live?",
+    "Why was the girl so sad?",
+    "Who came to help her?",
+    "Did everything become fine in the end?"
+   ]
+  },
+  "speak": "Tell a story about a train journey where you met an interesting person.",
+  "v": 2
+ }
+]

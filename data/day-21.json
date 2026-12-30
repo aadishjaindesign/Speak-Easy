@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x21-1",
+  "words": [
+   {
+    "w": "slide",
+    "m": "one page of a presentation",
+    "e": "This slide has only one picture and three words."
+   },
+   {
+    "w": "applause",
+    "m": "clapping to show you liked it",
+    "e": "The speaker got loud applause at the end."
+   },
+   {
+    "w": "summary",
+    "m": "the main points in short",
+    "e": "I will end with a short summary of my talk."
+   },
+   {
+    "w": "chart",
+    "m": "a picture that shows numbers",
+    "e": "This chart shows our sales for six months."
+   },
+   {
+    "w": "gesture",
+    "m": "a hand movement that shows meaning",
+    "e": "Use an open gesture when you welcome people."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Let me begin with a question.",
+    "bad": [
+     "Let me beginning with a question.",
+     "Let me to begin with question."
+    ],
+    "why": "After 'let me', use the plain verb."
+   },
+   {
+    "ok": "My first point is about health.",
+    "bad": [
+     "My first point are about health.",
+     "My first point it is about health."
+    ],
+    "why": "One point takes 'is'."
+   },
+   {
+    "ok": "Does anyone have a question?",
+    "bad": [
+     "Do anyone have a question?",
+     "Does anyone has a question?"
+    ],
+    "why": "With 'anyone', use 'does' and 'have'."
+   }
+  ],
+  "builds": [
+   "Good sleep makes our mind stronger",
+   "My second point is about saving time"
+  ],
+  "talk": {
+   "role": "Principal Mathur, the head of a school",
+   "scene": "You have just spoken to school students about good habits. She has questions for you.",
+   "lines": [
+    "That was nice. Why did you choose this topic?",
+    "Which habit is the hardest to build?",
+    "Can you give a real example?",
+    "What should parents do?",
+    "What is one line our students should remember?"
+   ]
+  },
+  "speak": "Mini presentation: 'How to use a phone wisely'. Give a strong first line, 3 points and a clear ending.",
+  "v": 2
+ },
+ {
+  "id": "x21-2",
+  "words": [
+   {
+    "w": "introduction",
+    "m": "the first part of a talk",
+    "e": "A good introduction makes people want to listen."
+   },
+   {
+    "w": "pause",
+    "m": "a short stop",
+    "e": "Take a pause after an important line."
+   },
+   {
+    "w": "visual",
+    "m": "something you look at, like a picture",
+    "e": "One strong visual is better than ten lines of text."
+   },
+   {
+    "w": "memorable",
+    "m": "easy to remember for long",
+    "e": "Her story was so memorable that we still talk about it."
+   },
+   {
+    "w": "stage",
+    "m": "the raised place for a speaker",
+    "e": "He walked to the middle of the stage."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I would like to share a story.",
+    "bad": [
+     "I would like share a story.",
+     "I would liking to share a story."
+    ],
+    "why": "Say 'would like to' + verb."
+   },
+   {
+    "ok": "This brings me to my last point.",
+    "bad": [
+     "This bring me to my last point.",
+     "This is brings me to my last point."
+    ],
+    "why": "With 'this', add s: 'brings'."
+   },
+   {
+    "ok": "As you can see, prices are rising.",
+    "bad": [
+     "As you can saw, prices are rising.",
+     "As you can see, prices is rising."
+    ],
+    "why": "After 'can', use the plain verb 'see'."
+   }
+  ],
+  "builds": [
+   "Small savings become big money later",
+   "Clean water can save many lives"
+  ],
+  "talk": {
+   "role": "Mr. Fernandes, a businessman",
+   "scene": "You have just presented a new business idea. He may give you money for it.",
+   "lines": [
+    "Interesting idea. Who will buy your product?",
+    "How much will it cost to start?",
+    "What makes you different from others?",
+    "What is the biggest risk?",
+    "Why should I trust you with my money?"
+   ]
+  },
+  "speak": "Mini presentation: 'One change that would make my city better'. Give the problem, your idea, and 2 benefits.",
+  "v": 2
+ },
+ {
+  "id": "x6-21-1",
+  "words": [
+   {
+    "w": "topic",
+    "m": "the subject of a talk",
+    "e": "The topic of my talk is healthy food."
+   },
+   {
+    "w": "microphone",
+    "m": "a tool that makes your voice loud",
+    "e": "Hold the microphone close to your mouth."
+   },
+   {
+    "w": "question",
+    "m": "something you ask",
+    "e": "If you have a question, please raise your hand."
+   },
+   {
+    "w": "practise",
+    "m": "to do again and again to get better",
+    "e": "I practise my speech in front of a mirror."
+   },
+   {
+    "w": "clap",
+    "m": "to hit your hands together",
+    "e": "People began to clap when she finished her talk."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My second point is about money.",
+    "bad": [
+     "My second point about money.",
+     "My second point are about money."
+    ],
+    "why": "A sentence needs the verb 'is'."
+   },
+   {
+    "ok": "Thank you all for listening to me.",
+    "bad": [
+     "Thank you all for listen to me.",
+     "Thank you all to listening me."
+    ],
+    "why": "After 'for', use the 'ing' form."
+   },
+   {
+    "ok": "Let me show you a picture.",
+    "bad": [
+     "Let me to show you a picture.",
+     "Let me showing you a picture."
+    ],
+    "why": "After 'let me', use the plain verb."
+   }
+  ],
+  "builds": [
+   "My talk has three short parts",
+   "Water is more important than oil"
+  ],
+  "talk": {
+   "role": "Ms. Fatima, a teacher who asks about your talk",
+   "scene": "You just gave a talk on 'Saving water'. Answer Ms. Fatima.",
+   "lines": [
+    "Well done! Why did you choose this topic?",
+    "What is your most important point?",
+    "How can one family save water every day?",
+    "Were you nervous on the stage?",
+    "What would you change in your talk?"
+   ]
+  },
+  "speak": "Give a one-minute talk: 'Why everyone should learn computers'. One opening, three points, one strong ending.",
+  "v": 2
+ },
+ {
+  "id": "x6-21-2",
+  "words": [
+   {
+    "w": "begin",
+    "m": "to start",
+    "e": "Always begin your talk with a story or a question."
+   },
+   {
+    "w": "example",
+    "m": "one case that explains an idea",
+    "e": "For example, my uncle walks to work daily."
+   },
+   {
+    "w": "reason",
+    "m": "why something happens",
+    "e": "The main reason for accidents is high speed."
+   },
+   {
+    "w": "board",
+    "m": "a flat surface to write on",
+    "e": "She drew a big circle on the board."
+   },
+   {
+    "w": "minute",
+    "m": "sixty seconds",
+    "e": "You have one minute to finish your talk."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Now I will explain my last point.",
+    "bad": [
+     "Now I will explaining my last point.",
+     "Now I will explained my last point."
+    ],
+    "why": "After 'will', use the plain verb."
+   },
+   {
+    "ok": "Can everyone at the back hear me?",
+    "bad": [
+     "Can everyone at the back hears me?",
+     "Can everyone at the back hearing me?"
+    ],
+    "why": "After 'can', use the plain verb."
+   },
+   {
+    "ok": "This picture shows a busy road.",
+    "bad": [
+     "This picture show a busy road.",
+     "This picture is shows a busy road."
+    ],
+    "why": "'This picture' is one thing, so use 'shows'."
+   }
+  ],
+  "builds": [
+   "Trees give us food and clean air",
+   "Remember this one thing from my talk"
+  ],
+  "talk": {
+   "role": "Mr. Wahid, a businessman who may help your idea",
+   "scene": "You present a plan for a small food stall. Convince Mr. Wahid.",
+   "lines": [
+    "You have two minutes. What is your idea?",
+    "Who will buy your food?",
+    "How is your stall different from others?",
+    "How much money do you need?",
+    "Why should I trust you with my money?"
+   ]
+  },
+  "speak": "Give a mini talk: 'One change that will improve my city'. Use firstly, secondly and finally.",
+  "v": 2
+ },
+ {
+  "id": "x6-21-3",
+  "words": [
+   {
+    "w": "speech",
+    "m": "a talk given to many people",
+    "e": "The principal gave a short speech on Teachers' Day."
+   },
+   {
+    "w": "prepare",
+    "m": "to get ready",
+    "e": "I need two days to prepare for my talk."
+   },
+   {
+    "w": "important",
+    "m": "having great value",
+    "e": "Sleep is important for a healthy mind."
+   },
+   {
+    "w": "nervous",
+    "m": "a little afraid",
+    "e": "My hands shake when I am nervous."
+   },
+   {
+    "w": "idea",
+    "m": "a thought or plan",
+    "e": "One small idea can change your life."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Good morning everyone, my name is Aman.",
+    "bad": [
+     "Good morning everyone, myself Aman.",
+     "Good morning everyone, my name Aman."
+    ],
+    "why": "Say 'my name is', not 'myself'."
+   },
+   {
+    "ok": "I have divided my talk into two parts.",
+    "bad": [
+     "I have divide my talk into two parts.",
+     "I have divided my talk in to two part."
+    ],
+    "why": "After 'have', use the third form 'divided'."
+   },
+   {
+    "ok": "Does anyone want to ask something?",
+    "bad": [
+     "Do anyone want to ask something?",
+     "Does anyone wants to ask something?"
+    ],
+    "why": "Use 'does' with 'anyone', and then the plain verb."
+   }
+  ],
+  "builds": [
+   "A healthy breakfast gives you energy",
+   "I want to end with a story"
+  ],
+  "talk": {
+   "role": "Lakshmi, a classmate practising with you",
+   "scene": "You practise your presentation in front of Lakshmi. Answer her.",
+   "lines": [
+    "I am ready. What is your topic?",
+    "How will you start?",
+    "What are your three points?",
+    "What if you forget a line on the stage?",
+    "What will be your last sentence?"
+   ]
+  },
+  "speak": "Give a mini talk: 'My favourite festival'. Begin with a question and end with a line people will remember.",
+  "v": 2
+ },
+ {
+  "id": "x8-21-1",
+  "words": [
+   {
+    "w": "health",
+    "m": "how well your body and mind are",
+    "e": "My topic today is health and good food."
+   },
+   {
+    "w": "number",
+    "m": "how many",
+    "e": "Look at this number: nine out of ten people use a phone."
+   },
+   {
+    "w": "story",
+    "m": "a telling of what happened",
+    "e": "I will begin with a short story about my uncle."
+   },
+   {
+    "w": "change",
+    "m": "a new or different thing",
+    "e": "Small steps can bring a big change."
+   },
+   {
+    "w": "picture",
+    "m": "a photo or drawing",
+    "e": "Look at this picture and tell me what you see."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Have you ever slept without dinner?",
+    "bad": [
+     "Have you ever sleep without dinner?",
+     "Did you ever slept without dinner?"
+    ],
+    "why": "After 'have you ever', use the third form."
+   },
+   {
+    "ok": "There are three things I want to say.",
+    "bad": [
+     "There is three things I want to say.",
+     "There are three thing I want to say."
+    ],
+    "why": "Use 'are' and 'things' with 'three'."
+   },
+   {
+    "ok": "My last slide shows the final result.",
+    "bad": [
+     "My last slide show the final result.",
+     "My last slide is shows the final result."
+    ],
+    "why": "Use 'shows' with one slide."
+   }
+  ],
+  "builds": [
+   "We all need seven hours of sleep",
+   "One tree can help many birds"
+  ],
+  "talk": {
+   "role": "Mr. Philip, a science teacher",
+   "scene": "You gave a mini talk on 'Mobile phones and sleep'. Answer Mr. Philip.",
+   "lines": [
+    "That was interesting! Where did you get your facts?",
+    "What was your first point?",
+    "Do you follow your own advice?",
+    "What can parents do about it?",
+    "Can you finish with one strong line?"
+   ]
+  },
+  "speak": "Mini talk: 'Why we should respect every job'. One opening, three points and one strong ending.",
+  "v": 2
+ },
+ {
+  "id": "x8-21-2",
+  "words": [
+   {
+    "w": "listen",
+    "m": "to pay attention to a voice",
+    "e": "Please listen to this short recording."
+   },
+   {
+    "w": "plastic",
+    "m": "a material used for bags and bottles",
+    "e": "My talk is about plastic in our rivers."
+   },
+   {
+    "w": "solution",
+    "m": "an answer to a problem",
+    "e": "I have shown the problem, now here is the solution."
+   },
+   {
+    "w": "seconds",
+    "m": "very short parts of a minute",
+    "e": "Wait for two seconds before your next point."
+   },
+   {
+    "w": "future",
+    "m": "the time that will come",
+    "e": "Children are the future of our country."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I will give you one simple example.",
+    "bad": [
+     "I will giving you one simple example.",
+     "I will gave you one simple example."
+    ],
+    "why": "After 'will', use the plain verb."
+   },
+   {
+    "ok": "What can we do about this problem?",
+    "bad": [
+     "What we can do about this problem?",
+     "What can we doing about this problem?"
+    ],
+    "why": "In a question, 'can' comes before 'we'."
+   },
+   {
+    "ok": "Our city produces tons of waste daily.",
+    "bad": [
+     "Our city produce tons of waste daily.",
+     "Our city is produce tons of waste daily."
+    ],
+    "why": "Use 'produces' with one city."
+   }
+  ],
+  "builds": [
+   "Please switch off lights you do not need",
+   "My message today is very simple"
+  ],
+  "talk": {
+   "role": "Ms. Annie, a youth club leader",
+   "scene": "You want to give a talk at Ms. Annie's club. Tell her your plan.",
+   "lines": [
+    "What will you talk about?",
+    "Why is it important for young people?",
+    "How long is your talk?",
+    "Will you use pictures or a video?",
+    "How will you make everyone take part?"
+   ]
+  },
+  "speak": "Mini talk: 'The best use of one free hour a day'. Begin with a question.",
+  "v": 2
+ },
+ {
+  "id": "x8-21-3",
+  "words": [
+   {
+    "w": "slowly",
+    "m": "not fast",
+    "e": "Walk slowly to the centre before you begin."
+   },
+   {
+    "w": "hand",
+    "m": "the part of the arm with fingers",
+    "e": "Raise your hand if you agree with me."
+   },
+   {
+    "w": "dream",
+    "m": "something you want very much",
+    "e": "I have a dream that every child will go to school."
+   },
+   {
+    "w": "habit",
+    "m": "something you do often",
+    "e": "Reading is a habit that makes you smart."
+   },
+   {
+    "w": "loudly",
+    "m": "with a big sound",
+    "e": "Speak loudly so the last row can hear you."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "In short, we must act today.",
+    "bad": [
+     "In short, we must acts today.",
+     "In short, we must to act today."
+    ],
+    "why": "After 'must', use the plain verb."
+   },
+   {
+    "ok": "I was very nervous before my talk.",
+    "bad": [
+     "I were very nervous before my talk.",
+     "I was very nervousing before my talk."
+    ],
+    "why": "Use 'was' with 'I'."
+   },
+   {
+    "ok": "This is why I love my village.",
+    "bad": [
+     "This is why do I love my village.",
+     "This why I love my village."
+    ],
+    "why": "Say 'this is why' and then the sentence."
+   }
+  ],
+  "builds": [
+   "Ten rupees a day can feed a bird",
+   "Books can take you around the world"
+  ],
+  "talk": {
+   "role": "Captain Rane, a retired army officer",
+   "scene": "You gave a talk on 'Discipline'. Captain Rane has questions.",
+   "lines": [
+    "Good talk! What does discipline mean to you?",
+    "Who taught you discipline?",
+    "What time do you wake up?",
+    "What do you do when you feel lazy?",
+    "Will you give the same talk in our school?"
+   ]
+  },
+  "speak": "Mini talk: 'Clean water for everyone'. Three points, with one number or fact in each.",
+  "v": 2
+ },
+ {
+  "id": "x8-21-4",
+  "words": [
+   {
+    "w": "proud",
+    "m": "feeling good about something you did",
+    "e": "I am proud to stand here today."
+   },
+   {
+    "w": "facts",
+    "m": "things that are true",
+    "e": "Here are two facts that will surprise you."
+   },
+   {
+    "w": "notes",
+    "m": "short words to help you remember",
+    "e": "Do not read from your notes all the time."
+   },
+   {
+    "w": "farmer",
+    "m": "a person who grows food",
+    "e": "Without the farmer, we have no food."
+   },
+   {
+    "w": "safety",
+    "m": "being free from danger",
+    "e": "Road safety begins with a helmet."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Think about this before you sleep tonight.",
+    "bad": [
+     "Thinking about this before you sleep tonight.",
+     "Think this about before you will sleep tonight."
+    ],
+    "why": "Start with the plain verb; after 'before', use the simple present."
+   },
+   {
+    "ok": "Not everyone has the same chances.",
+    "bad": [
+     "Not everyone have the same chances.",
+     "Not everyone is have the same chances."
+    ],
+    "why": "Use 'has' with 'everyone'."
+   },
+   {
+    "ok": "Together we can make it happen.",
+    "bad": [
+     "Together we can making it happen.",
+     "Together we can make it happens."
+    ],
+    "why": "After 'can', and after 'make it', use the plain verb."
+   }
+  ],
+  "builds": [
+   "A helmet costs less than a hospital",
+   "I want you to remember three words"
+  ],
+  "talk": {
+   "role": "Ms. Kalpana, a TV show host for students",
+   "scene": "Ms. Kalpana invites the best speaker of the class. That is you!",
+   "lines": [
+    "Welcome! What was the topic of your best talk?",
+    "How did you prepare for it?",
+    "What was the reaction of the people?",
+    "What is your secret for a good ending?",
+    "Which topic will you choose next?"
+   ]
+  },
+  "speak": "Mini talk: 'One person who inspires me'. Say who, why and what you learned.",
+  "v": 2
+ }
+]

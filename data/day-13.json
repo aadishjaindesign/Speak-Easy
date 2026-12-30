@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x13-1",
+  "words": [
+   {
+    "w": "password",
+    "m": "a secret word to open an account",
+    "e": "Never share your password with anyone."
+   },
+   {
+    "w": "download",
+    "m": "to bring a file from the internet",
+    "e": "I will download the form from the website."
+   },
+   {
+    "w": "delete",
+    "m": "to remove a file",
+    "e": "Please delete the old photos to make space."
+   },
+   {
+    "w": "screen",
+    "m": "the part of a computer you look at",
+    "e": "The screen is black because the power is off."
+   },
+   {
+    "w": "print",
+    "m": "to put a file on paper",
+    "e": "Can you print two pages for me?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "First, turn on the computer.",
+    "bad": [
+     "First, turn on to the computer.",
+     "First, turning on the computer."
+    ],
+    "why": "For steps, use the plain verb: 'turn on'."
+   },
+   {
+    "ok": "The photo is too big to send.",
+    "bad": [
+     "The photo is too big for send.",
+     "The photo is to big to send."
+    ],
+    "why": "Use too + adjective + to + verb."
+   },
+   {
+    "ok": "This button opens the menu.",
+    "bad": [
+     "This button open the menu.",
+     "This button is opens the menu."
+    ],
+    "why": "One button is singular, so add s."
+   }
+  ],
+  "builds": [
+   "Type your name in the empty box",
+   "Press this key to go back"
+  ],
+  "talk": {
+   "role": "Mr. Lal, a retired teacher",
+   "scene": "He wants to send a photo to his son on WhatsApp but does not know how. Help him.",
+   "lines": [
+    "Hello, can you help me with this phone?",
+    "Which green picture should I touch?",
+    "I can see my son's name. What now?",
+    "Where do I find my photos?",
+    "It is sent! How will I know he has seen it?"
+   ]
+  },
+  "speak": "Explain to a beginner how to make a strong password and why it is important. Give two examples of bad passwords.",
+  "v": 2
+ },
+ {
+  "id": "x13-2",
+  "words": [
+   {
+    "w": "search",
+    "m": "to look for something online",
+    "e": "You can search for any song by its name."
+   },
+   {
+    "w": "charger",
+    "m": "a wire that gives power to a phone",
+    "e": "My battery is dead and I left my charger at home."
+   },
+   {
+    "w": "link",
+    "m": "an address you click to open a page",
+    "e": "Do not click on a link from a stranger."
+   },
+   {
+    "w": "virus",
+    "m": "a bad program that harms a computer",
+    "e": "A virus damaged all the files on my laptop."
+   },
+   {
+    "w": "keyboard",
+    "m": "the part with letters to type on",
+    "e": "The letter A on my keyboard does not work."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Do not switch off the printer.",
+    "bad": [
+     "Not switch off the printer.",
+     "Do not switching off the printer."
+    ],
+    "why": "To say no to an action, use 'Do not' + plain verb."
+   },
+   {
+    "ok": "I have saved the document.",
+    "bad": [
+     "I have save the document.",
+     "I has saved the document."
+    ],
+    "why": "Use have + third form: saved."
+   },
+   {
+    "ok": "It is easier than before.",
+    "bad": [
+     "It is more easier than before.",
+     "It is easy than before."
+    ],
+    "why": "'Easier' already means 'more easy'."
+   }
+  ],
+  "builds": [
+   "Click here to change the colour",
+   "Your phone needs more free space"
+  ],
+  "talk": {
+   "role": "Kamla Devi, a small tailor shop owner",
+   "scene": "She wants to take payments by phone. Explain how it works.",
+   "lines": [
+    "People keep asking me for a QR code. What is it?",
+    "Is my money safe in this?",
+    "How will I know that the money has come?",
+    "What if the internet is not working?",
+    "What is the first thing I should do today?"
+   ]
+  },
+  "speak": "Choose one phone app you use every day. Tell a person who has never used it what it does and how to start.",
+  "v": 2
+ },
+ {
+  "id": "x5-13-1",
+  "words": [
+   {
+    "w": "button",
+    "m": "a small thing you press",
+    "e": "Press the green button to start the machine."
+   },
+   {
+    "w": "website",
+    "m": "pages on the internet",
+    "e": "You can check your result on the school website."
+   },
+   {
+    "w": "file",
+    "m": "a document saved on a computer",
+    "e": "Save the file with your own name."
+   },
+   {
+    "w": "camera",
+    "m": "a thing that takes photos",
+    "e": "The camera on this phone takes clear photos."
+   },
+   {
+    "w": "mouse",
+    "m": "a small tool to move the pointer",
+    "e": "Hold the mouse and click the left side."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "First, connect your phone to the internet.",
+    "bad": [
+     "First, connecting your phone to the internet.",
+     "First, connect your phone with to the internet."
+    ],
+    "why": "Start an instruction with the plain verb."
+   },
+   {
+    "ok": "You have to type your name here.",
+    "bad": [
+     "You have type your name here.",
+     "You have to typing your name here."
+    ],
+    "why": "After 'have to', use the plain verb."
+   },
+   {
+    "ok": "The printer is not working today.",
+    "bad": [
+     "The printer not working today.",
+     "The printer is not work today."
+    ],
+    "why": "Use 'is not' with the 'ing' form."
+   }
+  ],
+  "builds": [
+   "Type your name in the first box",
+   "Do not share the code with anyone"
+  ],
+  "talk": {
+   "role": "Shanti, a grandmother with a new phone",
+   "scene": "Shanti wants to make a video call to her son. Teach her step by step.",
+   "lines": [
+    "Dear, I want to see my son on the phone. What should I press first?",
+    "I see many small pictures. Which one is for calls?",
+    "I found his name. What do I do now?",
+    "I can see him but I cannot hear him! What is wrong?",
+    "How do I end the call?"
+   ]
+  },
+  "speak": "Explain to a beginner how to send a photo on WhatsApp. Use first, then, after that and finally.",
+  "v": 2
+ },
+ {
+  "id": "x5-13-2",
+  "words": [
+   {
+    "w": "email",
+    "m": "a letter sent by computer",
+    "e": "I sent the bill to her by email."
+   },
+   {
+    "w": "click",
+    "m": "to press the mouse once",
+    "e": "You must click on the blue arrow to go back."
+   },
+   {
+    "w": "battery",
+    "m": "the part that gives a phone power",
+    "e": "My phone switched off because the battery was empty."
+   },
+   {
+    "w": "app",
+    "m": "a program on a phone",
+    "e": "I pay my bills through a banking app."
+   },
+   {
+    "w": "wifi",
+    "m": "internet without a wire",
+    "e": "The cafe gives free wifi to its customers."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Do not open emails from strangers.",
+    "bad": [
+     "Not open emails from strangers.",
+     "Do not opening emails from strangers."
+    ],
+    "why": "Use 'do not' and the plain verb."
+   },
+   {
+    "ok": "This computer is faster than mine.",
+    "bad": [
+     "This computer is more faster than mine.",
+     "This computer is fast than mine."
+    ],
+    "why": "Use 'faster than' to compare, without 'more'."
+   },
+   {
+    "ok": "What happens if I press this key?",
+    "bad": [
+     "What happen if I press this key?",
+     "What is happens if I press this key?"
+    ],
+    "why": "Use 'happens' in this question."
+   }
+  ],
+  "builds": [
+   "Choose a strong password for your account",
+   "The screen turns black after five minutes"
+  ],
+  "talk": {
+   "role": "Baldev, a farmer with his first smartphone",
+   "scene": "Baldev wants to check the weather and crop prices on his phone.",
+   "lines": [
+    "My son gave me this phone. How do I switch it on?",
+    "How can I see tomorrow's weather?",
+    "The letters are too small. How do I make them bigger?",
+    "Can I also see the price of wheat?",
+    "How much internet will this use?"
+   ]
+  },
+  "speak": "Explain how to pay a shopkeeper with a UPI app. Give clear steps and one safety tip.",
+  "v": 2
+ },
+ {
+  "id": "x5-13-3",
+  "words": [
+   {
+    "w": "table",
+    "m": "rows and columns with information",
+    "e": "Put the names and marks in a table."
+   },
+   {
+    "w": "row",
+    "m": "a line that goes from left to right",
+    "e": "Add a new row below the last name in the sheet."
+   },
+   {
+    "w": "paste",
+    "m": "to put copied text somewhere",
+    "e": "Copy the address and then paste it here."
+   },
+   {
+    "w": "speaker",
+    "m": "the part that plays sound",
+    "e": "I cannot hear the video because the speaker is off."
+   },
+   {
+    "w": "lock",
+    "m": "to close with a code",
+    "e": "Always lock your phone before you put it away."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Excel adds the numbers by itself.",
+    "bad": [
+     "Excel add the numbers by itself.",
+     "Excel is adds the numbers by itself."
+    ],
+    "why": "'Excel' is one thing, so use 'adds'."
+   },
+   {
+    "ok": "You should save your work every hour.",
+    "bad": [
+     "You should saving your work every hour.",
+     "You should to save your work every hour."
+    ],
+    "why": "After 'should', use the plain verb."
+   },
+   {
+    "ok": "There are two ways to do this.",
+    "bad": [
+     "There is two ways to do this.",
+     "There are two way to do this."
+    ],
+    "why": "Use 'there are' and a plural word with 'two'."
+   }
+  ],
+  "builds": [
+   "Copy the photos to a pen drive",
+   "The file is too big to send"
+  ],
+  "talk": {
+   "role": "Mrs. Mathew, a teacher who uses paper registers",
+   "scene": "Mrs. Mathew wants to keep attendance in Excel. Explain how.",
+   "lines": [
+    "I write everything by hand. Why should I use Excel?",
+    "What should I write in the first row?",
+    "How do I count the students who are present?",
+    "What if I make a mistake?",
+    "How do I print the page at the end?"
+   ]
+  },
+  "speak": "Explain what Tally is used for to a person who has never seen a computer.",
+  "v": 2
+ },
+ {
+  "id": "x7-13-1",
+  "words": [
+   {
+    "w": "message",
+    "m": "words sent to someone",
+    "e": "I sent him a message, but he has not read it."
+   },
+   {
+    "w": "scan",
+    "m": "to make a digital copy of paper",
+    "e": "Put the paper on the glass and scan it."
+   },
+   {
+    "w": "page",
+    "m": "one side of a paper or a screen on a website",
+    "e": "Go to the last page of the document."
+   },
+   {
+    "w": "signal",
+    "m": "the power a phone gets from a tower",
+    "e": "Your phone has no signal inside this room."
+   },
+   {
+    "w": "upgrade",
+    "m": "to change to a newer, better one",
+    "e": "It is time to upgrade this ten year old computer."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Hold this key for five seconds.",
+    "bad": [
+     "Hold this key since five seconds.",
+     "Holding this key for five seconds."
+    ],
+    "why": "Use 'for' with a length of time."
+   },
+   {
+    "ok": "The computer has become very slow.",
+    "bad": [
+     "The computer has became very slow.",
+     "The computer have become very slow."
+    ],
+    "why": "After 'has', use 'become', not 'became'."
+   },
+   {
+    "ok": "How do I make the letters bigger?",
+    "bad": [
+     "How I make the letters bigger?",
+     "How do I making the letters bigger?"
+    ],
+    "why": "Ask with 'do I' and the plain verb."
+   }
+  ],
+  "builds": [
+   "Never click on a link from strangers",
+   "Your photos are safe in this folder"
+  ],
+  "talk": {
+   "role": "Raju kaka, a tea seller who wants online payment",
+   "scene": "Raju kaka wants to take money by phone. Teach him.",
+   "lines": [
+    "Beta, customers ask for online payment. What do I need?",
+    "Do I need a bank account for it?",
+    "What is this square picture with black dots?",
+    "How will I know that the money has come?",
+    "What should I never tell anyone?"
+   ]
+  },
+  "speak": "Explain how to search for something on Google, so that a seven year old child can do it.",
+  "v": 2
+ },
+ {
+  "id": "x7-13-2",
+  "words": [
+   {
+    "w": "window",
+    "m": "one box with a program on the screen",
+    "e": "Close this window by clicking the cross at the top."
+   },
+   {
+    "w": "internet",
+    "m": "what joins computers of the world",
+    "e": "Without the internet, this video will not play."
+   },
+   {
+    "w": "login",
+    "m": "to enter a system with your name",
+    "e": "You need a name and a password to login."
+   },
+   {
+    "w": "plug",
+    "m": "to connect to electricity",
+    "e": "First plug the charger into the wall."
+   },
+   {
+    "w": "document",
+    "m": "a file with writing",
+    "e": "Save your document before you shut the computer."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "This button turns the sound off.",
+    "bad": [
+     "This button turn the sound off.",
+     "This button is turns the sound off."
+    ],
+    "why": "Use 'turns' with one button."
+   },
+   {
+    "ok": "You do not have to pay for it.",
+    "bad": [
+     "You not have to pay for it.",
+     "You do not have pay for it."
+    ],
+    "why": "Say 'do not have to' and the plain verb."
+   },
+   {
+    "ok": "Wait until the light becomes green.",
+    "bad": [
+     "Wait until the light will become green.",
+     "Waiting until the light becomes green."
+    ],
+    "why": "After 'until', use the simple present."
+   }
+  ],
+  "builds": [
+   "Move the mouse to the left corner",
+   "The file will open in a new window"
+  ],
+  "talk": {
+   "role": "Mrs. Barua, a doctor who writes on paper",
+   "scene": "Mrs. Barua wants to keep patient names on a computer.",
+   "lines": [
+    "I have five hundred patients. Can a computer keep all the names?",
+    "How do I find one name quickly?",
+    "What if the computer breaks?",
+    "Can someone steal the names?",
+    "How long will it take me to learn?"
+   ]
+  },
+  "speak": "Explain what a computer virus is and three ways to keep a computer safe.",
+  "v": 2
+ },
+ {
+  "id": "x7-13-3",
+  "words": [
+   {
+    "w": "recording",
+    "m": "saved sound or video",
+    "e": "Listen to the recording of your own voice."
+   },
+   {
+    "w": "contact",
+    "m": "a saved name and number",
+    "e": "Save my number as a new contact."
+   },
+   {
+    "w": "memory",
+    "m": "space to keep things in a phone",
+    "e": "The phone memory is full of old videos."
+   },
+   {
+    "w": "cable",
+    "m": "a thick wire",
+    "e": "Join the printer and the computer with this cable."
+   },
+   {
+    "w": "restart",
+    "m": "to switch off and on again",
+    "e": "If the phone hangs, restart it."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I will show you how it works.",
+    "bad": [
+     "I will show you how does it work.",
+     "I will showing you how it works."
+    ],
+    "why": "Inside a sentence, say 'how it works'."
+   },
+   {
+    "ok": "Click here to see your marks.",
+    "bad": [
+     "Click here for see your marks.",
+     "Clicking here to see your marks."
+    ],
+    "why": "Use 'to' and the plain verb for a purpose."
+   },
+   {
+    "ok": "Has the video finished loading yet?",
+    "bad": [
+     "Has the video finish loading yet?",
+     "Is the video finished to loading yet?"
+    ],
+    "why": "After 'has', use the third form 'finished'."
+   }
+  ],
+  "builds": [
+   "The camera is behind the phone",
+   "You can listen to songs without internet"
+  ],
+  "talk": {
+   "role": "Mr. Fakir, a driver learning to use maps",
+   "scene": "Mr. Fakir wants to use a map app in his taxi.",
+   "lines": [
+    "My phone has a map. How do I open it?",
+    "Where do I write the place name?",
+    "What does the blue line mean?",
+    "It is talking to me! Can I change the language?",
+    "Will it work in a village without internet?"
+   ]
+  },
+  "speak": "Explain the difference between copy and cut to a new computer student.",
+  "v": 2
+ },
+ {
+  "id": "x7-13-4",
+  "words": [
+   {
+    "w": "printer",
+    "m": "a machine that puts words on paper",
+    "e": "The printer has no paper in it."
+   },
+   {
+    "w": "type",
+    "m": "to write with a keyboard",
+    "e": "I can type forty words in a minute."
+   },
+   {
+    "w": "online",
+    "m": "using the internet",
+    "e": "I paid the fee online from my home."
+   },
+   {
+    "w": "icon",
+    "m": "a small picture on a screen",
+    "e": "Tap the green icon to make a call."
+   },
+   {
+    "w": "space",
+    "m": "room to put or keep something",
+    "e": "Delete old films to make space on your phone."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "It is easier than it looks.",
+    "bad": [
+     "It is more easier than it looks.",
+     "It is easy than it looks."
+    ],
+    "why": "Use 'easier than', without 'more'."
+   },
+   {
+    "ok": "Someone has changed my password.",
+    "bad": [
+     "Someone have changed my password.",
+     "Someone has change my password."
+    ],
+    "why": "Use 'has' with 'someone' and then the third form."
+   },
+   {
+    "ok": "Let the phone charge for an hour.",
+    "bad": [
+     "Let the phone to charge for an hour.",
+     "Let the phone charging for an hour."
+    ],
+    "why": "After 'let', use the plain verb."
+   }
+  ],
+  "builds": [
+   "Choose the language that you know best",
+   "This program counts the money for you"
+  ],
+  "talk": {
+   "role": "Sister Agnes, a hostel head",
+   "scene": "Sister Agnes wants to take a video class. Help her to start.",
+   "lines": [
+    "I have to teach on video tomorrow! What do I need?",
+    "Where should I keep the camera?",
+    "How do the students join?",
+    "They cannot hear me. What should I check?",
+    "How do I show them my book?"
+   ]
+  },
+  "speak": "Explain how to make a strong password and why people should not use their birthday.",
+  "v": 2
+ }
+]

@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x23-1",
+  "words": [
+   {
+    "w": "weakness",
+    "m": "something you are not good at",
+    "e": "My weakness is speaking too fast."
+   },
+   {
+    "w": "patience",
+    "m": "the ability to wait calmly",
+    "e": "Teaching small children needs a lot of patience."
+   },
+   {
+    "w": "improve",
+    "m": "to become better",
+    "e": "I read aloud daily to improve my speaking."
+   },
+   {
+    "w": "creative",
+    "m": "good at making new ideas",
+    "e": "She is creative and makes beautiful posters."
+   },
+   {
+    "w": "feedback",
+    "m": "opinions that help you do better",
+    "e": "My teacher gave me feedback on my speech."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I sometimes take too much time.",
+    "bad": [
+     "I sometimes takes too much time.",
+     "I sometime am take too much time."
+    ],
+    "why": "With I, use the plain verb 'take'."
+   },
+   {
+    "ok": "I am better at writing than speaking.",
+    "bad": [
+     "I am good at writing than speaking.",
+     "I am more better at writing than speaking."
+    ],
+    "why": "To compare, use 'better ... than'."
+   },
+   {
+    "ok": "I am learning to say no.",
+    "bad": [
+     "I am learning to saying no.",
+     "I am learn to say no."
+    ],
+    "why": "After 'learning to', use the plain verb."
+   }
+  ],
+  "builds": [
+   "I make a list so I never forget",
+   "People say that I explain things well"
+  ],
+  "talk": {
+   "role": "Ms. Gill, a bank recruiter",
+   "scene": "You are in an interview for a bank job. She asks about your good and weak points.",
+   "lines": [
+    "Tell me, what are you really good at?",
+    "Can you prove that with an example?",
+    "What is one thing you find difficult?",
+    "What are you doing about it?",
+    "What would your best friend say about you?"
+   ]
+  },
+  "speak": "Talk about a weakness you had last year and how it is better now. Give clear steps you took.",
+  "v": 2
+ },
+ {
+  "id": "x23-2",
+  "words": [
+   {
+    "w": "teamwork",
+    "m": "working well with others",
+    "e": "Football cannot be won without teamwork."
+   },
+   {
+    "w": "stubborn",
+    "m": "not ready to change your mind",
+    "e": "I was stubborn, but now I listen to others."
+   },
+   {
+    "w": "focus",
+    "m": "to give full attention",
+    "e": "I switch off my phone to focus on my work."
+   },
+   {
+    "w": "shy",
+    "m": "nervous about meeting people",
+    "e": "The shy boy hid behind his mother."
+   },
+   {
+    "w": "strict",
+    "m": "wanting rules to be followed",
+    "e": "Our strict teacher never allows late homework."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I always finish my work on time.",
+    "bad": [
+     "I always finishes my work on time.",
+     "I am always finish my work on time."
+    ],
+    "why": "With I, use the plain verb 'finish'."
+   },
+   {
+    "ok": "I get nervous before a speech.",
+    "bad": [
+     "I am get nervous before a speech.",
+     "I gets nervous before a speech."
+    ],
+    "why": "'Get nervous' does not need 'am'."
+   },
+   {
+    "ok": "I ask for help when I need it.",
+    "bad": [
+     "I ask help for when I need it.",
+     "I asks for help when I need it."
+    ],
+    "why": "Say 'ask for help'."
+   }
+  ],
+  "builds": [
+   "I plan my day every morning",
+   "My biggest strength is solving problems"
+  ],
+  "talk": {
+   "role": "Mr. Qureshi, a hotel manager",
+   "scene": "You are in an interview for a hotel reception job.",
+   "lines": [
+    "Hello. Which of your strengths will help in a hotel?",
+    "When did you last use that strength?",
+    "What do people complain about in you?",
+    "How do you behave when someone corrects you?",
+    "What do you want to learn in the next six months?"
+   ]
+  },
+  "speak": "Choose two strengths that your family sees in you. Tell a short story for each one.",
+  "v": 2
+ },
+ {
+  "id": "x6-23-1",
+  "words": [
+   {
+    "w": "leader",
+    "m": "a person who guides others",
+    "e": "The team chose her as their leader."
+   },
+   {
+    "w": "calm",
+    "m": "not angry or worried",
+    "e": "I stay calm even when a customer shouts."
+   },
+   {
+    "w": "nervous",
+    "m": "a little afraid",
+    "e": "I get nervous when I speak in front of many people."
+   },
+   {
+    "w": "hardworking",
+    "m": "putting a lot of effort into work",
+    "e": "He is hardworking and never leaves a job half done."
+   },
+   {
+    "w": "learner",
+    "m": "a person who gains new skills",
+    "e": "I am a quick learner, so new software is easy for me."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "My biggest strength is my patience.",
+    "bad": [
+     "My biggest strength are my patience.",
+     "My most biggest strength is my patience."
+    ],
+    "why": "Use 'is' with one strength, and do not add 'most' to 'biggest'."
+   },
+   {
+    "ok": "I am working on my English every day.",
+    "bad": [
+     "I am work on my English every day.",
+     "I working on my English every day."
+    ],
+    "why": "Use 'am' with the 'ing' form."
+   },
+   {
+    "ok": "I often worry about small things.",
+    "bad": [
+     "I often worries about small things.",
+     "I am often worry about small things."
+    ],
+    "why": "Use the plain verb with 'I'."
+   }
+  ],
+  "builds": [
+   "I write a list before I start",
+   "My friends trust me with their secrets"
+  ],
+  "talk": {
+   "role": "Mr. Kamath, a hospital office head",
+   "scene": "You want a job at the hospital desk. Talk about yourself honestly.",
+   "lines": [
+    "What is your greatest strength?",
+    "Can you give me an example of it?",
+    "Now tell me, what is your weakness?",
+    "What are you doing to improve it?",
+    "How do you behave when many people need help together?"
+   ]
+  },
+  "speak": "Talk about one weakness you had last year. What did you do about it, and how are you better now?",
+  "v": 2
+ },
+ {
+  "id": "x6-23-2",
+  "words": [
+   {
+    "w": "careful",
+    "m": "paying attention to avoid mistakes",
+    "e": "I am careful with money and check every bill twice."
+   },
+   {
+    "w": "forget",
+    "m": "to not remember",
+    "e": "I used to forget dates, so now I use a calendar."
+   },
+   {
+    "w": "friendly",
+    "m": "kind and easy to talk to",
+    "e": "A friendly receptionist makes visitors feel at home."
+   },
+   {
+    "w": "lazy",
+    "m": "not wanting to work",
+    "e": "I was lazy in school, but now I wake at five."
+   },
+   {
+    "w": "confident",
+    "m": "sure about yourself",
+    "e": "I feel confident when I have practised well."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I find it hard to say no.",
+    "bad": [
+     "I find hard to say no.",
+     "I finding it hard to say no."
+    ],
+    "why": "Say 'find it hard to'."
+   },
+   {
+    "ok": "I have become better at managing time.",
+    "bad": [
+     "I have became better at managing time.",
+     "I have become better in manage time."
+    ],
+    "why": "After 'have', use 'become', not 'became'."
+   },
+   {
+    "ok": "Working with others makes me happy.",
+    "bad": [
+     "Working with others make me happy.",
+     "Work with others makes to me happy."
+    ],
+    "why": "'Working with others' is one thing, so use 'makes'."
+   }
+  ],
+  "builds": [
+   "I ask for help when I am stuck",
+   "I finish my work before the deadline"
+  ],
+  "talk": {
+   "role": "Mrs. Fonseca, a school principal hiring an assistant",
+   "scene": "Mrs. Fonseca wants to know the real you. Be honest and positive.",
+   "lines": [
+    "Which quality do you like most in yourself?",
+    "How will that quality help our school?",
+    "What do you find difficult at work?",
+    "When did you last make a mistake, and what did you do?",
+    "What new thing do you want to learn this year?"
+   ]
+  },
+  "speak": "Say your two best strengths for an office job. Prove each one with a small real example.",
+  "v": 2
+ },
+ {
+  "id": "x6-23-3",
+  "words": [
+   {
+    "w": "speed",
+    "m": "how fast something is",
+    "e": "My typing speed is good, but I still make small errors."
+   },
+   {
+    "w": "listener",
+    "m": "a person who hears others well",
+    "e": "I am a good listener, so people share things with me."
+   },
+   {
+    "w": "practice",
+    "m": "doing something again to get better",
+    "e": "With daily practice, my voice became clearer."
+   },
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "I am polite to everyone, from the guard to the director."
+   },
+   {
+    "w": "alone",
+    "m": "without other people",
+    "e": "I can work alone or with a big team."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I do not give up easily.",
+    "bad": [
+     "I does not give up easily.",
+     "I am not give up easily."
+    ],
+    "why": "Use 'do not' with 'I'."
+   },
+   {
+    "ok": "I am trying to speak more slowly.",
+    "bad": [
+     "I am trying to speaking more slowly.",
+     "I am try to speak more slowly."
+    ],
+    "why": "After 'trying to', use the plain verb."
+   },
+   {
+    "ok": "My teacher says that I am honest.",
+    "bad": [
+     "My teacher say that I am honest.",
+     "My teacher is says that I am honest."
+    ],
+    "why": "Use 'says' with one person."
+   }
+  ],
+  "builds": [
+   "I learned patience from my grandmother",
+   "New places make me a little nervous"
+  ],
+  "talk": {
+   "role": "Mr. Tiwari, a courier office manager",
+   "scene": "You want a job that needs speed and care. Answer Mr. Tiwari.",
+   "lines": [
+    "Are you a fast worker or a careful worker?",
+    "How can you show me that?",
+    "What kind of work do you not enjoy?",
+    "What would your last teacher say about your weakness?",
+    "How will you handle fifty parcels in one hour?"
+   ]
+  },
+  "speak": "Your friend says they have no strengths. Help them find three, and explain how to say them in an interview.",
+  "v": 2
+ },
+ {
+  "id": "x9-23-1",
+  "words": [
+   {
+    "w": "quality",
+    "m": "something good or bad in a person",
+    "e": "Honesty is the quality I am most proud of."
+   },
+   {
+    "w": "slow",
+    "m": "taking a lot of time",
+    "e": "I was slow at typing, but now I practise daily."
+   },
+   {
+    "w": "brave",
+    "m": "not afraid",
+    "e": "It was brave of you to speak about your failure."
+   },
+   {
+    "w": "habit",
+    "m": "something you do often",
+    "e": "I have the habit of checking my work twice."
+   },
+   {
+    "w": "quiet",
+    "m": "not talking much",
+    "e": "I am a quiet person, but I speak when it matters."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am good at keeping records.",
+    "bad": [
+     "I am good in keep records.",
+     "I good at keeping records."
+    ],
+    "why": "Say 'good at' with the 'ing' form."
+   },
+   {
+    "ok": "I get along well with everyone.",
+    "bad": [
+     "I get along well to everyone.",
+     "I am get along well with everyone."
+    ],
+    "why": "Say 'get along with' people."
+   },
+   {
+    "ok": "I have learned to plan my day.",
+    "bad": [
+     "I have learn to plan my day.",
+     "I has learned to plan my day."
+    ],
+    "why": "After 'have', use the third form."
+   }
+  ],
+  "builds": [
+   "I never leave a task half done",
+   "I ask questions when I am not sure"
+  ],
+  "talk": {
+   "role": "Ms. Lalita, a call centre team leader",
+   "scene": "You want to join Ms. Lalita's team. Be honest about yourself.",
+   "lines": [
+    "What are you really good at?",
+    "When did you last use this strength?",
+    "What do you find hard in a team?",
+    "How do you take it when someone corrects you?",
+    "Which one habit do you want to change this year?"
+   ]
+  },
+  "speak": "Name one strength that your family sees in you and one that your friends see. Give an example of each.",
+  "v": 2
+ },
+ {
+  "id": "x9-23-2",
+  "words": [
+   {
+    "w": "sincere",
+    "m": "honest and serious about work",
+    "e": "He is a sincere worker who never makes false promises."
+   },
+   {
+    "w": "fear",
+    "m": "the feeling of being afraid",
+    "e": "My fear of phone calls is almost gone."
+   },
+   {
+    "w": "better",
+    "m": "more good than before",
+    "e": "I am getting better at Excel every week."
+   },
+   {
+    "w": "memory",
+    "m": "the power to remember",
+    "e": "I have a good memory for names and faces."
+   },
+   {
+    "w": "rush",
+    "m": "to do something too fast",
+    "e": "I used to rush and make spelling mistakes."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I take a deep breath and start again.",
+    "bad": [
+     "I takes a deep breath and start again.",
+     "I taking a deep breath and start again."
+    ],
+    "why": "Use the plain verb with 'I'."
+   },
+   {
+    "ok": "I am not afraid of hard work.",
+    "bad": [
+     "I not afraid of hard work.",
+     "I am not afraid from hard work."
+    ],
+    "why": "Say 'afraid of', with 'am not'."
+   },
+   {
+    "ok": "I joined a class to improve my speaking.",
+    "bad": [
+     "I join a class to improve my speaking last year.",
+     "I joined a class for improve my speaking."
+    ],
+    "why": "Use 'to' and the plain verb for a purpose."
+   }
+  ],
+  "builds": [
+   "I can explain things in a simple way",
+   "My weakness does not stop my work"
+  ],
+  "talk": {
+   "role": "Mr. Paulson, a hotel training head",
+   "scene": "Mr. Paulson asks about your good and weak points.",
+   "lines": [
+    "If I call your best friend, what will they say about you?",
+    "Which of your strengths will guests like the most?",
+    "What makes you nervous?",
+    "What do you do to feel less nervous?",
+    "How are you better today than one year ago?"
+   ]
+  },
+  "speak": "Your weakness is speaking in front of people. Say it honestly and explain your three-step plan.",
+  "v": 2
+ },
+ {
+  "id": "x9-23-3",
+  "words": [
+   {
+    "w": "helpful",
+    "m": "ready to help",
+    "e": "My classmates find me helpful before exams."
+   },
+   {
+    "w": "excel",
+    "m": "to do something very well",
+    "e": "I excel at drawing and design."
+   },
+   {
+    "w": "mistakes",
+    "m": "things done wrong",
+    "e": "I write down my mistakes so I do not repeat them."
+   },
+   {
+    "w": "trust",
+    "m": "to believe that someone is honest",
+    "e": "My uncle and aunt trust me with the shop keys."
+   },
+   {
+    "w": "early",
+    "m": "before the usual time",
+    "e": "I am an early riser, up at five each day."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I sometimes forget to take a break.",
+    "bad": [
+     "I sometimes forget take a break.",
+     "I sometimes forgets to take a break."
+    ],
+    "why": "After 'forget', use 'to' and the plain verb."
+   },
+   {
+    "ok": "People say that I explain things well.",
+    "bad": [
+     "People says that I explain things well.",
+     "People say that I explains things well."
+    ],
+    "why": "'People' is plural, so use 'say'."
+   },
+   {
+    "ok": "I am slowly getting over my fear.",
+    "bad": [
+     "I am slowly get over my fear.",
+     "I slowly getting over my fear."
+    ],
+    "why": "Use 'am' with the 'ing' form."
+   }
+  ],
+  "builds": [
+   "I like to finish the hardest task first",
+   "My sister says I worry too much"
+  ],
+  "talk": {
+   "role": "Mrs. Barot, a clothes factory manager",
+   "scene": "The job needs a careful person. Talk to Mrs. Barot.",
+   "lines": [
+    "Are you a careful person?",
+    "Can you tell me about a time when you found a mistake?",
+    "What kind of people do you find difficult?",
+    "What is one thing you are not good at?",
+    "How can I help you to do your best here?"
+   ]
+  },
+  "speak": "Talk about a skill you did not have last year and have now. How did you learn it?",
+  "v": 2
+ },
+ {
+  "id": "x9-23-4",
+  "words": [
+   {
+    "w": "patient",
+    "m": "able to wait calmly",
+    "e": "Even when I am tired, I am patient with old visitors."
+   },
+   {
+    "w": "goal",
+    "m": "something you want to reach",
+    "e": "I set one small goal for every week."
+   },
+   {
+    "w": "energy",
+    "m": "the power to do things",
+    "e": "I have a lot of energy in the morning."
+   },
+   {
+    "w": "listen",
+    "m": "to pay attention to sounds",
+    "e": "I listen first, and then I give my answer."
+   },
+   {
+    "w": "abroad",
+    "m": "in another country",
+    "e": "I was afraid to live abroad, but not any more."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I do not get angry easily.",
+    "bad": [
+     "I am not get angry easily.",
+     "I does not get angry easily."
+    ],
+    "why": "Use 'do not' and the plain verb with 'I'."
+   },
+   {
+    "ok": "I have always been good with numbers.",
+    "bad": [
+     "I have always be good with numbers.",
+     "I am always been good with numbers."
+    ],
+    "why": "After 'have always', use the third form 'been'."
+   },
+   {
+    "ok": "Asking for help is not a weakness.",
+    "bad": [
+     "Ask for help is not a weakness.",
+     "Asking for help are not a weakness."
+    ],
+    "why": "Use the 'ing' form as the subject, with 'is'."
+   }
+  ],
+  "builds": [
+   "I keep my desk clean and tidy",
+   "I now speak up in every meeting"
+  ],
+  "talk": {
+   "role": "Mr. Hussain, a transport company owner",
+   "scene": "Mr. Hussain wants a person he can trust with cash.",
+   "lines": [
+    "How honest are you, on a scale of one to ten?",
+    "Can you give me a real example of your honesty?",
+    "What will you do if the cash is short at night?",
+    "What part of this work will be difficult for you?",
+    "How will you make that part easier?"
+   ]
+  },
+  "speak": "Compare yourself in school and yourself today. Which weakness became smaller and which strength grew?",
+  "v": 2
+ }
+]

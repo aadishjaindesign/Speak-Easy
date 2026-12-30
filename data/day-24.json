@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x24-1",
+  "words": [
+   {
+    "w": "energetic",
+    "m": "full of energy",
+    "e": "The energetic trainer never looks tired."
+   },
+   {
+    "w": "loyal",
+    "m": "always supporting your team",
+    "e": "He is loyal and has worked here for ten years."
+   },
+   {
+    "w": "skilled",
+    "m": "having the ability to do a job well",
+    "e": "We need a skilled person to repair machines."
+   },
+   {
+    "w": "attitude",
+    "m": "the way you think and behave",
+    "e": "A positive attitude helps in hard times."
+   },
+   {
+    "w": "target",
+    "m": "a result you try to reach",
+    "e": "Our target is to sell fifty phones this month."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I will not let you down.",
+    "bad": [
+     "I will not let you to down.",
+     "I will not letting you down."
+    ],
+    "why": "'Let someone down' means to disappoint them."
+   },
+   {
+    "ok": "I learn things quickly.",
+    "bad": [
+     "I learn things quick way.",
+     "I am learn things quickly."
+    ],
+    "why": "Use -ly to say how you do something."
+   },
+   {
+    "ok": "I am ready to work hard.",
+    "bad": [
+     "I am ready to hard work.",
+     "I am ready for to work hard."
+    ],
+    "why": "Say 'ready to' + verb: 'work hard'."
+   }
+  ],
+  "builds": [
+   "I can start work from tomorrow morning",
+   "My skills match what you need"
+  ],
+  "talk": {
+   "role": "Mrs. Oberoi, a clothing shop owner",
+   "scene": "She has ten people for one sales job. Tell her why she should choose you.",
+   "lines": [
+    "Everyone says they are the best. Why are you different?",
+    "You are new. Why should I take that risk?",
+    "How will you bring more customers?",
+    "What will you do if sales are slow?",
+    "Give me one line. Why you?"
+   ]
+  },
+  "speak": "Your friend is perfect for a job in your office. Tell the manager why they should hire your friend. Give 3 reasons.",
+  "v": 2
+ },
+ {
+  "id": "x24-2",
+  "words": [
+   {
+    "w": "benefit",
+    "m": "a good thing you get",
+    "e": "The main benefit of this machine is speed."
+   },
+   {
+    "w": "experience",
+    "m": "knowledge from doing a job",
+    "e": "He has five years of driving experience."
+   },
+   {
+    "w": "trust",
+    "m": "to believe someone is honest",
+    "e": "Customers trust him because he gives the right price."
+   },
+   {
+    "w": "eager",
+    "m": "wanting very much to do something",
+    "e": "New students are eager to learn everything."
+   },
+   {
+    "w": "growth",
+    "m": "becoming bigger or better",
+    "e": "This year we saw a fast growth in online orders."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I can handle many tasks.",
+    "bad": [
+     "I can handles many tasks.",
+     "I can handle many task."
+    ],
+    "why": "After 'can', use the plain verb, and 'many' takes a plural."
+   },
+   {
+    "ok": "I always try to help my team.",
+    "bad": [
+     "I always trying to help my team.",
+     "I always try help to my team."
+    ],
+    "why": "Say 'try to' + verb."
+   },
+   {
+    "ok": "This job suits my skills.",
+    "bad": [
+     "This job suit my skills.",
+     "This job is suits my skills."
+    ],
+    "why": "One job is singular, so add s."
+   }
+  ],
+  "builds": [
+   "I bring fresh ideas to the team",
+   "Your customers will get quick answers"
+  ],
+  "talk": {
+   "role": "Mr. D'Mello, a travel company owner",
+   "scene": "He needs a person for phone bookings. He has only five minutes for you.",
+   "lines": [
+    "I am in a hurry. What can you do for my company?",
+    "Can you give me one example?",
+    "How do you talk to a customer who shouts?",
+    "What will you learn in the first month?",
+    "Why do you want this job and not another?"
+   ]
+  },
+  "speak": "You are your own salesperson. In one minute, 'sell' yourself: who you are, what you do best, and what the company will gain.",
+  "v": 2
+ },
+ {
+  "id": "x6-24-1",
+  "words": [
+   {
+    "w": "useful",
+    "m": "helpful for doing something",
+    "e": "My Excel skills will be useful in your office."
+   },
+   {
+    "w": "company",
+    "m": "a business where people work",
+    "e": "I want to grow with a good company."
+   },
+   {
+    "w": "difference",
+    "m": "the way two things are not the same",
+    "e": "My work ethic makes the difference between me and others."
+   },
+   {
+    "w": "regular",
+    "m": "happening often, without a break",
+    "e": "I am never absent; I was regular in class for two years."
+   },
+   {
+    "w": "customer",
+    "m": "a person who buys things",
+    "e": "I know how to keep an angry customer happy."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I can start working from Monday.",
+    "bad": [
+     "I can starting working from Monday.",
+     "I can to start working from Monday."
+    ],
+    "why": "After 'can', use the plain verb."
+   },
+   {
+    "ok": "Your company needs someone who learns fast.",
+    "bad": [
+     "Your company need someone who learns fast.",
+     "Your company needs someone who learn fast."
+    ],
+    "why": "Use 'needs' with 'company' and 'learns' with 'someone'."
+   },
+   {
+    "ok": "I have the skills for this job.",
+    "bad": [
+     "I am having the skills for this job.",
+     "I has the skills for this job."
+    ],
+    "why": "Use 'have' for skills, not 'am having'."
+   }
+  ],
+  "builds": [
+   "I will give my best every day",
+   "This job matches my skills and interests"
+  ],
+  "talk": {
+   "role": "Mr. Ansari, a computer shop owner",
+   "scene": "Many people want this job. Tell Mr. Ansari why you are right for it.",
+   "lines": [
+    "I have met ten people today. Why should I choose you?",
+    "You have no experience. Is that not a problem?",
+    "What can you do on a computer?",
+    "How will you help me to get more customers?",
+    "How long will you stay with us?"
+   ]
+  },
+  "speak": "You want a job at a bank. Give three reasons to hire you, with one real example.",
+  "v": 2
+ },
+ {
+  "id": "x6-24-2",
+  "words": [
+   {
+    "w": "ready",
+    "m": "prepared to do something",
+    "e": "I am ready to work on Sundays if you need me."
+   },
+   {
+    "w": "save",
+    "m": "to keep from being wasted",
+    "e": "I can save your time by making reports in Excel."
+   },
+   {
+    "w": "result",
+    "m": "what happens because of work",
+    "e": "I like to see a good result after hard work."
+   },
+   {
+    "w": "fit",
+    "m": "to be right for something",
+    "e": "I believe I fit this role because I enjoy helping people."
+   },
+   {
+    "w": "chance",
+    "m": "a time when you can do something",
+    "e": "Please give me one chance to show my skills."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am sure that I can help your team.",
+    "bad": [
+     "I sure that I can help your team.",
+     "I am sure that I can helping your team."
+    ],
+    "why": "Use the verb 'am' before 'sure'."
+   },
+   {
+    "ok": "I know your company sells school books.",
+    "bad": [
+     "I know your company sell school books.",
+     "I am know your company sells school books."
+    ],
+    "why": "Use 'sells' with one company."
+   },
+   {
+    "ok": "My training has prepared me for this work.",
+    "bad": [
+     "My training have prepared me for this work.",
+     "My training has prepare me for this work."
+    ],
+    "why": "Use 'has' with 'training', and then the third form."
+   }
+  ],
+  "builds": [
+   "I speak both Hindi and English",
+   "You will not regret hiring me"
+  ],
+  "talk": {
+   "role": "Ms. Chatterjee, a hotel owner",
+   "scene": "You want to work at the hotel reception. Convince Ms. Chatterjee.",
+   "lines": [
+    "Why do you want to work in a hotel?",
+    "What makes you better than the others?",
+    "A guest is angry at midnight. What will you do?",
+    "Can you work at night?",
+    "Why should I say yes to you today?"
+   ]
+  },
+  "speak": "Answer 'Why should we hire you?' for the job of an office assistant. Do it without showing off.",
+  "v": 2
+ },
+ {
+  "id": "x6-24-3",
+  "words": [
+   {
+    "w": "computer",
+    "m": "a machine for work and data",
+    "e": "I can use a computer for bills, letters and lists."
+   },
+   {
+    "w": "punctual",
+    "m": "always on time",
+    "e": "I am punctual; I have never reached class late."
+   },
+   {
+    "w": "basic",
+    "m": "simple and needed first",
+    "e": "I know basic accounting, such as making entries in Tally."
+   },
+   {
+    "w": "help",
+    "m": "to make work easier for someone",
+    "e": "I like to help new people learn the work."
+   },
+   {
+    "w": "grow",
+    "m": "to become bigger or better",
+    "e": "I want to grow in this field and become a manager."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have read about your new branch.",
+    "bad": [
+     "I have reading about your new branch.",
+     "I am read about your new branch."
+    ],
+    "why": "After 'have', use the third form 'read'."
+   },
+   {
+    "ok": "I enjoy talking to new people.",
+    "bad": [
+     "I enjoy to talking to new people.",
+     "I am enjoy talking to new people."
+    ],
+    "why": "After 'enjoy', use the 'ing' form."
+   },
+   {
+    "ok": "What I do not know, I will learn.",
+    "bad": [
+     "What I not know, I will learn.",
+     "What I do not know, I will learning."
+    ],
+    "why": "Use 'do not', and the plain verb after 'will'."
+   }
+  ],
+  "builds": [
+   "My last teacher will speak for me",
+   "I treat every customer with respect"
+  ],
+  "talk": {
+   "role": "Mr. Pereira, a hospital billing manager",
+   "scene": "The job needs care with money. Show that you are the right person.",
+   "lines": [
+    "This work needs zero mistakes. Can you do that?",
+    "How do you check your own work?",
+    "What do you know about our hospital?",
+    "What will you do in your first week here?",
+    "Do you have any question for me?"
+   ]
+  },
+  "speak": "You have no experience, but you want the job. Explain what you can offer instead.",
+  "v": 2
+ },
+ {
+  "id": "x9-24-1",
+  "words": [
+   {
+    "w": "team",
+    "m": "people who work together",
+    "e": "I work well alone and also in a team."
+   },
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "Your guests will meet a polite and smiling person."
+   },
+   {
+    "w": "quick",
+    "m": "fast",
+    "e": "I am quick at learning new software."
+   },
+   {
+    "w": "reason",
+    "m": "why something is so",
+    "e": "The first reason to hire me is my training."
+   },
+   {
+    "w": "promise",
+    "m": "to say that you will surely do it",
+    "e": "I promise to be on time every single day."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I have done this kind of work before.",
+    "bad": [
+     "I have did this kind of work before.",
+     "I has done this kind of work before."
+    ],
+    "why": "After 'have', use the third form 'done'."
+   },
+   {
+    "ok": "You need a person who stays calm.",
+    "bad": [
+     "You need a person who stay calm.",
+     "You needs a person who stays calm."
+    ],
+    "why": "Use 'stays' with 'a person who'."
+   },
+   {
+    "ok": "I live only five minutes from here.",
+    "bad": [
+     "I am live only five minutes from here.",
+     "I lives only five minutes from here."
+    ],
+    "why": "Use the plain verb with 'I'."
+   }
+  ],
+  "builds": [
+   "I already know how to use your software",
+   "I can work on Sundays when needed"
+  ],
+  "talk": {
+   "role": "Mr. Vora, a furniture shop owner",
+   "scene": "Mr. Vora has only one job and three good people. Be the best one.",
+   "lines": [
+    "All three of you did the same course. Why you?",
+    "What can you do that the others cannot?",
+    "How will you sell a costly sofa?",
+    "What if I give you a trial of one week?",
+    "What will I see at the end of that week?"
+   ]
+  },
+  "speak": "You want a job at a school office. Say why they should hire you, using one story from your life.",
+  "v": 2
+ },
+ {
+  "id": "x9-24-2",
+  "words": [
+   {
+    "w": "billing",
+    "m": "making papers that show what to pay",
+    "e": "My billing skills will help your shop on busy days."
+   },
+   {
+    "w": "careful",
+    "m": "avoiding mistakes",
+    "e": "I am careful with bills because small errors cost money."
+   },
+   {
+    "w": "offer",
+    "m": "to give or bring",
+    "e": "I can offer you honest work and fresh ideas."
+   },
+   {
+    "w": "begin",
+    "m": "to start",
+    "e": "I can begin work from the first of next month."
+   },
+   {
+    "w": "serious",
+    "m": "not joking, meaning it",
+    "e": "I am serious about this job, not just passing time."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I believe that I can do it well.",
+    "bad": [
+     "I am believe that I can do it well.",
+     "I believe that I can does it well."
+    ],
+    "why": "Use 'believe' without 'am'."
+   },
+   {
+    "ok": "My goal matches the goal of your company.",
+    "bad": [
+     "My goal match the goal of your company.",
+     "My goal is matches the goal of your company."
+    ],
+    "why": "Use 'matches' with 'my goal'."
+   },
+   {
+    "ok": "I am used to working long hours.",
+    "bad": [
+     "I am used to work long hours.",
+     "I used to working long hours."
+    ],
+    "why": "After 'am used to', use the 'ing' form."
+   }
+  ],
+  "builds": [
+   "I will treat your shop as my own",
+   "Give me work and see the result"
+  ],
+  "talk": {
+   "role": "Ms. Rekhi, a beauty shop owner",
+   "scene": "Ms. Rekhi needs a billing person who is good with people.",
+   "lines": [
+    "Tell me in one line, why should I hire you?",
+    "How are you with angry customers?",
+    "Can you use a billing machine?",
+    "Can you manage on festival days with no break?",
+    "What salary will make you stay?"
+   ]
+  },
+  "speak": "Answer the question 'What can you do for us that others cannot?' for a shop job.",
+  "v": 2
+ },
+ {
+  "id": "x9-24-3",
+  "words": [
+   {
+    "w": "learn",
+    "m": "to get new skills",
+    "e": "I learn from my mistakes and do not repeat them."
+   },
+   {
+    "w": "support",
+    "m": "to help someone",
+    "e": "I will support the senior staff in their daily work."
+   },
+   {
+    "w": "record",
+    "m": "a written list of what happened",
+    "e": "I kept the attendance record of my class for a year."
+   },
+   {
+    "w": "proof",
+    "m": "something that shows it is true",
+    "e": "My project is proof that I can work hard."
+   },
+   {
+    "w": "smile",
+    "m": "a happy look on the face",
+    "e": "I greet everyone with a smile, even on bad days."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "This job is what I have trained for.",
+    "bad": [
+     "This job is what I have train for.",
+     "This job is what have I trained for."
+    ],
+    "why": "After 'have', use the third form 'trained'."
+   },
+   {
+    "ok": "I can handle more than one task.",
+    "bad": [
+     "I can handle more then one task.",
+     "I can handling more than one task."
+    ],
+    "why": "Use 'than' after 'more', and the plain verb after 'can'."
+   },
+   {
+    "ok": "I would love to be part of your team.",
+    "bad": [
+     "I would love be part of your team.",
+     "I would loving to be part of your team."
+    ],
+    "why": "After 'would love', use 'to' and the plain verb."
+   }
+  ],
+  "builds": [
+   "I have never missed a day of class",
+   "Your work helps people and I like that"
+  ],
+  "talk": {
+   "role": "Mr. Quadros, a printing press owner",
+   "scene": "Mr. Quadros is busy. Convince him in a short talk.",
+   "lines": [
+    "I have only five minutes. What should I know about you?",
+    "Do you know anything about printing?",
+    "So why should I teach you?",
+    "How fast can you learn it?",
+    "Can you come tomorrow at eight?"
+   ]
+  },
+  "speak": "Three people want the same job. Say why you are different, without saying anything bad about them.",
+  "v": 2
+ },
+ {
+  "id": "x9-24-4",
+  "words": [
+   {
+    "w": "reliable",
+    "m": "always doing what you said",
+    "e": "A reliable worker comes even on rainy days."
+   },
+   {
+    "w": "type",
+    "m": "to write with a keyboard",
+    "e": "I can type letters in Hindi and English."
+   },
+   {
+    "w": "future",
+    "m": "the time that will come",
+    "e": "I see my future in this line of work."
+   },
+   {
+    "w": "hard",
+    "m": "with a lot of effort",
+    "e": "I work hard, and I also work smart."
+   },
+   {
+    "w": "visitor",
+    "m": "a person who comes to see you",
+    "e": "I will welcome each visitor with respect."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Hiring me will save you training time.",
+    "bad": [
+     "Hire me will save you training time.",
+     "Hiring me will saves you training time."
+    ],
+    "why": "Use the 'ing' form as the subject, and the plain verb after 'will'."
+   },
+   {
+    "ok": "I was the best student in my batch.",
+    "bad": [
+     "I was best the student in my batch.",
+     "I were the best student in my batch."
+    ],
+    "why": "Say 'the best student'."
+   },
+   {
+    "ok": "I do more than what is asked.",
+    "bad": [
+     "I do more then what is asked.",
+     "I does more than what is asked."
+    ],
+    "why": "Use 'than' after 'more'."
+   }
+  ],
+  "builds": [
+   "I know this area and its people well",
+   "I am looking for a long term job"
+  ],
+  "talk": {
+   "role": "Sister Theresa, a hospital head",
+   "scene": "You want to be a ward assistant. Show Sister Theresa that you care.",
+   "lines": [
+    "Why do you want to work with sick people?",
+    "This job is tiring. Will you be able to do it?",
+    "How will you talk to a scared patient?",
+    "What have you done in your life to help others?",
+    "Why should I choose you and not a trained person?"
+   ]
+  },
+  "speak": "Record a 45-second message to a company owner that explains why you are the right person for the job.",
+  "v": 2
+ }
+]

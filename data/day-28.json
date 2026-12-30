@@ -1,0 +1,659 @@
+[
+ {
+  "id": "x28-1",
+  "words": [
+   {
+    "w": "bonus",
+    "m": "extra money for good work",
+    "e": "Everyone got a Diwali bonus from the company."
+   },
+   {
+    "w": "notice",
+    "m": "telling early that you will leave a job",
+    "e": "I must give one month's notice at my present job."
+   },
+   {
+    "w": "contract",
+    "m": "a written work agreement",
+    "e": "Read the contract before you sign it."
+   },
+   {
+    "w": "shift",
+    "m": "a fixed period of work",
+    "e": "My shift is from two to ten at night."
+   },
+   {
+    "w": "raise",
+    "m": "an increase in pay",
+    "e": "After one year, she asked for a raise."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "What is the salary for this post?",
+    "bad": [
+     "What salary is for this post is?",
+     "What the salary is for this post?"
+    ],
+    "why": "In questions, 'is' comes before the subject."
+   },
+   {
+    "ok": "Is there a training period?",
+    "bad": [
+     "There is a training period is?",
+     "Is there training a period?"
+    ],
+    "why": "Start a yes/no question with 'Is there'."
+   },
+   {
+    "ok": "I need two weeks to join.",
+    "bad": [
+     "I need two weeks for join.",
+     "I needs two weeks to join."
+    ],
+    "why": "Say 'need time to' + verb."
+   }
+  ],
+  "builds": [
+   "Could you tell me about the leaves",
+   "I am happy with this offer"
+  ],
+  "talk": {
+   "role": "Mrs. Reddy, a school office head",
+   "scene": "She wants to offer you a job, but the pay is less than you hoped.",
+   "lines": [
+    "We liked you. Are you ready to join us?",
+    "We can pay twelve thousand. Is that fine?",
+    "What amount were you thinking of?",
+    "We can review it after six months. Would that work?",
+    "Which date can you begin?"
+   ]
+  },
+  "speak": "You have two job offers: one pays more, one teaches more. Say which you will choose and why.",
+  "v": 2
+ },
+ {
+  "id": "x28-2",
+  "words": [
+   {
+    "w": "increase",
+    "m": "to become more",
+    "e": "My pay will increase after the training."
+   },
+   {
+    "w": "allowance",
+    "m": "extra money for travel or food",
+    "e": "The company gives a travel allowance of one thousand rupees."
+   },
+   {
+    "w": "weekly",
+    "m": "once every seven days",
+    "e": "We get a weekly holiday on Sunday."
+   },
+   {
+    "w": "accept",
+    "m": "to say yes to an offer",
+    "e": "I am happy to accept the job."
+   },
+   {
+    "w": "overtime",
+    "m": "extra hours of work",
+    "e": "He did overtime until nine and got more money."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I expect around fifteen thousand.",
+    "bad": [
+     "I am expect around fifteen thousand.",
+     "I expects around fifteen thousand."
+    ],
+    "why": "With I, use the plain verb 'expect'."
+   },
+   {
+    "ok": "Can I think about it for a day?",
+    "bad": [
+     "Can I thinking about it for a day?",
+     "Can I to think about it for a day?"
+    ],
+    "why": "After 'can I', use the plain verb."
+   },
+   {
+    "ok": "Thank you for the offer.",
+    "bad": [
+     "Thank you to the offer.",
+     "Thanks you for the offer."
+    ],
+    "why": "Say 'thank you for'."
+   }
+  ],
+  "builds": [
+   "Please send me the offer by email",
+   "My present job ends on Friday"
+  ],
+  "talk": {
+   "role": "Mr. Kohli, a call centre manager",
+   "scene": "He is ready to hire you and is explaining the job.",
+   "lines": [
+    "Good news, we want you! How do you feel?",
+    "The job has night shifts. Is that a problem?",
+    "What salary do you have in mind?",
+    "That is above our budget. Can we meet in the middle?",
+    "Do you have any questions before you decide?"
+   ]
+  },
+  "speak": "Your friend wants to ask the boss for more money. Tell your friend what to say, what not to say, and the best time to ask.",
+  "v": 2
+ },
+ {
+  "id": "x6-28-1",
+  "words": [
+   {
+    "w": "salary",
+    "m": "the money you earn every month",
+    "e": "The salary will come to your bank on the first."
+   },
+   {
+    "w": "offer",
+    "m": "a job that a company gives you",
+    "e": "I am happy to get this offer from you."
+   },
+   {
+    "w": "date",
+    "m": "a day of the month",
+    "e": "Can I change my joining date to the tenth?"
+   },
+   {
+    "w": "leave",
+    "m": "days when you do not work",
+    "e": "How many days of paid leave do we get?"
+   },
+   {
+    "w": "decide",
+    "m": "to make a choice",
+    "e": "Please give me one day to decide."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "When do I have to join?",
+    "bad": [
+     "When I have to join?",
+     "When do I has to join?"
+    ],
+    "why": "Use 'do' before 'I' in a question."
+   },
+   {
+    "ok": "I was hoping for a little more.",
+    "bad": [
+     "I was hope for a little more.",
+     "I hoping for a little more."
+    ],
+    "why": "Use 'was' with the 'ing' form."
+   },
+   {
+    "ok": "Is the bus free for the staff?",
+    "bad": [
+     "Is the bus is free for the staff?",
+     "Does the bus free for the staff?"
+    ],
+    "why": "Use 'is' only once in the question."
+   }
+  ],
+  "builds": [
+   "I can join after fifteen days",
+   "Please send me the offer in writing"
+  ],
+  "talk": {
+   "role": "Mrs. Walia, a clinic owner",
+   "scene": "You got the job at the clinic. Talk about pay and timing politely.",
+   "lines": [
+    "Congratulations! When can you start?",
+    "We can pay twelve thousand a month. Is that fine?",
+    "Why do you think it should be more?",
+    "Can you work on Saturdays?",
+    "Do you have any other question before you sign?"
+   ]
+  },
+  "speak": "The company offers less than you want. Say thank you, give your reason and ask for more politely.",
+  "v": 2
+ },
+ {
+  "id": "x6-28-2",
+  "words": [
+   {
+    "w": "monthly",
+    "m": "happening once every month",
+    "e": "My monthly pay is fifteen thousand rupees."
+   },
+   {
+    "w": "hours",
+    "m": "the time that you work",
+    "e": "The working hours are from ten to six."
+   },
+   {
+    "w": "travel",
+    "m": "to go from one place to another",
+    "e": "I travel for one hour to reach the office."
+   },
+   {
+    "w": "training",
+    "m": "lessons to learn the work",
+    "e": "You will get full pay during the first month of training."
+   },
+   {
+    "w": "agree",
+    "m": "to say yes to something",
+    "e": "If you agree with the terms, please sign here."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "How much do you expect per month?",
+    "bad": [
+     "How much you expect per month?",
+     "How much do you expecting per month?"
+    ],
+    "why": "Ask with 'do you' and the plain verb."
+   },
+   {
+    "ok": "The pay depends on your experience.",
+    "bad": [
+     "The pay depend on your experience.",
+     "The pay is depends on your experience."
+    ],
+    "why": "Use 'depends' with 'the pay'."
+   },
+   {
+    "ok": "I need to tell my old company first.",
+    "bad": [
+     "I need tell my old company first.",
+     "I need to telling my old company first."
+    ],
+    "why": "After 'need', use 'to' and the plain verb."
+   }
+  ],
+  "builds": [
+   "The first three months are for training",
+   "Will I get lunch at the office"
+  ],
+  "talk": {
+   "role": "Mr. Fernandez, a school transport manager",
+   "scene": "Mr. Fernandez likes you, but the pay is low. Speak politely.",
+   "lines": [
+    "We want you in our team! What salary do you have in mind?",
+    "That is above our budget. Can you accept a little less?",
+    "What if we increase it after three months?",
+    "How soon can you join?",
+    "Shall I send you the letter today?"
+   ]
+  },
+  "speak": "Ask an HR manager four polite questions about pay, leave, working hours and the joining date.",
+  "v": 2
+ },
+ {
+  "id": "x6-28-3",
+  "words": [
+   {
+    "w": "budget",
+    "m": "the money that can be spent",
+    "e": "Sorry, that amount is more than our budget."
+   },
+   {
+    "w": "signed",
+    "m": "wrote your name on a paper",
+    "e": "I read both pages and signed the letter."
+   },
+   {
+    "w": "holiday",
+    "m": "a day without work",
+    "e": "Is Sunday a holiday in this office?"
+   },
+   {
+    "w": "transport",
+    "m": "a way to go to work",
+    "e": "The company gives free transport to women on late duty."
+   },
+   {
+    "w": "permanent",
+    "m": "not ending after some time",
+    "e": "After six months, the job becomes permanent."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Thank you for offering me this job.",
+    "bad": [
+     "Thank you for offer me this job.",
+     "Thank you for to offering me this job."
+    ],
+    "why": "After 'for', use the 'ing' form."
+   },
+   {
+    "ok": "Is there any chance to grow here?",
+    "bad": [
+     "Is there have any chance to grow here?",
+     "Are there any chance to grow here?"
+    ],
+    "why": "Use 'is there' with one chance."
+   },
+   {
+    "ok": "I will let you know by tomorrow.",
+    "bad": [
+     "I will let you to know by tomorrow.",
+     "I will letting you know by tomorrow."
+    ],
+    "why": "After 'let you', use the plain verb."
+   }
+  ],
+  "builds": [
+   "My present job pays a little more",
+   "I am happy with this amount"
+  ],
+  "talk": {
+   "role": "Ms. Sarah, an HR officer on the phone",
+   "scene": "Ms. Sarah calls to offer you a job. Ask what you need to know.",
+   "lines": [
+    "Hello, I have good news! Is this a good time to talk?",
+    "We want to offer you the job. How do you feel?",
+    "The pay is fourteen thousand. Do you have any question about it?",
+    "Can you join on the first of next month?",
+    "Where should I send your offer letter?"
+   ]
+  },
+  "speak": "You have two job offers, one with more pay and one near home. Explain which you will choose and why.",
+  "v": 2
+ },
+ {
+  "id": "x9-28-1",
+  "words": [
+   {
+    "w": "amount",
+    "m": "how much money",
+    "e": "What amount do you have in mind?"
+   },
+   {
+    "w": "weekend",
+    "m": "Saturday and Sunday",
+    "e": "Will I have to work on the weekend too?"
+   },
+   {
+    "w": "cut",
+    "m": "money taken out of the pay",
+    "e": "Is there any cut from my pay for food?"
+   },
+   {
+    "w": "request",
+    "m": "to ask politely",
+    "e": "May I request a small change in the timing?"
+   },
+   {
+    "w": "early",
+    "m": "before the usual time",
+    "e": "Can I leave early on Fridays for my class?"
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "The offer sounds good to me.",
+    "bad": [
+     "The offer sound good to me.",
+     "The offer is sounds good to me."
+    ],
+    "why": "Use 'sounds' with 'the offer'."
+   },
+   {
+    "ok": "How often will my pay increase?",
+    "bad": [
+     "How often my pay will increase?",
+     "How often will my pay increases?"
+    ],
+    "why": "In a question, 'will' comes before the subject."
+   },
+   {
+    "ok": "I have another offer from a bank.",
+    "bad": [
+     "I am having another offer from a bank.",
+     "I has another offer from a bank."
+    ],
+    "why": "Use 'have', not 'am having'."
+   }
+  ],
+  "builds": [
+   "I will need one week to move here",
+   "Thank you for explaining everything so clearly"
+  ],
+  "talk": {
+   "role": "Mr. Handa, a mobile shop owner",
+   "scene": "Mr. Handa gives you the job but wants long hours. Talk politely.",
+   "lines": [
+    "You are hired! Can you work from nine to nine?",
+    "Why is that a problem for you?",
+    "What timing will suit you?",
+    "What if I pay you a little more for it?",
+    "So do we have a deal?"
+   ]
+  },
+  "speak": "You need two weeks before you can join. Explain it politely and say why it is good for both sides.",
+  "v": 2
+ },
+ {
+  "id": "x9-28-2",
+  "words": [
+   {
+    "w": "paid",
+    "m": "given money for work",
+    "e": "Are the training days paid or not?"
+   },
+   {
+    "w": "letter",
+    "m": "a written paper",
+    "e": "When will I get the joining letter?"
+   },
+   {
+    "w": "city",
+    "m": "a big town",
+    "e": "Living in a big city costs more money."
+   },
+   {
+    "w": "half",
+    "m": "one of two equal parts",
+    "e": "Is Saturday a half day or a full day?"
+   },
+   {
+    "w": "respect",
+    "m": "to think about someone's feelings and wishes",
+    "e": "I respect your budget, but I need a little more."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Does the company pay for my travel?",
+    "bad": [
+     "Do the company pay for my travel?",
+     "Does the company pays for my travel?"
+    ],
+    "why": "Use 'does' with one company and then the plain verb."
+   },
+   {
+    "ok": "I was told the pay is monthly.",
+    "bad": [
+     "I was tell the pay is monthly.",
+     "I told by them the pay is monthly."
+    ],
+    "why": "Say 'I was told' when someone told you."
+   },
+   {
+    "ok": "May I speak to my family first?",
+    "bad": [
+     "May I speaking to my family first?",
+     "May I to speak to my family first?"
+    ],
+    "why": "After 'may I', use the plain verb."
+   }
+  ],
+  "builds": [
+   "The office is far from my house",
+   "I would like to join your team"
+  ],
+  "talk": {
+   "role": "Ms. Sherpa, a hotel HR officer",
+   "scene": "The hotel gives you a room and food with the job. Ask about it.",
+   "lines": [
+    "We are happy to select you! What would you like to know?",
+    "The pay is ten thousand with room and food. Is that okay?",
+    "You will share the room with two people. Is that a problem?",
+    "You get four days off in a month. Will that work for you?",
+    "When can you reach here with your bags?"
+   ]
+  },
+  "speak": "Your friend accepts any salary without asking. Teach your friend how to talk about pay politely.",
+  "v": 2
+ },
+ {
+  "id": "x9-28-3",
+  "words": [
+   {
+    "w": "increment",
+    "m": "a small rise in pay after some time",
+    "e": "You will get an increment after one year."
+   },
+   {
+    "w": "terms",
+    "m": "the rules of an agreement",
+    "e": "Please read the terms before you sign."
+   },
+   {
+    "w": "festival",
+    "m": "a day of celebration",
+    "e": "Do we get extra pay for work on a festival day?"
+   },
+   {
+    "w": "bank",
+    "m": "a place that keeps your money",
+    "e": "The pay goes straight to your bank account."
+   },
+   {
+    "w": "clear",
+    "m": "easy to understand",
+    "e": "I want to be clear about the working hours."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am expecting around fifteen thousand rupees.",
+    "bad": [
+     "I am expect around fifteen thousand rupees.",
+     "I expecting around fifteen thousand rupees."
+    ],
+    "why": "Use 'am' with the 'ing' form."
+   },
+   {
+    "ok": "Who will I report to every day?",
+    "bad": [
+     "Who I will report to every day?",
+     "Who will I reporting to every day?"
+    ],
+    "why": "In a question, 'will' comes before 'I'."
+   },
+   {
+    "ok": "That is less than I hoped for.",
+    "bad": [
+     "That is less then I hoped for.",
+     "That is lesser than I hoped for it."
+    ],
+    "why": "Use 'less than' to compare."
+   }
+  ],
+  "builds": [
+   "Could you raise it a little more",
+   "My notice period ends on the tenth"
+  ],
+  "talk": {
+   "role": "Mr. Moses, a computer institute owner",
+   "scene": "Mr. Moses wants you to teach typing. Discuss the pay and timing.",
+   "lines": [
+    "Your typing is excellent. Would you like to teach here?",
+    "How much do you want per hour?",
+    "Can you teach both morning and evening batches?",
+    "What will you do when you have your own exams?",
+    "Shall we start with a one month trial?"
+   ]
+  },
+  "speak": "Practise saying no to a job offer politely, so that the company will still remember you well.",
+  "v": 2
+ },
+ {
+  "id": "x9-28-4",
+  "words": [
+   {
+    "w": "insurance",
+    "m": "money that helps if you are ill",
+    "e": "Does the job include health insurance?"
+   },
+   {
+    "w": "uniform",
+    "m": "the same clothes for all workers",
+    "e": "Do I have to pay for the uniform myself?"
+   },
+   {
+    "w": "deduct",
+    "m": "to take away from an amount",
+    "e": "They deduct two hundred rupees for the bus."
+   },
+   {
+    "w": "location",
+    "m": "the place where something is",
+    "e": "Which location will I work at, Jhotwara or Mansarovar?"
+   },
+   {
+    "w": "thankful",
+    "m": "happy about what someone did",
+    "e": "I am thankful for this offer and your time."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "What time does the shift start?",
+    "bad": [
+     "What time the shift starts?",
+     "What time does the shift starts?"
+    ],
+    "why": "After 'does', use the plain verb."
+   },
+   {
+    "ok": "I am ready to sign the papers.",
+    "bad": [
+     "I am ready to signing the papers.",
+     "I ready to sign the papers."
+    ],
+    "why": "After 'ready to', use the plain verb."
+   },
+   {
+    "ok": "Both sides should be happy with it.",
+    "bad": [
+     "Both sides should happy with it.",
+     "Both side should be happy with it."
+    ],
+    "why": "Say 'should be', and 'both sides'."
+   }
+  ],
+  "builds": [
+   "Let us fix the date of joining",
+   "Is there a bonus at Diwali time"
+  ],
+  "talk": {
+   "role": "Mrs. Pathan, a bakery chain manager",
+   "scene": "Mrs. Pathan offers you a job in another city. Ask and decide.",
+   "lines": [
+    "We have a job for you, but it is in Kota. Can you move?",
+    "What do you need to move there?",
+    "We can pay two thousand extra. Does that help?",
+    "Your family may worry. What will you tell them?",
+    "Can you give me your answer by Monday?"
+   ]
+  },
+  "speak": "Say your final answer to a job offer: accept it, repeat the pay and date, and thank them.",
+  "v": 2
+ }
+]

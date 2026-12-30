@@ -1,0 +1,659 @@
+[
+ {
+  "id": "my9q42r91",
+  "words": [
+   {
+    "w": "pardon",
+    "m": "a polite word to ask someone to repeat",
+    "e": "Pardon, I did not catch your last word."
+   },
+   {
+    "w": "operator",
+    "m": "a person who connects phone calls",
+    "e": "The operator connected me to the main office."
+   },
+   {
+    "w": "urgent",
+    "m": "needing immediate action or attention",
+    "e": "I need to speak to him regarding an urgent matter."
+   },
+   {
+    "w": "callback",
+    "m": "a phone call returned to someone",
+    "e": "I am still waiting for a callback from them."
+   },
+   {
+    "w": "inform",
+    "m": "to give official news or facts",
+    "e": "Please inform her that the delivery is ready."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Is this a good time to talk?",
+    "bad": [
+     "Are you free time now to talk?",
+     "Is now right time for speaking?"
+    ],
+    "why": "Ask 'Is this a good time to talk?' before starting a long conversation."
+   },
+   {
+    "ok": "I will check and let you know.",
+    "bad": [
+     "I will see and tell to you.",
+     "I will check and say you."
+    ],
+    "why": "Use 'let you know' or 'tell you', not 'tell to you' or 'say you'."
+   },
+   {
+    "ok": "I am calling to inquire about rates.",
+    "bad": [
+     "I am calling for asking the rates.",
+     "I call for know about rates."
+    ],
+    "why": "Use 'calling to inquire' or 'calling to ask', not 'for asking'."
+   }
+  ],
+  "builds": [
+   "I am trying to reach the store manager",
+   "Please dial the number shown on the screen"
+  ],
+  "talk": {
+   "role": "Sneha, an apartment building manager",
+   "scene": "You have called the building manager to report a leaking pipe in your flat.",
+   "lines": [
+    "Hello, Sneha here. Which flat number are you calling from?",
+    "What seems to be the main problem in your flat?",
+    "Has the water reached the living room area?",
+    "Can I send the plumber in ten minutes?",
+    "Will you be at home to open the door?"
+   ]
+  },
+  "speak": "Call a local shopkeeper. Ask if a specific item is in stock and ask for its price.",
+  "v": 2
+ },
+ {
+  "id": "x8-1",
+  "words": [
+   {
+    "w": "dial",
+    "m": "to press numbers on a phone",
+    "e": "Please dial the number again."
+   },
+   {
+    "w": "network",
+    "m": "the phone signal",
+    "e": "I cannot hear you because the network is weak."
+   },
+   {
+    "w": "extension",
+    "m": "an inside phone number of an office",
+    "e": "Press four, because my extension is four."
+   },
+   {
+    "w": "available",
+    "m": "free to talk or meet",
+    "e": "The manager is not here, but Ms. Roy is available."
+   },
+   {
+    "w": "urgent",
+    "m": "needing action now",
+    "e": "This is urgent, so please call me in five minutes."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Can you speak a little louder?",
+    "bad": [
+     "Can you speak little louder up?",
+     "Can you to speak a little louder?"
+    ],
+    "why": "After 'can you', use the plain verb."
+   },
+   {
+    "ok": "I am calling about the advertisement.",
+    "bad": [
+     "I am calling for about the advertisement.",
+     "I am call about the advertisement."
+    ],
+    "why": "Say 'calling about' something."
+   },
+   {
+    "ok": "Please hold the line.",
+    "bad": [
+     "Please hold on the line up.",
+     "Please to hold the line."
+    ],
+    "why": "'Hold the line' means wait on the phone."
+   }
+  ],
+  "builds": [
+   "Could you spell your name for me",
+   "Please tell him that I called today"
+  ],
+  "talk": {
+   "role": "Nitin, a clinic assistant",
+   "scene": "You are calling a clinic to book a visit to the doctor.",
+   "lines": [
+    "Good morning, City Clinic. How can I help you?",
+    "Sure. What is the problem?",
+    "Doctor is free tomorrow. Do you prefer morning or evening?",
+    "All right. Can you tell me your name and age?",
+    "Done. Would you like a reminder message on your phone?"
+   ]
+  },
+  "speak": "Your friend did not pick up the phone. Leave a voice message to change the time and place of your meeting.",
+  "v": 2
+ },
+ {
+  "id": "x8-2",
+  "words": [
+   {
+    "w": "ring",
+    "m": "to make a phone call sound",
+    "e": "My phone did not ring because it was on silent."
+   },
+   {
+    "w": "missed",
+    "m": "not answered in time",
+    "e": "I have three missed calls from my mother."
+   },
+   {
+    "w": "recharge",
+    "m": "to add money to a phone plan",
+    "e": "I must recharge my phone because the plan ended today."
+   },
+   {
+    "w": "speaker",
+    "m": "the part that makes sound louder",
+    "e": "Put the phone on speaker so we can all hear."
+   },
+   {
+    "w": "busy",
+    "m": "having a lot to do",
+    "e": "Sorry, I am busy now, I will talk later."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I could not hear you clearly.",
+    "bad": [
+     "I could not heard you clearly.",
+     "I could not hear you clear."
+    ],
+    "why": "After 'could not', use the first form 'hear'."
+   },
+   {
+    "ok": "Is this Mr. Khan's number?",
+    "bad": [
+     "This is Mr. Khan's number is it?",
+     "Is this number of Mr. Khan's is?"
+    ],
+    "why": "Start a yes/no question with 'Is this'."
+   },
+   {
+    "ok": "She is on another call.",
+    "bad": [
+     "She is in another call going.",
+     "She is at another call on."
+    ],
+    "why": "We say 'on a call'."
+   }
+  ],
+  "builds": [
+   "I will send you the address now",
+   "May I know the reason for your call"
+  ],
+  "talk": {
+   "role": "Lata, a customer care officer of a mobile company",
+   "scene": "Your internet has not worked for two days. You are calling customer care.",
+   "lines": [
+    "Thank you for calling. What problem are you facing?",
+    "I am sorry about that. When did it start?",
+    "Have you tried restarting your phone?",
+    "Can you tell me your mobile number?",
+    "We will fix it by tonight. Is there anything else I can do?"
+   ]
+  },
+  "speak": "Call a coaching centre and ask for information. Say who you are, which course you want, and ask about fees and timings.",
+  "v": 2
+ },
+ {
+  "id": "x5-8-1",
+  "words": [
+   {
+    "w": "dialled",
+    "m": "pressed the numbers on a phone",
+    "e": "Sorry, I dialled the wrong number."
+   },
+   {
+    "w": "signal",
+    "m": "the power that lets a phone work",
+    "e": "There is no signal inside the lift."
+   },
+   {
+    "w": "later",
+    "m": "after some time",
+    "e": "I am driving now, so I will talk to you later."
+   },
+   {
+    "w": "clearly",
+    "m": "in a way that is easy to hear",
+    "e": "Please speak clearly because the line is bad."
+   },
+   {
+    "w": "silent",
+    "m": "with no ring or sound",
+    "e": "Keep your phone on silent mode in the hospital."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Can I leave a message for her?",
+    "bad": [
+     "Can I leaving a message for her?",
+     "Can I to leave a message for her?"
+    ],
+    "why": "After 'can', use the plain verb."
+   },
+   {
+    "ok": "I will call you back in ten minutes.",
+    "bad": [
+     "I will calling you back in ten minutes.",
+     "I will called you back in ten minutes."
+    ],
+    "why": "After 'will', use the plain verb."
+   },
+   {
+    "ok": "Could you please speak a little louder?",
+    "bad": [
+     "Could you please to speak a little louder?",
+     "Could you please speaking a little louder?"
+    ],
+    "why": "After 'could you please', use the plain verb."
+   }
+  ],
+  "builds": [
+   "Please tell him that I called",
+   "I cannot hear you very well"
+  ],
+  "talk": {
+   "role": "Dinesh, a gas agency clerk",
+   "scene": "You want to book a gas cylinder by phone. Be clear and polite.",
+   "lines": [
+    "Hello, City Gas Agency. How can I help you?",
+    "May I have your customer number, please?",
+    "What is your full address?",
+    "The cylinder will come tomorrow. What time is good for you?",
+    "How would you like to pay?"
+   ]
+  },
+  "speak": "Practise a call to a doctor's clinic. Give your name, explain the problem and ask for a time.",
+  "v": 2
+ },
+ {
+  "id": "x5-8-2",
+  "words": [
+   {
+    "w": "engaged",
+    "m": "in use by another caller",
+    "e": "I tried five times, but the line was engaged."
+   },
+   {
+    "w": "connect",
+    "m": "to join two callers",
+    "e": "Please hold on, I will connect you to the manager."
+   },
+   {
+    "w": "caller",
+    "m": "a person who makes a phone call",
+    "e": "The caller did not tell me his name."
+   },
+   {
+    "w": "repeat",
+    "m": "to say again",
+    "e": "I did not catch that, so please repeat the number."
+   },
+   {
+    "w": "voicemail",
+    "m": "a recorded message on the phone",
+    "e": "She did not pick up, so I left a voicemail."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "I am calling about the job.",
+    "bad": [
+     "I am call about the job.",
+     "I calling about the job."
+    ],
+    "why": "Use 'am' with the 'ing' form."
+   },
+   {
+    "ok": "Who is speaking on the line, please?",
+    "bad": [
+     "Who speaking on the line, please?",
+     "Who are speaking on the line, please?"
+    ],
+    "why": "A question about one person needs 'is'."
+   },
+   {
+    "ok": "He is not at his desk now.",
+    "bad": [
+     "He not at his desk now.",
+     "He is not in his desk now."
+    ],
+    "why": "Use the verb 'is', and say 'at his desk'."
+   }
+  ],
+  "builds": [
+   "Your phone was switched off last night",
+   "I wrote your number on a paper"
+  ],
+  "talk": {
+   "role": "Rubina, a school office clerk",
+   "scene": "You call a school to ask about admission for your younger sister.",
+   "lines": [
+    "Good morning, Sunrise School. Who is calling, please?",
+    "Which class do you want admission for?",
+    "How old is your sister?",
+    "Would you like to visit the school this week?",
+    "Is there anything else you want to know?"
+   ]
+  },
+  "speak": "You call a friend but their mother answers. Greet her, ask for your friend and leave a message.",
+  "v": 2
+ },
+ {
+  "id": "x7-8-1",
+  "words": [
+   {
+    "w": "clinic",
+    "m": "a small place where a doctor works",
+    "e": "I rang the clinic to ask for a doctor."
+   },
+   {
+    "w": "appointment",
+    "m": "a fixed time to meet someone",
+    "e": "My appointment with the doctor is at five."
+   },
+   {
+    "w": "mobile",
+    "m": "a phone that you carry",
+    "e": "I left my mobile in the taxi."
+   },
+   {
+    "w": "noise",
+    "m": "loud and unpleasant sound",
+    "e": "There is a lot of noise here, so please speak up."
+   },
+   {
+    "w": "details",
+    "m": "small pieces of information",
+    "e": "Send me the bank details by SMS."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "Is Mr. Khan there, please?",
+    "bad": [
+     "Is there Mr. Khan is, please?",
+     "Does Mr. Khan there, please?"
+    ],
+    "why": "Use 'is' to ask if a person is there."
+   },
+   {
+    "ok": "I think you have the wrong number.",
+    "bad": [
+     "I think you have wrong the number.",
+     "I am think you have the wrong number."
+    ],
+    "why": "Say 'the wrong number'."
+   },
+   {
+    "ok": "Could you tell him to call me?",
+    "bad": [
+     "Could you tell him call me?",
+     "Could you telling him to call me?"
+    ],
+    "why": "After 'tell him', use 'to' and the plain verb."
+   }
+  ],
+  "builds": [
+   "My battery is about to die",
+   "Let me write down your number"
+  ],
+  "talk": {
+   "role": "Kavya, a hotel booking agent",
+   "scene": "Book a hotel room on the phone. Be clear and polite.",
+   "lines": [
+    "Hotel Blue Star, good evening. How can I help you?",
+    "For which dates do you need the room?",
+    "How many guests will stay?",
+    "Do you want a room with AC?",
+    "May I have your name and phone number?"
+   ]
+  },
+  "speak": "You are late for a meeting. Practise the phone call: say sorry, give the reason and the new time.",
+  "v": 2
+ },
+ {
+  "id": "x7-8-2",
+  "words": [
+   {
+    "w": "answer",
+    "m": "to pick up a call",
+    "e": "I rang him twice, but he did not answer."
+   },
+   {
+    "w": "minute",
+    "m": "sixty seconds",
+    "e": "Can you hold the line for a minute?"
+   },
+   {
+    "w": "polite",
+    "m": "having good manners",
+    "e": "She stayed polite, although the man shouted on the phone."
+   },
+   {
+    "w": "number",
+    "m": "a group of digits to call",
+    "e": "You have the wrong number, there is no Raju here."
+   },
+   {
+    "w": "booking",
+    "m": "keeping a seat or room for later",
+    "e": "I called the hotel to cancel my booking."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "She has just gone out for lunch.",
+    "bad": [
+     "She has just go out for lunch.",
+     "She is just gone out to for lunch."
+    ],
+    "why": "After 'has just', use the third form 'gone'."
+   },
+   {
+    "ok": "Shall I ask her to call you?",
+    "bad": [
+     "Shall I asking her to call you?",
+     "Shall I to ask her to call you?"
+    ],
+    "why": "After 'shall I', use the plain verb."
+   },
+   {
+    "ok": "I am sorry, I did not hear that.",
+    "bad": [
+     "I am sorry, I did not heard that.",
+     "I am sorry, I not hear that."
+    ],
+    "why": "After 'did not', use the first form."
+   }
+  ],
+  "builds": [
+   "The call dropped in the middle",
+   "He never picks up my calls"
+  ],
+  "talk": {
+   "role": "Mr. Gomes, a car repair shop owner",
+   "scene": "Your scooter is at the repair shop. Call and ask about it.",
+   "lines": [
+    "Hello, City Garage. Who is this?",
+    "Which scooter is yours?",
+    "The brake was also bad. Shall I change it?",
+    "It will cost five hundred more. Is that okay?",
+    "When will you come to pick it up?"
+   ]
+  },
+  "speak": "Leave a voice message for your friend about a change of plan. Say what, when and where.",
+  "v": 2
+ },
+ {
+  "id": "x7-8-3",
+  "words": [
+   {
+    "w": "order",
+    "m": "to ask for something you will buy",
+    "e": "I want to order two pizzas for home."
+   },
+   {
+    "w": "emergency",
+    "m": "a sudden and dangerous situation",
+    "e": "Call this number only in an emergency."
+   },
+   {
+    "w": "charge",
+    "m": "power inside a phone",
+    "e": "My phone has only two percent charge left."
+   },
+   {
+    "w": "echo",
+    "m": "a sound that comes back again",
+    "e": "I hear my own voice again; there is an echo."
+   },
+   {
+    "w": "video",
+    "m": "moving pictures",
+    "e": "Let us do a video call so I can see the baby."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "How long will the delivery take?",
+    "bad": [
+     "How long the delivery will take?",
+     "How long will the delivery takes?"
+    ],
+    "why": "In a question, 'will' comes before the subject."
+   },
+   {
+    "ok": "Can you hear me clearly now?",
+    "bad": [
+     "Can you hears me clearly now?",
+     "Are you can hear me clearly now?"
+    ],
+    "why": "After 'can you', use the plain verb."
+   },
+   {
+    "ok": "I have been trying to reach you.",
+    "bad": [
+     "I have been try to reach you.",
+     "I am been trying to reach you."
+    ],
+    "why": "After 'have been', use the 'ing' form."
+   }
+  ],
+  "builds": [
+   "Do not call after ten at night",
+   "My mother wants to talk to you"
+  ],
+  "talk": {
+   "role": "Ali, a pizza shop worker",
+   "scene": "Order food on the phone. Answer all of Ali's questions.",
+   "lines": [
+    "Hello, Pizza Corner! What would you like to order?",
+    "Which size do you want?",
+    "Would you like a cold drink with it?",
+    "What is your address?",
+    "Is there a landmark near your house?"
+   ]
+  },
+  "speak": "Practise a call to the police or an ambulance. Say who you are, where you are and what happened.",
+  "v": 2
+ },
+ {
+  "id": "x7-8-4",
+  "words": [
+   {
+    "w": "interview",
+    "m": "a meeting to get a job",
+    "e": "They called me for an interview on Monday."
+   },
+   {
+    "w": "address",
+    "m": "where a person lives",
+    "e": "Please message me your address so I can find it."
+   },
+   {
+    "w": "instead",
+    "m": "in place of another thing",
+    "e": "I cannot talk now, so please text me instead."
+   },
+   {
+    "w": "whom",
+    "m": "which person",
+    "e": "To whom am I speaking?"
+   },
+   {
+    "w": "connection",
+    "m": "the link between two phones",
+    "e": "The connection is weak in the hills."
+   }
+  ],
+  "fixes": [
+   {
+    "ok": "What time should I call you?",
+    "bad": [
+     "What time I should call you?",
+     "What time should I calling you?"
+    ],
+    "why": "In a question, 'should' comes before 'I'."
+   },
+   {
+    "ok": "There was no answer from the office.",
+    "bad": [
+     "There was no any answer from the office.",
+     "There were no answer from the office."
+    ],
+    "why": "Say 'no answer', without 'any'."
+   },
+   {
+    "ok": "I got your number from Sameer.",
+    "bad": [
+     "I get your number from Sameer yesterday.",
+     "I was got your number from Sameer."
+    ],
+    "why": "The past of 'get' is 'got'."
+   }
+  ],
+  "builds": [
+   "Please ask her to wait outside",
+   "The manager is on another call"
+  ],
+  "talk": {
+   "role": "Ms. Naomi, an HR assistant calling about a job",
+   "scene": "Ms. Naomi calls you about a job you applied for.",
+   "lines": [
+    "Hello, am I speaking to the person who applied for the office job?",
+    "Is this a good time to talk?",
+    "Are you still looking for a job?",
+    "Can you come for an interview on Friday?",
+    "Do you know how to reach our office?"
+   ]
+  },
+  "speak": "Your internet is not working. Practise the call to the company from hello to goodbye.",
+  "v": 2
+ }
+]
